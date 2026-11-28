@@ -1,7 +1,7 @@
 {
  "game_id": "2026_12_NYJ_MIA",
  "status": "PRELIMINARY",
- "updated_at": "2026-11-27T18:12-05:00",
+ "updated_at": "2026-11-28T17:00-05:00",
  "kickoff": "2026-11-29T13:00",
  "weekday": "Sunday",
  "away": "NYJ",
@@ -14,9 +14,9 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-11-29T13:00:00-05:00",
   "covered": false,
-  "temp_f": 77,
-  "wind_mph": 9,
-  "gust_mph": 12,
+  "temp_f": 76,
+  "wind_mph": 5,
+  "gust_mph": 9,
   "precip_in": 0.0,
   "precip_chance": 7
  },
@@ -41,60 +41,6 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Isaiah Williams",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 2.6,
-   "receptions": 1.7,
-   "rec_yds": 19.9,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.4,
-   "receptions": 4.5,
-   "rec_yds": 54.8,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Sterling Shepard",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.1,
-   "rec_yds": 13.5,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Braelon Allen",
-   "team": "NYJ",
-   "position": "RB",
-   "rush_yds": 57.9,
-   "targets": 1.5,
-   "receptions": 1.2,
-   "rec_yds": 8.1,
-   "carries": 10.9,
-   "tds": 0.3
-  },
-  {
-   "player": "Geno Smith",
-   "team": "NYJ",
-   "position": "QB",
-   "rush_yds": 2.8,
-   "pass_yds": 200.2,
-   "pass_att": 27.8,
-   "carries": 1.0,
-   "tds": 0.0
-  },
-  {
    "player": "Kenyon Sadiq",
    "team": "NYJ",
    "position": "TE",
@@ -106,15 +52,15 @@
    "tds": 0.1
   },
   {
-   "player": "Adonai Mitchell",
+   "player": "Braelon Allen",
    "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.6,
-   "receptions": 2.3,
-   "rec_yds": 33.2,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 57.8,
+   "targets": 1.5,
+   "receptions": 1.2,
+   "rec_yds": 8.1,
+   "carries": 10.8,
+   "tds": 0.3
   },
   {
    "player": "Mason Taylor",
@@ -131,11 +77,109 @@
    "player": "Breece Hall",
    "team": "NYJ",
    "position": "RB",
-   "rush_yds": 50.5,
+   "rush_yds": 50.4,
    "targets": 2.8,
    "receptions": 2.5,
    "rec_yds": 21.9,
    "carries": 12.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Adonai Mitchell",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 2.3,
+   "rec_yds": 33.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "position": "QB",
+   "rush_yds": 2.8,
+   "pass_yds": 200.5,
+   "pass_att": 27.8,
+   "carries": 1.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.4,
+   "receptions": 4.5,
+   "rec_yds": 54.9,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Sterling Shepard",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.1,
+   "rec_yds": 13.5,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Isaiah Williams",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 2.6,
+   "receptions": 1.7,
+   "rec_yds": 20.0,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Chris Bell",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 1.6,
+   "targets": 3.6,
+   "receptions": 1.8,
+   "rec_yds": 20.8,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 6.8,
+   "targets": 5.3,
+   "receptions": 3.3,
+   "rec_yds": 34.9,
+   "carries": 1.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 12.3,
+   "targets": 0.6,
+   "receptions": 0.4,
+   "rec_yds": 3.0,
+   "carries": 3.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.9,
+   "receptions": 3.7,
+   "rec_yds": 49.5,
+   "carries": 0.0,
    "tds": 0.5
   },
   {
@@ -150,15 +194,25 @@
    "tds": 0.1
   },
   {
-   "player": "Chris Bell",
+   "player": "Greg Dulcich",
    "team": "MIA",
-   "position": "WR",
-   "rush_yds": 1.6,
-   "targets": 3.6,
-   "receptions": 1.8,
-   "rec_yds": 20.8,
-   "carries": 0.2,
-   "tds": 0.0
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.2,
+   "receptions": 3.4,
+   "rec_yds": 39.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "position": "QB",
+   "rush_yds": 6.0,
+   "pass_yds": 184.3,
+   "pass_att": 32.4,
+   "carries": 1.4,
+   "tds": 0.1
   },
   {
    "player": "Will Kacmarek",
@@ -172,28 +226,6 @@
    "tds": 0.1
   },
   {
-   "player": "Malik Washington",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 6.9,
-   "targets": 5.3,
-   "receptions": 3.3,
-   "rec_yds": 34.9,
-   "carries": 1.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.9,
-   "receptions": 3.7,
-   "rec_yds": 49.5,
-   "carries": 0.0,
-   "tds": 0.5
-  },
-  {
    "player": "Ollie Gordon II",
    "team": "MIA",
    "position": "RB",
@@ -203,38 +235,6 @@
    "rec_yds": 9.8,
    "carries": 13.3,
    "tds": 0.5
-  },
-  {
-   "player": "Kyle McCord",
-   "team": "MIA",
-   "position": "QB",
-   "rush_yds": 5.9,
-   "pass_yds": 184.2,
-   "pass_att": 32.4,
-   "carries": 1.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Greg Dulcich",
-   "team": "MIA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.2,
-   "receptions": 3.4,
-   "rec_yds": 39.8,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jaylen Wright",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 12.3,
-   "targets": 0.6,
-   "receptions": 0.4,
-   "rec_yds": 3.0,
-   "carries": 3.4,
-   "tds": 0.1
   }
  ]
 }
