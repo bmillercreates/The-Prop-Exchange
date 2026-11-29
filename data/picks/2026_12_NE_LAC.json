@@ -1,14 +1,14 @@
 {
  "game_id": "2026_12_NE_LAC",
- "status": "PRELIMINARY",
- "updated_at": "2026-11-28T17:00-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-11-29T14:45-05:00",
  "kickoff": "2026-11-29T16:05",
  "weekday": "Sunday",
  "away": "NE",
  "home": "LAC",
  "stadium": "SoFi Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-11-29T14:45-05:00",
  "weather": {
   "game_id": "2026_12_NE_LAC",
   "stadium": "SoFi Stadium",
@@ -33,19 +33,108 @@
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 50.5,
+   "title": "Rhamondre Stevenson Under 50.5 rushing yards",
+   "price": -110,
+   "book": "draftkings",
+   "model_prob": 0.5804,
+   "fair_prob": 0.4958,
+   "prob_edge": 0.0847,
+   "edge": 0.1081,
+   "projection": 38.5,
+   "flags": [],
+   "why": [
+    "Model projects 38 yards vs. a line of 50.5 (74% chance to go under on its own).",
+    "Handles 43% of the Patriots' carries (about 9 expected).",
+    "The Chargers defense allows 6% more rushing yards to RBs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "DeMario Douglas Over 2.5 receptions",
+   "price": -122,
+   "book": "fanduel",
+   "model_prob": 0.5466,
+   "fair_prob": 0.5164,
+   "prob_edge": 0.0302,
+   "edge": -0.0054,
+   "projection": 3.38,
+   "flags": [],
+   "why": [
+    "Model projects 3 catches vs. a line of 2.5 (60% chance to go over on its own).",
+    "Earns 18% of the Patriots' targets and 15% of their air yards, on 60% of snaps.",
+    "With A.J. Brown, Drake Maye out, there's more work to go around."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Mack Hollins",
+   "team": "NE",
+   "position": "WR",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Mack Hollins Yes anytime TD",
+   "price": 425,
+   "book": "draftkings",
+   "model_prob": 0.2159,
+   "fair_prob": 0.178,
+   "prob_edge": 0.0379,
+   "edge": 0.1334,
+   "projection": 0.34,
+   "flags": [
+    "missed recent games",
+    "playing time has swung a lot"
+   ],
+   "why": [
+    "Model gives him a 29% chance to score; the odds imply about 18%.",
+    "Gets 19% of the Patriots' red-zone touches.",
+    "With A.J. Brown, Drake Maye out, there's more work to go around."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
   {
-   "player": "Tommy DeVito",
+   "player": "Efton Chism III",
    "team": "NE",
-   "position": "QB",
-   "rush_yds": 6.7,
-   "pass_yds": 198.9,
-   "pass_att": 29.9,
-   "carries": 2.0,
-   "tds": 0.0
+   "position": "WR",
+   "rush_yds": 0.4,
+   "targets": 3.2,
+   "receptions": 2.2,
+   "rec_yds": 26.6,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Mack Hollins",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.7,
+   "rec_yds": 50.5,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Corey Kiner",
@@ -59,6 +148,27 @@
    "tds": 0.2
   },
   {
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.3,
+   "receptions": 3.4,
+   "rec_yds": 48.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "position": "QB",
+   "rush_yds": 6.7,
+   "pass_yds": 198.9,
+   "pass_att": 29.9,
+   "carries": 2.0,
+   "tds": 0.0
+  },
+  {
    "player": "Hunter Henry",
    "team": "NE",
    "position": "TE",
@@ -66,17 +176,6 @@
    "targets": 4.4,
    "receptions": 3.4,
    "rec_yds": 40.9,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Mack Hollins",
-   "team": "NE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.7,
-   "rec_yds": 50.5,
    "carries": 0.0,
    "tds": 0.3
   },
@@ -92,15 +191,15 @@
    "tds": 0.4
   },
   {
-   "player": "Efton Chism III",
+   "player": "Kyle Williams",
    "team": "NE",
    "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 3.2,
-   "receptions": 2.2,
-   "rec_yds": 26.6,
-   "carries": 0.1,
-   "tds": 0.2
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 17.0,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Eli Raridon",
@@ -114,25 +213,47 @@
    "tds": 0.2
   },
   {
-   "player": "DeMario Douglas",
-   "team": "NE",
+   "player": "Tre Harris",
+   "team": "LAC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.3,
-   "receptions": 3.4,
-   "rec_yds": 48.0,
+   "targets": 4.0,
+   "receptions": 2.7,
+   "rec_yds": 38.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Theo Wease Jr.",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.5,
+   "receptions": 0.9,
+   "rec_yds": 13.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "David Njoku",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.5,
+   "receptions": 2.3,
+   "rec_yds": 22.5,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Kyle Williams",
-   "team": "NE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 17.0,
-   "carries": 0.0,
+   "player": "Kimani Vidal",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 29.7,
+   "targets": 2.1,
+   "receptions": 1.5,
+   "rec_yds": 11.9,
+   "carries": 6.9,
    "tds": 0.1
   },
   {
@@ -143,6 +264,17 @@
    "targets": 5.0,
    "receptions": 3.4,
    "rec_yds": 51.2,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Oronde Gadsden II",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 3.0,
+   "receptions": 2.0,
+   "rec_yds": 17.8,
    "carries": 0.0,
    "tds": 0.2
   },
@@ -158,28 +290,6 @@
    "tds": 0.1
   },
   {
-   "player": "Kimani Vidal",
-   "team": "LAC",
-   "position": "RB",
-   "rush_yds": 29.7,
-   "targets": 2.1,
-   "receptions": 1.5,
-   "rec_yds": 11.9,
-   "carries": 6.9,
-   "tds": 0.1
-  },
-  {
-   "player": "KeAndre Lambert-Smith",
-   "team": "LAC",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.2,
-   "rec_yds": 17.0,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Charlie Kolar",
    "team": "LAC",
    "position": "TE",
@@ -189,17 +299,6 @@
    "rec_yds": 16.9,
    "carries": 0.1,
    "tds": 0.0
-  },
-  {
-   "player": "Theo Wease Jr.",
-   "team": "LAC",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 0.9,
-   "rec_yds": 13.3,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Omarion Hampton",
@@ -213,15 +312,15 @@
    "tds": 0.6
   },
   {
-   "player": "Tre Harris",
+   "player": "KeAndre Lambert-Smith",
    "team": "LAC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 4.0,
-   "receptions": 2.7,
-   "rec_yds": 38.6,
+   "targets": 2.0,
+   "receptions": 1.2,
+   "rec_yds": 17.0,
    "carries": 0.0,
-   "tds": 0.0
+   "tds": 0.1
   },
   {
    "player": "DJ Uiagalelei",
@@ -232,28 +331,6 @@
    "pass_att": 29.8,
    "carries": 0.0,
    "tds": 0.0
-  },
-  {
-   "player": "Oronde Gadsden II",
-   "team": "LAC",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 3.0,
-   "receptions": 2.0,
-   "rec_yds": 17.8,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "David Njoku",
-   "team": "LAC",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.5,
-   "receptions": 2.3,
-   "rec_yds": 22.5,
-   "carries": 0.0,
-   "tds": 0.1
   }
  ]
 }

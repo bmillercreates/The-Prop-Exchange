@@ -1,49 +1,49 @@
 [
  {
   "event_id": "6a05021bdb6bab24b9bb381ffff10f0c",
-  "game_id": "2026_12_ATL_MIN",
+  "game_id": null,
   "away": "Atlanta Falcons",
   "home": "Minnesota Vikings",
-  "kickoff_et": "2026-11-29T13:00:00-05:00"
- },
- {
-  "event_id": "60d0c074801985c1062795362a24200e",
-  "game_id": "2026_12_BAL_HOU",
-  "away": "Baltimore Ravens",
-  "home": "Houston Texans",
-  "kickoff_et": "2026-11-29T13:00:00-05:00"
+  "kickoff_et": "2026-11-29T13:02:28-05:00"
  },
  {
   "event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
-  "game_id": "2026_12_NO_CIN",
+  "game_id": null,
   "away": "New Orleans Saints",
   "home": "Cincinnati Bengals",
-  "kickoff_et": "2026-11-29T13:00:00-05:00"
- },
- {
-  "event_id": "e9da808e36e1b7475698a57465ad4519",
-  "game_id": "2026_12_NYG_IND",
-  "away": "New York Giants",
-  "home": "Indianapolis Colts",
-  "kickoff_et": "2026-11-29T13:00:00-05:00"
+  "kickoff_et": "2026-11-29T13:02:36-05:00"
  },
  {
   "event_id": "81a8fee5b649a3ad5ad59e9528f2f376",
-  "game_id": "2026_12_TEN_JAX",
+  "game_id": null,
   "away": "Tennessee Titans",
   "home": "Jacksonville Jaguars",
-  "kickoff_et": "2026-11-29T13:00:00-05:00"
+  "kickoff_et": "2026-11-29T13:02:42-05:00"
  },
  {
   "event_id": "5ea0e3ea5944b0ad5169f21c0787b331",
-  "game_id": "2026_12_NYJ_MIA",
+  "game_id": null,
   "away": "New York Jets",
   "home": "Miami Dolphins",
-  "kickoff_et": "2026-11-29T13:00:00-05:00"
+  "kickoff_et": "2026-11-29T13:02:45-05:00"
+ },
+ {
+  "event_id": "60d0c074801985c1062795362a24200e",
+  "game_id": null,
+  "away": "Baltimore Ravens",
+  "home": "Houston Texans",
+  "kickoff_et": "2026-11-29T13:02:56-05:00"
+ },
+ {
+  "event_id": "e9da808e36e1b7475698a57465ad4519",
+  "game_id": null,
+  "away": "New York Giants",
+  "home": "Indianapolis Colts",
+  "kickoff_et": "2026-11-29T13:03:56-05:00"
  },
  {
   "event_id": "c64ceba13ede564e8658693e3171e7f9",
-  "game_id": null,
+  "game_id": "2026_12_NE_LAC",
   "away": "New England Patriots",
   "home": "Los Angeles Chargers",
   "kickoff_et": "2026-11-29T16:05:00-05:00"
@@ -82,75 +82,5 @@
   "away": "Kansas City Chiefs",
   "home": "Los Angeles Rams",
   "kickoff_et": "2026-12-03T20:15:00-05:00"
- },
- {
-  "event_id": "c94419ba8fb818fc36a5b21b526aab75",
-  "game_id": null,
-  "away": "Detroit Lions",
-  "home": "Atlanta Falcons",
-  "kickoff_et": "2026-12-06T13:00:00-05:00"
- },
- {
-  "event_id": "0236f9aa68d65ea03bd1ca025b749c20",
-  "game_id": null,
-  "away": "Jacksonville Jaguars",
-  "home": "Chicago Bears",
-  "kickoff_et": "2026-12-06T13:00:00-05:00"
- },
- {
-  "event_id": "b447fab53534af892f98a74eae26c1c6",
-  "game_id": null,
-  "away": "Cincinnati Bengals",
-  "home": "Cleveland Browns",
-  "kickoff_et": "2026-12-06T13:00:00-05:00"
- },
- {
-  "event_id": "1ccb61b811b7aae4270df22a67e6459f",
-  "game_id": null,
-  "away": "Green Bay Packers",
-  "home": "New Orleans Saints",
-  "kickoff_et": "2026-12-06T13:00:00-05:00"
- },
- {
-  "event_id": "f8a92363386bd337975650879086cca6",
-  "game_id": null,
-  "away": "Los Angeles Chargers",
-  "home": "Tampa Bay Buccaneers",
-  "kickoff_et": "2026-12-06T13:00:00-05:00"
- },
- {
-  "event_id": "ae3429e95ee704c7fd001cade20072d0",
-  "game_id": null,
-  "away": "Washington Commanders",
-  "home": "Tennessee Titans",
-  "kickoff_et": "2026-12-06T13:00:00-05:00"
- },
- {
-  "event_id": "f4897f48a5351881280f7598bd826408",
-  "game_id": null,
-  "away": "Philadelphia Eagles",
-  "home": "Arizona Cardinals",
-  "kickoff_et": "2026-12-06T16:05:00-05:00"
- },
- {
-  "event_id": "4116dbff75ab7957b69c2152f204b74d",
-  "game_id": null,
-  "away": "Buffalo Bills",
-  "home": "New England Patriots",
-  "kickoff_et": "2026-12-06T16:25:00-05:00"
- },
- {
-  "event_id": "c186c605febd6370b292469c9151cfb3",
-  "game_id": null,
-  "away": "Carolina Panthers",
-  "home": "Minnesota Vikings",
-  "kickoff_et": "2026-12-06T16:25:00-05:00"
- },
- {
-  "event_id": "0db4646c964ecdff19957373fe707546",
-  "game_id": null,
-  "away": "Dallas Cowboys",
-  "home": "Seattle Seahawks",
-  "kickoff_et": "2026-12-07T20:15:00-05:00"
  }
 ]
