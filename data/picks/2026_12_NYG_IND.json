@@ -1,14 +1,14 @@
 {
  "game_id": "2026_12_NYG_IND",
- "status": "PRELIMINARY",
- "updated_at": "2026-11-28T17:00-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-11-29T11:40-05:00",
  "kickoff": "2026-11-29T13:00",
  "weekday": "Sunday",
  "away": "NYG",
  "home": "IND",
  "stadium": "Lucas Oil Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-11-29T11:40-05:00",
  "weather": {
   "game_id": "2026_12_NYG_IND",
   "stadium": "Lucas Oil Stadium",
@@ -31,10 +31,155 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Isaiah Likely",
+   "team": "NYG",
+   "position": "TE",
+   "market": "player_reception_yds",
+   "label": "receiving yards",
+   "side": "Under",
+   "line": 51.5,
+   "title": "Isaiah Likely Under 51.5 receiving yards",
+   "price": -113,
+   "book": "draftkings",
+   "model_prob": 0.5821,
+   "fair_prob": 0.5021,
+   "prob_edge": 0.08,
+   "edge": 0.0972,
+   "projection": 39.3,
+   "flags": [],
+   "why": [
+    "Model projects 39 yards vs. a line of 51.5 (73% chance to go under on its own).",
+    "Earns 20% of the Giants' targets and 13% of their air yards, on 80% of snaps.",
+    "The Colts defense allows 11% fewer receiving yards to TEs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "position": "RB",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Jonathan Taylor Over 2.5 receptions",
+   "price": 112,
+   "book": "draftkings",
+   "model_prob": 0.4766,
+   "fair_prob": 0.4449,
+   "prob_edge": 0.0317,
+   "edge": 0.0104,
+   "projection": 3.02,
+   "flags": [],
+   "why": [
+    "Model projects 3 catches vs. a line of 2.5 (54% chance to go over on its own).",
+    "Earns 13% of the Colts' targets and -2% of their air yards, on 70% of snaps.",
+    "The Giants defense allows 14% fewer receptions to RBs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
- "etfs": [],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Tyler Warren",
+     "team": "IND",
+     "position": "TE",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 3.5,
+     "title": "Tyler Warren Over 3.5 receptions",
+     "price": 101,
+     "book": "draftkings",
+     "model_prob": 0.4862,
+     "fair_prob": 0.469,
+     "prob_edge": 0.0172,
+     "edge": -0.0228,
+     "projection": 3.94,
+     "flags": [],
+     "why": [
+      "Model projects 4 catches vs. a line of 3.5 (52% chance to go over on its own).",
+      "Earns 17% of the Colts' targets and 11% of their air yards, on 79% of snaps.",
+      "The Giants defense allows 6% more receptions to TEs than average."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Anthony Richardson",
+     "team": "IND",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 163.5,
+     "title": "Anthony Richardson Over 163.5 passing yards",
+     "price": -113,
+     "book": "draftkings",
+     "model_prob": 0.5779,
+     "fair_prob": 0.5021,
+     "prob_edge": 0.0758,
+     "edge": 0.0892,
+     "projection": 209.05,
+     "flags": [
+      "only 2 games of data",
+      "missed recent games"
+     ],
+     "why": [
+      "Model projects 209 yards vs. a line of 163.5 (72% chance to go over on its own).",
+      "Expected to throw about 33 times; completion % over expected is -14.8 lately.",
+      "The Giants defense allows 8% fewer passing yards to QBs than average."
+     ]
+    }
+   ],
+   "model_prob": 0.3673,
+   "price": 177,
+   "edge": 0.016,
+   "why": [
+    "Tyler Warren and Anthony Richardson are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 37% chance to hit together. The price (about +177) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
  "projections": [
+  {
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "position": "QB",
+   "rush_yds": 21.6,
+   "pass_yds": 218.3,
+   "pass_att": 29.6,
+   "carries": 4.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "position": "RB",
+   "rush_yds": 14.2,
+   "targets": 1.3,
+   "receptions": 1.0,
+   "rec_yds": 8.9,
+   "carries": 3.5,
+   "tds": 0.1
+  },
+  {
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "position": "RB",
+   "rush_yds": 63.5,
+   "targets": 3.1,
+   "receptions": 2.2,
+   "rec_yds": 20.7,
+   "carries": 13.6,
+   "tds": 0.9
+  },
   {
    "player": "Malik Nabers",
    "team": "NYG",
@@ -56,17 +201,6 @@
    "rec_yds": 21.8,
    "carries": 0.3,
    "tds": 0.0
-  },
-  {
-   "player": "Devin Singletary",
-   "team": "NYG",
-   "position": "RB",
-   "rush_yds": 14.2,
-   "targets": 1.3,
-   "receptions": 1.0,
-   "rec_yds": 8.9,
-   "carries": 3.5,
-   "tds": 0.1
   },
   {
    "player": "Malachi Fields",
@@ -91,79 +225,15 @@
    "tds": 0.4
   },
   {
-   "player": "J.J. McCarthy",
-   "team": "NYG",
-   "position": "QB",
-   "rush_yds": 21.6,
-   "pass_yds": 218.3,
-   "pass_att": 29.6,
-   "carries": 4.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "position": "RB",
-   "rush_yds": 63.5,
-   "targets": 3.1,
-   "receptions": 2.2,
-   "rec_yds": 20.7,
-   "carries": 13.6,
-   "tds": 0.9
-  },
-  {
-   "player": "Deion Burks",
+   "player": "Tyler Warren",
    "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.5,
-   "targets": 2.1,
-   "receptions": 1.1,
-   "rec_yds": 13.6,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Laquon Treadwell",
-   "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.1,
-   "rec_yds": 14.0,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Anthony Richardson",
-   "team": "IND",
-   "position": "QB",
-   "rush_yds": 6.7,
-   "pass_yds": 209.0,
-   "pass_att": 32.8,
-   "carries": 1.4,
-   "tds": 0.0
-  },
-  {
-   "player": "Quez Watkins",
-   "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 13.0,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "DJ Giddens",
-   "team": "IND",
-   "position": "RB",
-   "rush_yds": 10.1,
-   "targets": 0.6,
-   "receptions": 0.4,
-   "rec_yds": 2.6,
-   "carries": 2.3,
-   "tds": 0.0
+   "position": "TE",
+   "rush_yds": 0.2,
+   "targets": 5.6,
+   "receptions": 3.9,
+   "rec_yds": 27.9,
+   "carries": 0.2,
+   "tds": 0.2
   },
   {
    "player": "Ashton Dulin",
@@ -188,15 +258,25 @@
    "tds": 0.0
   },
   {
-   "player": "Tyler Warren",
+   "player": "Laquon Treadwell",
    "team": "IND",
-   "position": "TE",
-   "rush_yds": 0.2,
-   "targets": 5.6,
-   "receptions": 3.9,
-   "rec_yds": 27.9,
-   "carries": 0.2,
-   "tds": 0.2
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.1,
+   "rec_yds": 14.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Anthony Richardson",
+   "team": "IND",
+   "position": "QB",
+   "rush_yds": 6.7,
+   "pass_yds": 209.0,
+   "pass_att": 32.8,
+   "carries": 1.4,
+   "tds": 0.0
   },
   {
    "player": "Jonathan Taylor",
@@ -208,6 +288,39 @@
    "rec_yds": 19.7,
    "carries": 17.5,
    "tds": 0.8
+  },
+  {
+   "player": "Deion Burks",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.5,
+   "targets": 2.1,
+   "receptions": 1.1,
+   "rec_yds": 13.6,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "DJ Giddens",
+   "team": "IND",
+   "position": "RB",
+   "rush_yds": 10.1,
+   "targets": 0.6,
+   "receptions": 0.4,
+   "rec_yds": 2.6,
+   "carries": 2.3,
+   "tds": 0.0
+  },
+  {
+   "player": "Quez Watkins",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 13.0,
+   "carries": 0.0,
+   "tds": 0.0
   }
  ]
 }

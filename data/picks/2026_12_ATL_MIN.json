@@ -1,14 +1,14 @@
 {
  "game_id": "2026_12_ATL_MIN",
- "status": "PRELIMINARY",
- "updated_at": "2026-11-28T17:00-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-11-29T11:40-05:00",
  "kickoff": "2026-11-29T13:00",
  "weekday": "Sunday",
  "away": "ATL",
  "home": "MIN",
  "stadium": "U.S. Bank Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-11-29T11:40-05:00",
  "weather": {
   "game_id": "2026_12_ATL_MIN",
   "stadium": "U.S. Bank Stadium",
@@ -33,32 +33,120 @@
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
- "projections": [
+ "blue_chips": [
   {
-   "player": "Austin Hooper",
+   "tier": "Blue Chip",
+   "player": "Khalil Herbert",
    "team": "ATL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.1,
-   "rec_yds": 11.0,
-   "carries": 0.0,
-   "tds": 0.0
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 7.5,
+   "title": "Khalil Herbert Under 7.5 rushing yards",
+   "price": -121,
+   "book": "draftkings",
+   "model_prob": 0.6271,
+   "fair_prob": 0.5178,
+   "prob_edge": 0.1092,
+   "edge": 0.1453,
+   "projection": 4.69,
+   "flags": [],
+   "why": [
+    "Model projects 5 yards vs. a line of 7.5 (83% chance to go under on its own).",
+    "Handles 5% of the Falcons' carries (about 1 expected).",
+    "With Jahan Dotson out, there's more work to go around."
+   ]
   },
   {
+   "tier": "Blue Chip",
    "player": "Drake London",
    "team": "ATL",
    "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 10.3,
-   "receptions": 6.3,
-   "rec_yds": 92.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 5.5,
+   "title": "Drake London Over 5.5 receptions",
+   "price": 116,
+   "book": "fanduel",
+   "model_prob": 0.4791,
+   "fair_prob": 0.433,
+   "prob_edge": 0.0461,
+   "edge": 0.0349,
+   "projection": 6.32,
+   "flags": [],
+   "why": [
+    "Model projects 6 catches vs. a line of 5.5 (56% chance to go over on its own).",
+    "Earns 31% of the Falcons' targets and 35% of their air yards, on 91% of snaps.",
+    "With Jahan Dotson out, there's more work to go around."
+   ]
+  }
+ ],
+ "penny_stocks": [],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Drake London",
+     "team": "ATL",
+     "position": "WR",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 5.5,
+     "title": "Drake London Over 5.5 receptions",
+     "price": 116,
+     "book": "fanduel",
+     "model_prob": 0.4791,
+     "fair_prob": 0.433,
+     "prob_edge": 0.0461,
+     "edge": 0.0349,
+     "projection": 6.32,
+     "flags": [],
+     "why": [
+      "Model projects 6 catches vs. a line of 5.5 (56% chance to go over on its own).",
+      "Earns 31% of the Falcons' targets and 35% of their air yards, on 91% of snaps.",
+      "With Jahan Dotson out, there's more work to go around."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Michael Penix Jr.",
+     "team": "ATL",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 187.5,
+     "title": "Michael Penix Jr. Over 187.5 passing yards",
+     "price": -111,
+     "book": "draftkings",
+     "model_prob": 0.5342,
+     "fair_prob": 0.4979,
+     "prob_edge": 0.0363,
+     "edge": 0.0155,
+     "projection": 213.41,
+     "flags": [],
+     "why": [
+      "Model projects 213 yards vs. a line of 187.5 (60% chance to go over on its own).",
+      "Expected to throw about 33 times; completion % over expected is -10.1 lately.",
+      "The Vikings defense allows 11% fewer passing yards to QBs than average."
+     ]
+    }
+   ],
+   "model_prob": 0.3432,
+   "price": 195,
+   "edge": 0.0137,
+   "why": [
+    "Drake London and Michael Penix Jr. are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 34% chance to hit together. The price (about +195) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
+ "projections": [
   {
    "player": "Bijan Robinson",
    "team": "ATL",
@@ -69,16 +157,6 @@
    "rec_yds": 25.2,
    "carries": 15.3,
    "tds": 0.6
-  },
-  {
-   "player": "Michael Penix Jr.",
-   "team": "ATL",
-   "position": "QB",
-   "rush_yds": 9.4,
-   "pass_yds": 213.4,
-   "pass_att": 32.9,
-   "carries": 2.8,
-   "tds": 0.0
   },
   {
    "player": "Kyle Pitts",
@@ -103,47 +181,36 @@
    "tds": 0.1
   },
   {
-   "player": "T.J. Hockenson",
-   "team": "MIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.2,
-   "receptions": 4.1,
-   "rec_yds": 37.6,
+   "player": "Drake London",
+   "team": "ATL",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 10.3,
+   "receptions": 6.3,
+   "rec_yds": 92.9,
    "carries": 0.0,
-   "tds": 0.4
+   "tds": 0.1
   },
   {
-   "player": "Kirk Cousins",
-   "team": "MIN",
-   "position": "QB",
-   "rush_yds": 3.7,
-   "pass_yds": 217.0,
-   "pass_att": 30.0,
-   "carries": 1.1,
+   "player": "Austin Hooper",
+   "team": "ATL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.1,
+   "rec_yds": 11.0,
+   "carries": 0.0,
    "tds": 0.0
   },
   {
-   "player": "Tai Felton",
-   "team": "MIN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.4,
-   "receptions": 2.6,
-   "rec_yds": 32.0,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jauan Jennings",
-   "team": "MIN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.8,
-   "receptions": 1.8,
-   "rec_yds": 21.1,
-   "carries": 0.0,
-   "tds": 0.1
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "position": "QB",
+   "rush_yds": 9.4,
+   "pass_yds": 213.4,
+   "pass_att": 32.9,
+   "carries": 2.8,
+   "tds": 0.0
   },
   {
    "player": "Justin Jefferson",
@@ -157,6 +224,27 @@
    "tds": 0.3
   },
   {
+   "player": "Jauan Jennings",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 1.8,
+   "rec_yds": 21.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "position": "QB",
+   "rush_yds": 3.7,
+   "pass_yds": 217.0,
+   "pass_att": 30.0,
+   "carries": 1.1,
+   "tds": 0.0
+  },
+  {
    "player": "Myles Price",
    "team": "MIN",
    "position": "WR",
@@ -166,17 +254,6 @@
    "rec_yds": 13.4,
    "carries": 0.1,
    "tds": 0.0
-  },
-  {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "position": "RB",
-   "rush_yds": 53.4,
-   "targets": 1.2,
-   "receptions": 0.9,
-   "rec_yds": 5.9,
-   "carries": 11.9,
-   "tds": 0.4
   },
   {
    "player": "Aaron Jones",
@@ -190,6 +267,17 @@
    "tds": 0.5
   },
   {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.2,
+   "receptions": 4.1,
+   "rec_yds": 37.6,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
    "player": "Gavin Bartholomew",
    "team": "MIN",
    "position": "TE",
@@ -199,6 +287,28 @@
    "rec_yds": 15.6,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "position": "RB",
+   "rush_yds": 53.4,
+   "targets": 1.2,
+   "receptions": 0.9,
+   "rec_yds": 5.9,
+   "carries": 11.9,
+   "tds": 0.4
+  },
+  {
+   "player": "Tai Felton",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.4,
+   "receptions": 2.6,
+   "rec_yds": 32.0,
+   "carries": 0.0,
+   "tds": 0.1
   }
  ]
 }
