@@ -1,7 +1,7 @@
 {
  "game_id": "2026_12_LV_CLE",
- "status": "PRELIMINARY",
- "updated_at": "2026-11-29T17:00-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-11-29T19:00-05:00",
  "kickoff": "2026-11-29T20:20",
  "weekday": "Sunday",
  "away": "LV",
@@ -15,10 +15,10 @@
   "kickoff_et": "2026-11-29T20:20:00-05:00",
   "covered": false,
   "temp_f": 47,
-  "wind_mph": 14,
-  "gust_mph": 28,
-  "precip_in": 0.16,
-  "precip_chance": 89
+  "wind_mph": 12,
+  "gust_mph": 27,
+  "precip_in": 0.13,
+  "precip_chance": 88
  },
  "teams": {
   "LV": {
@@ -68,26 +68,26 @@
   },
   {
    "tier": "Blue Chip",
-   "player": "Deshaun Watson",
+   "player": "Harold Fannin Jr.",
    "team": "CLE",
-   "position": "QB",
-   "market": "player_pass_yds",
-   "label": "passing yards",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
    "side": "Over",
-   "line": 205.5,
-   "title": "Deshaun Watson Over 205.5 passing yards",
-   "price": -112,
+   "line": 4.5,
+   "title": "Harold Fannin Jr. Over 4.5 receptions",
+   "price": -120,
    "book": "draftkings",
-   "model_prob": 0.5493,
-   "fair_prob": 0.5,
-   "prob_edge": 0.0493,
-   "edge": 0.0398,
-   "projection": 242.7,
+   "model_prob": 0.5841,
+   "fair_prob": 0.5146,
+   "prob_edge": 0.0695,
+   "edge": 0.0708,
+   "projection": 6.45,
    "flags": [],
    "why": [
-    "Model projects 243 yards vs. a line of 205.5 (64% chance to go over on its own).",
-    "Expected to throw about 33 times; completion % over expected is +0.7 lately.",
-    "Also factored in: rain/snow expected, coming off a bye."
+    "Model projects 6 catches vs. a line of 4.5 (71% chance to go over on its own).",
+    "Earns 26% of the Browns' targets and 20% of their air yards, on 86% of snaps.",
+    "The Raiders defense allows 16% more receptions to TEs than average."
    ]
   },
   {
@@ -102,22 +102,105 @@
    "title": "Quinshon Judkins Yes anytime TD",
    "price": 120,
    "book": "fanduel",
-   "model_prob": 0.4638,
+   "model_prob": 0.4929,
    "fair_prob": 0.4248,
-   "prob_edge": 0.039,
-   "edge": 0.0204,
-   "projection": 0.77,
+   "prob_edge": 0.0681,
+   "edge": 0.0844,
+   "projection": 0.97,
    "flags": [],
    "why": [
-    "Model gives him a 54% chance to score; the odds imply about 42%.",
-    "Gets 37% of the Browns' red-zone touches.",
-    "Also factored in: rain/snow expected, coming off a bye."
+    "Model gives him a 62% chance to score; the odds imply about 42%.",
+    "Gets 47% of the Browns' red-zone touches.",
+    "With Denzel Boston out, there's more work to go around."
    ]
   }
  ],
  "penny_stocks": [],
- "etfs": [],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Harold Fannin Jr.",
+     "team": "CLE",
+     "position": "TE",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 4.5,
+     "title": "Harold Fannin Jr. Over 4.5 receptions",
+     "price": -120,
+     "book": "draftkings",
+     "model_prob": 0.5841,
+     "fair_prob": 0.5146,
+     "prob_edge": 0.0695,
+     "edge": 0.0708,
+     "projection": 6.45,
+     "flags": [],
+     "why": [
+      "Model projects 6 catches vs. a line of 4.5 (71% chance to go over on its own).",
+      "Earns 26% of the Browns' targets and 20% of their air yards, on 86% of snaps.",
+      "The Raiders defense allows 16% more receptions to TEs than average."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Deshaun Watson",
+     "team": "CLE",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 205.5,
+     "title": "Deshaun Watson Over 205.5 passing yards",
+     "price": -112,
+     "book": "draftkings",
+     "model_prob": 0.5493,
+     "fair_prob": 0.5,
+     "prob_edge": 0.0493,
+     "edge": 0.0398,
+     "projection": 242.7,
+     "flags": [],
+     "why": [
+      "Model projects 243 yards vs. a line of 205.5 (64% chance to go over on its own).",
+      "Expected to throw about 33 times; completion % over expected is +0.7 lately.",
+      "Also factored in: rain/snow expected, coming off a bye."
+     ]
+    }
+   ],
+   "model_prob": 0.4067,
+   "price": 159,
+   "edge": 0.0533,
+   "why": [
+    "Harold Fannin Jr. and Deshaun Watson are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 41% chance to hit together. The price (about +159) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
  "projections": [
+  {
+   "player": "Tre Tucker",
+   "team": "LV",
+   "position": "WR",
+   "rush_yds": 0.4,
+   "targets": 5.2,
+   "receptions": 2.9,
+   "rec_yds": 42.5,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Michael Mayer",
+   "team": "LV",
+   "position": "TE",
+   "rush_yds": 0.4,
+   "targets": 3.8,
+   "receptions": 2.8,
+   "rec_yds": 27.9,
+   "carries": 0.3,
+   "tds": 0.0
+  },
   {
    "player": "Mike Washington Jr.",
    "team": "LV",
@@ -127,6 +210,17 @@
    "receptions": 0.4,
    "rec_yds": 2.2,
    "carries": 6.6,
+   "tds": 0.1
+  },
+  {
+   "player": "Jalen Nailor",
+   "team": "LV",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.1,
+   "rec_yds": 22.7,
+   "carries": 0.0,
    "tds": 0.1
   },
   {
@@ -151,26 +245,15 @@
    "tds": 0.2
   },
   {
-   "player": "Tre Tucker",
+   "player": "Brock Bowers",
    "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 5.2,
-   "receptions": 2.9,
-   "rec_yds": 42.5,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Jalen Nailor",
-   "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.2,
-   "receptions": 2.1,
-   "rec_yds": 22.7,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 5.7,
+   "receptions": 3.9,
+   "rec_yds": 49.0,
+   "carries": 0.2,
+   "tds": 0.2
   },
   {
    "player": "Ashton Jeanty",
@@ -184,92 +267,37 @@
    "tds": 0.5
   },
   {
-   "player": "Brock Bowers",
-   "team": "LV",
-   "position": "TE",
-   "rush_yds": 0.3,
-   "targets": 5.7,
-   "receptions": 3.9,
-   "rec_yds": 49.0,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Michael Mayer",
-   "team": "LV",
-   "position": "TE",
-   "rush_yds": 0.4,
-   "targets": 3.8,
-   "receptions": 2.8,
-   "rec_yds": 27.9,
-   "carries": 0.3,
-   "tds": 0.0
-  },
-  {
-   "player": "Dylan Sampson",
-   "team": "CLE",
-   "position": "RB",
-   "rush_yds": 14.1,
-   "targets": 4.7,
-   "receptions": 3.2,
-   "rec_yds": 25.8,
-   "carries": 2.8,
-   "tds": 0.2
-  },
-  {
    "player": "Harold Fannin Jr.",
    "team": "CLE",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 6.8,
-   "receptions": 5.2,
-   "rec_yds": 56.4,
+   "targets": 8.4,
+   "receptions": 6.4,
+   "rec_yds": 70.5,
    "carries": 0.0,
    "tds": 0.2
-  },
-  {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.5,
-   "receptions": 3.5,
-   "rec_yds": 57.3,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "position": "RB",
-   "rush_yds": 52.4,
-   "targets": 2.5,
-   "receptions": 1.9,
-   "rec_yds": 13.0,
-   "carries": 12.1,
-   "tds": 0.8
-  },
-  {
-   "player": "Jerry Jeudy",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.1,
-   "receptions": 1.8,
-   "rec_yds": 27.8,
-   "carries": 0.0,
-   "tds": 0.0
   },
   {
    "player": "KC Concepcion",
    "team": "CLE",
    "position": "WR",
    "rush_yds": 3.4,
-   "targets": 5.9,
-   "receptions": 3.6,
-   "rec_yds": 47.5,
+   "targets": 7.4,
+   "receptions": 4.5,
+   "rec_yds": 59.4,
    "carries": 0.8,
    "tds": 0.3
+  },
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.9,
+   "receptions": 2.3,
+   "rec_yds": 34.7,
+   "carries": 0.0,
+   "tds": 0.0
   },
   {
    "player": "Deshaun Watson",
@@ -279,7 +307,40 @@
    "pass_yds": 242.7,
    "pass_att": 32.5,
    "carries": 5.2,
-   "tds": 0.1
+   "tds": 0.2
+  },
+  {
+   "player": "Dylan Sampson",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 14.1,
+   "targets": 5.8,
+   "receptions": 4.0,
+   "rec_yds": 32.3,
+   "carries": 2.8,
+   "tds": 0.2
+  },
+  {
+   "player": "Tylan Wallace",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.2,
+   "receptions": 0.8,
+   "rec_yds": 10.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 52.4,
+   "targets": 3.1,
+   "receptions": 2.3,
+   "rec_yds": 16.2,
+   "carries": 12.1,
+   "tds": 1.0
   }
  ]
 }
