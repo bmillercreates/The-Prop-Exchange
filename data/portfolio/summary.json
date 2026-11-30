@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-11-29T19:45-05:00",
+ "updated_at": "2026-11-29T23:40-05:00",
  "overall": {
-  "wins": 85,
-  "losses": 127,
+  "wins": 88,
+  "losses": 128,
   "pushes": 0,
-  "units": -21.52,
-  "roi": -0.1015,
-  "hit_rate": 0.4009,
-  "bets": 212
+  "units": -19.18,
+  "roi": -0.0888,
+  "hit_rate": 0.4074,
+  "bets": 216
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 60,
-   "losses": 81,
+   "wins": 62,
+   "losses": 82,
    "pushes": 0,
-   "units": -28.01,
-   "roi": -0.1987,
-   "hit_rate": 0.4255,
-   "bets": 141
+   "units": -27.26,
+   "roi": -0.1893,
+   "hit_rate": 0.4306,
+   "bets": 144
   },
   "Penny Stock": {
    "wins": 16,
@@ -29,13 +29,13 @@
    "bets": 51
   },
   "ETF": {
-   "wins": 9,
+   "wins": 10,
    "losses": 11,
    "pushes": 0,
-   "units": 4.54,
-   "roi": 0.227,
-   "hit_rate": 0.45,
-   "bets": 20
+   "units": 6.13,
+   "roi": 0.2919,
+   "hit_rate": 0.4762,
+   "bets": 21
   }
  },
  "curve": [
@@ -97,10 +97,93 @@
   },
   {
    "date": "2026-11-29",
-   "units": -21.52
+   "units": -19.18
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_12_LV_CLE",
+   "matchup": "LV @ CLE",
+   "kickoff": "2026-11-29T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-11-29T23:40-05:00",
+   "source": "espn",
+   "tier": "ETF",
+   "title": "Harold Fannin Jr. Over 4.5 receptions + Deshaun Watson Over 205.5 passing yards",
+   "player": "Harold Fannin Jr. / Deshaun Watson",
+   "market": "parlay",
+   "side": "Over",
+   "line": null,
+   "price": 159,
+   "edge": 0.0533,
+   "actual": [
+    6.0,
+    270.0
+   ],
+   "leg_results": [
+    "win",
+    "win"
+   ],
+   "result": "win",
+   "units": 1.59
+  },
+  {
+   "game_id": "2026_12_LV_CLE",
+   "matchup": "LV @ CLE",
+   "kickoff": "2026-11-29T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-11-29T23:40-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Ashton Jeanty Under 44.5 rushing yards",
+   "player": "Ashton Jeanty",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 44.5,
+   "price": -109,
+   "edge": 0.1295,
+   "actual": 42.0,
+   "result": "win",
+   "units": 0.917
+  },
+  {
+   "game_id": "2026_12_LV_CLE",
+   "matchup": "LV @ CLE",
+   "kickoff": "2026-11-29T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-11-29T23:40-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Harold Fannin Jr. Over 4.5 receptions",
+   "player": "Harold Fannin Jr.",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 4.5,
+   "price": -120,
+   "edge": 0.0708,
+   "actual": 6.0,
+   "result": "win",
+   "units": 0.833
+  },
+  {
+   "game_id": "2026_12_LV_CLE",
+   "matchup": "LV @ CLE",
+   "kickoff": "2026-11-29T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-11-29T23:40-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Quinshon Judkins Yes anytime TD",
+   "player": "Quinshon Judkins",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 120,
+   "edge": 0.0844,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_12_WAS_ARI",
    "matchup": "WAS @ ARI",
@@ -622,82 +705,6 @@
    "actual": 5.0,
    "result": "loss",
    "units": -1.0
-  },
-  {
-   "game_id": "2026_12_TEN_JAX",
-   "matchup": "TEN @ JAX",
-   "kickoff": "2026-11-29T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-11-29T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Cam Ward Over 211.5 passing yards",
-   "player": "Cam Ward",
-   "market": "player_pass_yds",
-   "side": "Over",
-   "line": 211.5,
-   "price": -113,
-   "edge": 0.0348,
-   "actual": 253.0,
-   "result": "win",
-   "units": 0.885
-  },
-  {
-   "game_id": "2026_12_BAL_HOU",
-   "matchup": "BAL @ HOU",
-   "kickoff": "2026-11-29T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-11-29T16:34-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Nico Collins Under 4.5 receptions",
-   "player": "Nico Collins",
-   "market": "player_receptions",
-   "side": "Under",
-   "line": 4.5,
-   "price": -102,
-   "edge": 0.0712,
-   "actual": 6.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_12_BAL_HOU",
-   "matchup": "BAL @ HOU",
-   "kickoff": "2026-11-29T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-11-29T16:34-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Justice Hill Over 3.5 receptions",
-   "player": "Justice Hill",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 3.5,
-   "price": 112,
-   "edge": 0.0299,
-   "actual": 2.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_12_NYJ_MIA",
-   "matchup": "NYJ @ MIA",
-   "kickoff": "2026-11-29T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-11-29T16:34-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Breece Hall Under 64.5 rushing yards",
-   "player": "Breece Hall",
-   "market": "player_rush_yds",
-   "side": "Under",
-   "line": 64.5,
-   "price": -114,
-   "edge": 0.0915,
-   "actual": 23.0,
-   "result": "win",
-   "units": 0.877
   }
  ]
 }
