@@ -1,24 +1,24 @@
 {
  "game_id": "2026_12_CAR_TB",
- "status": "PRELIMINARY",
- "updated_at": "2026-11-29T17:00-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-11-30T18:55-05:00",
  "kickoff": "2026-11-30T20:15",
  "weekday": "Monday",
  "away": "CAR",
  "home": "TB",
  "stadium": "Raymond James Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-11-30T18:55-05:00",
  "weather": {
   "game_id": "2026_12_CAR_TB",
   "stadium": "Raymond James Stadium",
   "kickoff_et": "2026-11-30T20:15:00-05:00",
   "covered": false,
-  "temp_f": 63,
+  "temp_f": 70,
   "wind_mph": 6,
-  "gust_mph": 15,
+  "gust_mph": 11,
   "precip_in": 0.0,
-  "precip_chance": 7
+  "precip_chance": 16
  },
  "teams": {
   "CAR": {
@@ -36,31 +36,80 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 203.5,
+   "title": "Baker Mayfield Under 203.5 passing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.6267,
+   "fair_prob": 0.5,
+   "prob_edge": 0.1267,
+   "edge": 0.1813,
+   "projection": 148.45,
+   "flags": [],
+   "why": [
+    "Model projects 148 yards vs. a line of 203.5 (86% chance to go under on its own).",
+    "Expected to throw about 23 times; completion % over expected is -14.5 lately."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "position": "RB",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Chuba Hubbard Yes anytime TD",
+   "price": 100,
+   "book": "draftkings",
+   "model_prob": 0.5143,
+   "fair_prob": 0.4673,
+   "prob_edge": 0.047,
+   "edge": 0.0286,
+   "projection": 0.92,
+   "flags": [],
+   "why": [
+    "Model gives him a 60% chance to score; the odds imply about 47%.",
+    "Gets 44% of the Panthers' red-zone touches."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "position": "RB",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Bucky Irving Yes anytime TD",
+   "price": -155,
+   "book": "fanduel",
+   "model_prob": 0.6069,
+   "fair_prob": 0.5681,
+   "prob_edge": 0.0388,
+   "edge": -0.0016,
+   "projection": 1.14,
+   "flags": [],
+   "why": [
+    "Model gives him a 68% chance to score; the odds imply about 57%.",
+    "Gets 48% of the Buccaneers' red-zone touches."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
-  {
-   "player": "Bryce Young",
-   "team": "CAR",
-   "position": "QB",
-   "rush_yds": 3.4,
-   "pass_yds": 239.3,
-   "pass_att": 33.5,
-   "carries": 1.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Darren Waller",
-   "team": "CAR",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.1,
-   "receptions": 2.9,
-   "rec_yds": 38.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
   {
    "player": "Tetairoa McMillan",
    "team": "CAR",
@@ -73,15 +122,15 @@
    "tds": 0.3
   },
   {
-   "player": "Mitchell Evans",
+   "player": "Chuba Hubbard",
    "team": "CAR",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 2.4,
-   "receptions": 1.9,
-   "rec_yds": 22.8,
-   "carries": 0.1,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 61.0,
+   "targets": 3.8,
+   "receptions": 3.2,
+   "rec_yds": 22.5,
+   "carries": 17.0,
+   "tds": 0.9
   },
   {
    "player": "John Metchie III",
@@ -106,6 +155,28 @@
    "tds": 0.2
   },
   {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.1,
+   "receptions": 2.9,
+   "rec_yds": 38.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Mitchell Evans",
+   "team": "CAR",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.4,
+   "receptions": 1.9,
+   "rec_yds": 22.8,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
    "player": "Jalen Coker",
    "team": "CAR",
    "position": "WR",
@@ -117,15 +188,25 @@
    "tds": 0.2
   },
   {
-   "player": "Chuba Hubbard",
+   "player": "Bryce Young",
    "team": "CAR",
-   "position": "RB",
-   "rush_yds": 61.0,
-   "targets": 3.8,
-   "receptions": 3.2,
-   "rec_yds": 22.5,
-   "carries": 17.0,
-   "tds": 0.9
+   "position": "QB",
+   "rush_yds": 3.4,
+   "pass_yds": 239.3,
+   "pass_att": 33.5,
+   "carries": 1.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.6,
+   "receptions": 2.2,
+   "rec_yds": 19.2,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Baker Mayfield",
@@ -136,39 +217,6 @@
    "pass_att": 23.0,
    "carries": 4.3,
    "tds": 0.1
-  },
-  {
-   "player": "Tez Johnson",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 1.2,
-   "targets": 2.3,
-   "receptions": 1.4,
-   "rec_yds": 22.4,
-   "carries": 0.2,
-   "tds": 0.1
-  },
-  {
-   "player": "Kenny Gainwell",
-   "team": "TB",
-   "position": "RB",
-   "rush_yds": 30.8,
-   "targets": 2.6,
-   "receptions": 2.1,
-   "rec_yds": 15.0,
-   "carries": 6.1,
-   "tds": 0.2
-  },
-  {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 2.2,
-   "targets": 4.4,
-   "receptions": 2.7,
-   "rec_yds": 26.9,
-   "carries": 0.5,
-   "tds": 0.2
   },
   {
    "player": "Chris Godwin Jr.",
@@ -182,15 +230,15 @@
    "tds": 0.0
   },
   {
-   "player": "Bucky Irving",
+   "player": "Emeka Egbuka",
    "team": "TB",
-   "position": "RB",
-   "rush_yds": 115.0,
-   "targets": 2.9,
-   "receptions": 2.4,
-   "rec_yds": 14.0,
-   "carries": 22.1,
-   "tds": 1.1
+   "position": "WR",
+   "rush_yds": 2.2,
+   "targets": 4.4,
+   "receptions": 2.7,
+   "rec_yds": 26.9,
+   "carries": 0.5,
+   "tds": 0.2
   },
   {
    "player": "Ted Hurst III",
@@ -204,15 +252,37 @@
    "tds": 0.3
   },
   {
-   "player": "Cade Otton",
+   "player": "Tez Johnson",
    "team": "TB",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.6,
-   "receptions": 2.2,
-   "rec_yds": 19.2,
-   "carries": 0.0,
+   "position": "WR",
+   "rush_yds": 1.2,
+   "targets": 2.3,
+   "receptions": 1.4,
+   "rec_yds": 22.4,
+   "carries": 0.2,
    "tds": 0.1
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 115.0,
+   "targets": 2.9,
+   "receptions": 2.4,
+   "rec_yds": 14.0,
+   "carries": 22.1,
+   "tds": 1.1
+  },
+  {
+   "player": "Kenny Gainwell",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 30.8,
+   "targets": 2.6,
+   "receptions": 2.1,
+   "rec_yds": 15.0,
+   "carries": 6.1,
+   "tds": 0.2
   }
  ]
 }
