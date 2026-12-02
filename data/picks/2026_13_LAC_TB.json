@@ -1,0 +1,253 @@
+{
+ "game_id": "2026_13_LAC_TB",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-02T07:52-05:00",
+ "kickoff": "2026-12-06T13:00",
+ "weekday": "Sunday",
+ "away": "LAC",
+ "home": "TB",
+ "stadium": "Raymond James Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_13_LAC_TB",
+  "stadium": "Raymond James Stadium",
+  "kickoff_et": "2026-12-06T13:00:00-05:00",
+  "covered": false,
+  "temp_f": 85,
+  "wind_mph": 11,
+  "gust_mph": 13,
+  "precip_in": 0.0,
+  "precip_chance": 1
+ },
+ "teams": {
+  "LAC": {
+   "implied_pts": 16.8,
+   "margin": -7.0,
+   "plays": 57.5,
+   "pass_att": 31.2,
+   "notes": [
+    "West Coast team in an early East kickoff"
+   ]
+  },
+  "TB": {
+   "implied_pts": 23.8,
+   "margin": 7.0,
+   "plays": 59.3,
+   "pass_att": 26.1,
+   "notes": []
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "KeAndre Lambert-Smith",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.3,
+   "receptions": 1.3,
+   "rec_yds": 17.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Theo Wease Jr.",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.0,
+   "rec_yds": 12.4,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Oronde Gadsden II",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.8,
+   "receptions": 1.9,
+   "rec_yds": 19.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "position": "QB",
+   "rush_yds": 16.2,
+   "pass_yds": 211.4,
+   "pass_att": 31.2,
+   "carries": 4.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Tre Harris",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.9,
+   "receptions": 3.3,
+   "rec_yds": 40.7,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Omarion Hampton",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 44.6,
+   "targets": 1.8,
+   "receptions": 1.4,
+   "rec_yds": 8.5,
+   "carries": 12.3,
+   "tds": 0.6
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.5,
+   "receptions": 3.4,
+   "rec_yds": 47.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Quentin Johnston",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 1.3,
+   "targets": 3.4,
+   "receptions": 1.8,
+   "rec_yds": 26.9,
+   "carries": 0.3,
+   "tds": 0.0
+  },
+  {
+   "player": "David Njoku",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 2.1,
+   "rec_yds": 24.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Charlie Kolar",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.2,
+   "targets": 2.5,
+   "receptions": 1.8,
+   "rec_yds": 18.7,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Keaton Mitchell",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 11.8,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 9.5,
+   "carries": 3.4,
+   "tds": 0.2
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 111.6,
+   "targets": 2.8,
+   "receptions": 2.1,
+   "rec_yds": 11.7,
+   "carries": 20.4,
+   "tds": 1.2
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 1.8,
+   "targets": 5.0,
+   "receptions": 3.0,
+   "rec_yds": 31.1,
+   "carries": 0.3,
+   "tds": 0.3
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.6,
+   "rec_yds": 29.5,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Ted Hurst III",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.5,
+   "receptions": 1.9,
+   "rec_yds": 26.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Kenny Gainwell",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 19.9,
+   "targets": 2.8,
+   "receptions": 2.1,
+   "rec_yds": 13.8,
+   "carries": 4.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 1.1,
+   "targets": 2.4,
+   "receptions": 1.4,
+   "rec_yds": 22.8,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 2.3,
+   "targets": 4.2,
+   "receptions": 2.9,
+   "rec_yds": 29.1,
+   "carries": 0.3,
+   "tds": 0.1
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 13.3,
+   "pass_yds": 174.8,
+   "pass_att": 26.1,
+   "carries": 3.6,
+   "tds": 0.1
+  }
+ ]
+}

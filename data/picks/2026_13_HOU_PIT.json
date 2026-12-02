@@ -1,0 +1,268 @@
+{
+ "game_id": "2026_13_HOU_PIT",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-02T07:52-05:00",
+ "kickoff": "2026-12-06T20:20",
+ "weekday": "Sunday",
+ "away": "HOU",
+ "home": "PIT",
+ "stadium": "Acrisure Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_13_HOU_PIT",
+  "stadium": "Acrisure Stadium",
+  "kickoff_et": "2026-12-06T20:20:00-05:00",
+  "covered": false,
+  "temp_f": 60,
+  "wind_mph": 16,
+  "gust_mph": 40,
+  "precip_in": 0.11,
+  "precip_chance": 94
+ },
+ "teams": {
+  "HOU": {
+   "implied_pts": 21.0,
+   "margin": 2.5,
+   "plays": 59.5,
+   "pass_att": 30.7,
+   "notes": [
+    "wind 16 mph",
+    "rain/snow expected"
+   ]
+  },
+  "PIT": {
+   "implied_pts": 18.5,
+   "margin": -2.5,
+   "plays": 57.8,
+   "pass_att": 29.9,
+   "notes": [
+    "wind 16 mph",
+    "rain/snow expected"
+   ]
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.7,
+   "targets": 3.3,
+   "receptions": 1.9,
+   "rec_yds": 20.7,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 27.0,
+   "targets": 3.4,
+   "receptions": 2.7,
+   "rec_yds": 20.0,
+   "carries": 8.9,
+   "tds": 0.6
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 2.2,
+   "rec_yds": 20.4,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.6,
+   "rec_yds": 18.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Nico Collins",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 5.5,
+   "receptions": 3.8,
+   "rec_yds": 45.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "position": "QB",
+   "rush_yds": 11.6,
+   "pass_yds": 217.9,
+   "pass_att": 30.7,
+   "carries": 3.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Kayshon Boutte",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.6,
+   "rec_yds": 21.8,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "David Montgomery",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 29.5,
+   "targets": 2.1,
+   "receptions": 1.8,
+   "rec_yds": 14.1,
+   "carries": 10.5,
+   "tds": 0.3
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 2.3,
+   "targets": 3.7,
+   "receptions": 2.4,
+   "rec_yds": 32.0,
+   "carries": 0.5,
+   "tds": 0.2
+  },
+  {
+   "player": "Roman Wilson",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 1.7,
+   "rec_yds": 24.4,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Germie Bernard",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.7,
+   "targets": 4.3,
+   "receptions": 2.8,
+   "rec_yds": 31.3,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 61.3,
+   "targets": 3.3,
+   "receptions": 2.5,
+   "rec_yds": 16.7,
+   "carries": 13.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Max Hurleman",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 11.4,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Darnell Washington",
+   "team": "PIT",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 16.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 28.1,
+   "targets": 2.2,
+   "receptions": 1.8,
+   "rec_yds": 9.2,
+   "carries": 7.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Michael Pittman",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.0,
+   "receptions": 1.8,
+   "rec_yds": 23.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Mason Rudolph",
+   "team": "PIT",
+   "position": "QB",
+   "rush_yds": 1.7,
+   "pass_yds": 207.6,
+   "pass_att": 29.9,
+   "carries": 0.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "position": "TE",
+   "rush_yds": 1.0,
+   "targets": 2.8,
+   "receptions": 1.9,
+   "rec_yds": 17.2,
+   "carries": 0.4,
+   "tds": 0.3
+  },
+  {
+   "player": "Brandon Smith",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.3,
+   "receptions": 0.9,
+   "rec_yds": 10.9,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 5.5,
+   "receptions": 2.9,
+   "rec_yds": 36.8,
+   "carries": 0.1,
+   "tds": 0.2
+  }
+ ]
+}
