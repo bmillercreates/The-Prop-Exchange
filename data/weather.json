@@ -669,18 +669,22 @@
   "stadium": "Soldier Field",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "error": "ReadTimeout: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
+  "temp_f": 47,
+  "wind_mph": 14,
+  "gust_mph": 29,
+  "precip_in": 0.16,
+  "precip_chance": 97
  },
  "2026_13_CIN_CLE": {
   "game_id": "2026_13_CIN_CLE",
   "stadium": "Huntington Bank Field",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 55,
-  "wind_mph": 8,
-  "gust_mph": 14,
-  "precip_in": 0.03,
-  "precip_chance": 64
+  "temp_f": 54,
+  "wind_mph": 14,
+  "gust_mph": 34,
+  "precip_in": 0.14,
+  "precip_chance": 89
  },
  "2026_13_GB_NO": {
   "game_id": "2026_13_GB_NO",
@@ -693,9 +697,9 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 55,
-  "wind_mph": 7,
-  "gust_mph": 8,
+  "temp_f": 49,
+  "wind_mph": 10,
+  "gust_mph": 17,
   "precip_in": 0.0,
   "precip_chance": 10
  },
@@ -705,8 +709,8 @@
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
   "temp_f": 85,
-  "wind_mph": 11,
-  "gust_mph": 13,
+  "wind_mph": 10,
+  "gust_mph": 12,
   "precip_in": 0.0,
   "precip_chance": 1
  },
@@ -715,11 +719,11 @@
   "stadium": "Nissan Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 68,
-  "wind_mph": 12,
-  "gust_mph": 31,
-  "precip_in": 0.38,
-  "precip_chance": 94
+  "temp_f": 69,
+  "wind_mph": 15,
+  "gust_mph": 38,
+  "precip_in": 0.52,
+  "precip_chance": 97
  },
  "2026_13_PHI_ARI": {
   "game_id": "2026_13_PHI_ARI",
@@ -732,11 +736,11 @@
   "stadium": "Empower Field at Mile High",
   "kickoff_et": "2026-12-06T16:05:00-05:00",
   "covered": false,
-  "temp_f": 30,
-  "wind_mph": 3,
-  "gust_mph": 4,
+  "temp_f": 36,
+  "wind_mph": 9,
+  "gust_mph": 11,
   "precip_in": 0.0,
-  "precip_chance": 44
+  "precip_chance": 35
  },
  "2026_13_CAR_MIN": {
   "game_id": "2026_13_CAR_MIN",
@@ -749,11 +753,11 @@
   "stadium": "Gillette Stadium",
   "kickoff_et": "2026-12-06T16:25:00-05:00",
   "covered": false,
-  "temp_f": 39,
+  "temp_f": 38,
   "wind_mph": 6,
   "gust_mph": 14,
   "precip_in": 0.0,
-  "precip_chance": 4
+  "precip_chance": 0
  },
  "2026_13_HOU_PIT": {
   "game_id": "2026_13_HOU_PIT",
@@ -761,9 +765,9 @@
   "kickoff_et": "2026-12-06T20:20:00-05:00",
   "covered": false,
   "temp_f": 60,
-  "wind_mph": 16,
-  "gust_mph": 40,
-  "precip_in": 0.11,
+  "wind_mph": 14,
+  "gust_mph": 38,
+  "precip_in": 0.33,
   "precip_chance": 94
  },
  "2026_13_DAL_SEA": {
@@ -771,55 +775,55 @@
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-07T20:15:00-05:00",
   "covered": false,
-  "temp_f": 41,
-  "wind_mph": 2,
-  "gust_mph": 2,
+  "temp_f": 46,
+  "wind_mph": 5,
+  "gust_mph": 10,
   "precip_in": 0.0,
-  "precip_chance": 2
+  "precip_chance": 6
  },
  "2026_14_MIN_NE": {
   "game_id": "2026_14_MIN_NE",
   "stadium": "Gillette Stadium",
   "kickoff_et": "2026-12-10T20:15:00-05:00",
   "covered": false,
-  "temp_f": 32,
-  "wind_mph": 4,
-  "gust_mph": 7,
+  "temp_f": 33,
+  "wind_mph": 3,
+  "gust_mph": 3,
   "precip_in": 0.0,
-  "precip_chance": 12
+  "precip_chance": 41
  },
  "2026_14_TB_BAL": {
   "game_id": "2026_14_TB_BAL",
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 46,
+  "temp_f": 58,
   "wind_mph": 8,
-  "gust_mph": 20,
+  "gust_mph": 14,
   "precip_in": 0.0,
-  "precip_chance": 0
+  "precip_chance": 11
  },
  "2026_14_NO_CAR": {
   "game_id": "2026_14_NO_CAR",
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 50,
-  "wind_mph": 6,
-  "gust_mph": 8,
+  "temp_f": 55,
+  "wind_mph": 4,
+  "gust_mph": 10,
   "precip_in": 0.0,
-  "precip_chance": 10
+  "precip_chance": 12
  },
  "2026_14_ATL_CLE": {
   "game_id": "2026_14_ATL_CLE",
   "stadium": "Huntington Bank Field",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 50,
-  "wind_mph": 16,
-  "gust_mph": 31,
+  "temp_f": 54,
+  "wind_mph": 12,
+  "gust_mph": 24,
   "precip_in": 0.0,
-  "precip_chance": 13
+  "precip_chance": 15
  },
  "2026_14_TEN_DET": {
   "game_id": "2026_14_TEN_DET",
@@ -832,44 +836,44 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 77,
-  "wind_mph": 11,
-  "gust_mph": 11,
+  "temp_f": 83,
+  "wind_mph": 12,
+  "gust_mph": 13,
   "precip_in": 0.0,
-  "precip_chance": 41
+  "precip_chance": 34
  },
  "2026_14_DEN_NYJ": {
   "game_id": "2026_14_DEN_NYJ",
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 46,
+  "temp_f": 56,
   "wind_mph": 11,
-  "gust_mph": 25,
+  "gust_mph": 20,
   "precip_in": 0.0,
-  "precip_chance": 10
+  "precip_chance": 12
  },
  "2026_14_IND_PHI": {
   "game_id": "2026_14_IND_PHI",
   "stadium": "Lincoln Financial Field",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 47,
-  "wind_mph": 10,
-  "gust_mph": 24,
+  "temp_f": 57,
+  "wind_mph": 9,
+  "gust_mph": 19,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 13
  },
  "2026_14_HOU_WAS": {
   "game_id": "2026_14_HOU_WAS",
   "stadium": "Northwest Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 46,
-  "wind_mph": 8,
-  "gust_mph": 18,
+  "temp_f": 58,
+  "wind_mph": 9,
+  "gust_mph": 17,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 10
  },
  "2026_14_LAC_LV": {
   "game_id": "2026_14_LAC_LV",
@@ -882,54 +886,54 @@
   "stadium": "Paycor Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 52,
-  "wind_mph": 11,
-  "gust_mph": 29,
-  "precip_in": 0.02,
-  "precip_chance": 4
+  "temp_f": 57,
+  "wind_mph": 10,
+  "gust_mph": 26,
+  "precip_in": 0.0,
+  "precip_chance": 16
  },
  "2026_14_NYG_SEA": {
   "game_id": "2026_14_NYG_SEA",
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-13T16:25:00-05:00",
   "covered": false,
-  "temp_f": 44,
-  "wind_mph": 4,
-  "gust_mph": 8,
+  "temp_f": 42,
+  "wind_mph": 5,
+  "gust_mph": 7,
   "precip_in": 0.0,
-  "precip_chance": 47
+  "precip_chance": 27
  },
  "2026_14_LA_SF": {
   "game_id": "2026_14_LA_SF",
   "stadium": "Levi's Stadium",
   "kickoff_et": "2026-12-13T16:25:00-05:00",
   "covered": false,
-  "temp_f": 56,
-  "wind_mph": 7,
-  "gust_mph": 9,
+  "temp_f": 54,
+  "wind_mph": 8,
+  "gust_mph": 11,
   "precip_in": 0.0,
-  "precip_chance": 21
+  "precip_chance": 6
  },
  "2026_14_BUF_GB": {
   "game_id": "2026_14_BUF_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2026-12-13T20:20:00-05:00",
   "covered": false,
-  "temp_f": 37,
-  "wind_mph": 16,
-  "gust_mph": 26,
-  "precip_in": 0.0,
-  "precip_chance": 12
+  "temp_f": 40,
+  "wind_mph": 3,
+  "gust_mph": 4,
+  "precip_in": 0.01,
+  "precip_chance": 6
  },
  "2026_14_PIT_JAX": {
   "game_id": "2026_14_PIT_JAX",
   "stadium": "EverBank Stadium",
   "kickoff_et": "2026-12-14T20:15:00-05:00",
   "covered": false,
-  "temp_f": 60,
-  "wind_mph": 9,
-  "gust_mph": 22,
-  "precip_in": 0.0,
-  "precip_chance": 36
+  "temp_f": 67,
+  "wind_mph": 5,
+  "gust_mph": 20,
+  "precip_in": 0.01,
+  "precip_chance": 33
  }
 }
