@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_CAR_MIN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-03T12:01-05:00",
+ "updated_at": "2026-12-04T17:19-05:00",
  "kickoff": "2026-12-06T16:25",
  "weekday": "Sunday",
  "away": "CAR",
@@ -19,7 +19,7 @@
   "CAR": {
    "implied_pts": 18.8,
    "margin": -7.0,
-   "plays": 60.9,
+   "plays": 61.0,
    "pass_att": 34.2,
    "notes": []
   },
@@ -36,6 +36,49 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 8.4,
+   "receptions": 5.2,
+   "rec_yds": 65.5,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 1.5,
+   "targets": 6.8,
+   "receptions": 4.1,
+   "rec_yds": 54.6,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "John Metchie III",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.5,
+   "rec_yds": 16.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "position": "QB",
+   "rush_yds": 2.6,
+   "pass_yds": 222.8,
+   "pass_att": 34.2,
+   "carries": 0.8,
+   "tds": 0.0
+  },
+  {
    "player": "Darren Waller",
    "team": "CAR",
    "position": "TE",
@@ -44,6 +87,17 @@
    "receptions": 2.5,
    "rec_yds": 27.8,
    "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Mitchell Evans",
+   "team": "CAR",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 3.0,
+   "receptions": 2.0,
+   "rec_yds": 19.9,
+   "carries": 0.1,
    "tds": 0.1
   },
   {
@@ -61,88 +115,12 @@
    "player": "Chuba Hubbard",
    "team": "CAR",
    "position": "RB",
-   "rush_yds": 86.7,
+   "rush_yds": 86.8,
    "targets": 4.4,
    "receptions": 3.2,
-   "rec_yds": 21.7,
+   "rec_yds": 21.8,
    "carries": 17.2,
    "tds": 0.9
-  },
-  {
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 1.5,
-   "targets": 6.8,
-   "receptions": 4.1,
-   "rec_yds": 54.5,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 8.4,
-   "receptions": 5.2,
-   "rec_yds": 65.4,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Bryce Young",
-   "team": "CAR",
-   "position": "QB",
-   "rush_yds": 2.6,
-   "pass_yds": 222.6,
-   "pass_att": 34.2,
-   "carries": 0.8,
-   "tds": 0.0
-  },
-  {
-   "player": "John Metchie III",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.4,
-   "receptions": 1.5,
-   "rec_yds": 16.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Mitchell Evans",
-   "team": "CAR",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 3.0,
-   "receptions": 2.0,
-   "rec_yds": 19.9,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Gavin Bartholomew",
-   "team": "MIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.5,
-   "receptions": 1.8,
-   "rec_yds": 16.3,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "position": "RB",
-   "rush_yds": 58.8,
-   "targets": 1.1,
-   "receptions": 0.8,
-   "rec_yds": 5.3,
-   "carries": 12.7,
-   "tds": 0.4
   },
   {
    "player": "T.J. Hockenson",
@@ -156,36 +134,15 @@
    "tds": 0.4
   },
   {
-   "player": "Aaron Jones",
-   "team": "MIN",
-   "position": "RB",
-   "rush_yds": 49.1,
-   "targets": 2.1,
-   "receptions": 1.8,
-   "rec_yds": 11.1,
-   "carries": 10.5,
-   "tds": 0.7
-  },
-  {
    "player": "Justin Jefferson",
    "team": "MIN",
    "position": "WR",
    "rush_yds": 1.5,
    "targets": 10.5,
    "receptions": 7.0,
-   "rec_yds": 80.6,
+   "rec_yds": 80.7,
    "carries": 0.4,
    "tds": 0.3
-  },
-  {
-   "player": "Kirk Cousins",
-   "team": "MIN",
-   "position": "QB",
-   "rush_yds": 10.9,
-   "pass_yds": 205.8,
-   "pass_att": 30.3,
-   "carries": 2.7,
-   "tds": 0.0
   },
   {
    "player": "Tai Felton",
@@ -194,9 +151,31 @@
    "rush_yds": 1.8,
    "targets": 4.0,
    "receptions": 2.3,
-   "rec_yds": 26.4,
+   "rec_yds": 26.5,
    "carries": 0.4,
    "tds": 0.1
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "position": "RB",
+   "rush_yds": 58.8,
+   "targets": 1.1,
+   "receptions": 0.9,
+   "rec_yds": 5.3,
+   "carries": 12.7,
+   "tds": 0.4
+  },
+  {
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "position": "RB",
+   "rush_yds": 49.2,
+   "targets": 2.1,
+   "receptions": 1.8,
+   "rec_yds": 11.1,
+   "carries": 10.5,
+   "tds": 0.7
   },
   {
    "player": "Myles Price",
@@ -208,6 +187,27 @@
    "rec_yds": 14.7,
    "carries": 0.1,
    "tds": 0.1
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "position": "QB",
+   "rush_yds": 10.9,
+   "pass_yds": 205.9,
+   "pass_att": 30.3,
+   "carries": 2.8,
+   "tds": 0.0
+  },
+  {
+   "player": "Gavin Bartholomew",
+   "team": "MIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.5,
+   "receptions": 1.8,
+   "rec_yds": 16.3,
+   "carries": 0.0,
+   "tds": 0.3
   }
  ]
 }

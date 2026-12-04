@@ -1,5 +1,5 @@
 {
- "remaining": 496,
+ "remaining": 494,
  "log": [
   {
    "at": "2026-10-29T14:01-04:00",
@@ -579,6 +579,12 @@
   },
   {
    "at": "2026-12-03T12:01-05:00",
+   "call": "odds",
+   "markets": "spreads,totals",
+   "cost": 2
+  },
+  {
+   "at": "2026-12-04T17:19-05:00",
    "call": "odds",
    "markets": "spreads,totals",
    "cost": 2

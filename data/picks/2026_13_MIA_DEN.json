@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_MIA_DEN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-03T12:01-05:00",
+ "updated_at": "2026-12-04T17:19-05:00",
  "kickoff": "2026-12-06T16:05",
  "weekday": "Sunday",
  "away": "MIA",
@@ -14,25 +14,25 @@
   "stadium": "Empower Field at Mile High",
   "kickoff_et": "2026-12-06T16:05:00-05:00",
   "covered": false,
-  "temp_f": 36,
-  "wind_mph": 9,
-  "gust_mph": 11,
+  "temp_f": 33,
+  "wind_mph": 4,
+  "gust_mph": 5,
   "precip_in": 0.0,
-  "precip_chance": 35
+  "precip_chance": 51
  },
  "teams": {
   "MIA": {
    "implied_pts": 10.0,
    "margin": -16.5,
    "plays": 56.5,
-   "pass_att": 37.2,
+   "pass_att": 37.3,
    "notes": []
   },
   "DEN": {
    "implied_pts": 26.5,
    "margin": 16.5,
    "plays": 56.6,
-   "pass_att": 24.2,
+   "pass_att": 24.3,
    "notes": []
   }
  },
@@ -41,26 +41,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Ollie Gordon II",
+   "player": "Jalen Tolbert",
    "team": "MIA",
-   "position": "RB",
-   "rush_yds": 45.6,
-   "targets": 4.2,
-   "receptions": 3.4,
-   "rec_yds": 25.7,
-   "carries": 9.9,
-   "tds": 0.3
-  },
-  {
-   "player": "DJ Herman",
-   "team": "MIA",
-   "position": "RB",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.6,
-   "receptions": 1.2,
-   "rec_yds": 11.6,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 11.8,
    "carries": 0.0,
-   "tds": 0.0
+   "tds": 0.1
   },
   {
    "player": "Greg Dulcich",
@@ -72,38 +61,6 @@
    "rec_yds": 59.4,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Chris Bell",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 5.1,
-   "receptions": 2.7,
-   "rec_yds": 31.2,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Jalen Tolbert",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.4,
-   "receptions": 0.8,
-   "rec_yds": 11.7,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Kyle McCord",
-   "team": "MIA",
-   "position": "QB",
-   "rush_yds": 4.2,
-   "pass_yds": 235.6,
-   "pass_att": 37.2,
-   "carries": 0.9,
-   "tds": 0.0
   },
   {
    "player": "Will Kacmarek",
@@ -128,14 +85,57 @@
    "tds": 0.1
   },
   {
+   "player": "DJ Herman",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.2,
+   "rec_yds": 11.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Chris Bell",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 5.1,
+   "receptions": 2.7,
+   "rec_yds": 31.2,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "position": "QB",
+   "rush_yds": 4.2,
+   "pass_yds": 235.8,
+   "pass_att": 37.3,
+   "carries": 0.9,
+   "tds": 0.0
+  },
+  {
    "player": "Caleb Douglas",
    "team": "MIA",
    "position": "WR",
    "rush_yds": 0.0,
    "targets": 9.5,
    "receptions": 5.0,
-   "rec_yds": 72.1,
+   "rec_yds": 72.2,
    "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Ollie Gordon II",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 45.6,
+   "targets": 4.2,
+   "receptions": 3.4,
+   "rec_yds": 25.7,
+   "carries": 9.9,
    "tds": 0.3
   },
   {
@@ -150,47 +150,13 @@
    "tds": 0.0
   },
   {
-   "player": "Jonah Coleman",
+   "player": "Bo Nix",
    "team": "DEN",
-   "position": "RB",
-   "rush_yds": 79.4,
-   "targets": 3.6,
-   "receptions": 3.0,
-   "rec_yds": 22.9,
-   "carries": 18.5,
-   "tds": 0.7
-  },
-  {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.1,
-   "receptions": 2.0,
-   "rec_yds": 22.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Jaylen Waddle",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 4.4,
-   "receptions": 2.5,
-   "rec_yds": 29.3,
-   "carries": 0.1,
-   "tds": 0.2
-  },
-  {
-   "player": "Evan Engram",
-   "team": "DEN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 2.1,
-   "rec_yds": 22.3,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 14.6,
+   "pass_yds": 144.8,
+   "pass_att": 24.3,
+   "carries": 5.2,
    "tds": 0.1
   },
   {
@@ -205,6 +171,39 @@
    "tds": 0.7
   },
   {
+   "player": "Evan Engram",
+   "team": "DEN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 2.1,
+   "rec_yds": 22.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.4,
+   "targets": 4.4,
+   "receptions": 2.5,
+   "rec_yds": 29.4,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.1,
+   "receptions": 2.0,
+   "rec_yds": 22.6,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
    "player": "Troy Franklin",
    "team": "DEN",
    "position": "WR",
@@ -216,14 +215,15 @@
    "tds": 0.1
   },
   {
-   "player": "Bo Nix",
+   "player": "Jonah Coleman",
    "team": "DEN",
-   "position": "QB",
-   "rush_yds": 14.6,
-   "pass_yds": 144.7,
-   "pass_att": 24.2,
-   "carries": 5.2,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 79.4,
+   "targets": 3.6,
+   "receptions": 3.0,
+   "rec_yds": 22.9,
+   "carries": 18.5,
+   "tds": 0.7
   }
  ]
 }
