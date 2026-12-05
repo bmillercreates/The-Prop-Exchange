@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_SF_NYG",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-04T17:19-05:00",
+ "updated_at": "2026-12-05T17:08-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "SF",
@@ -14,9 +14,9 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 49,
-  "wind_mph": 11,
-  "gust_mph": 19,
+  "temp_f": 45,
+  "wind_mph": 9,
+  "gust_mph": 17,
   "precip_in": 0.0,
   "precip_chance": 3
  },
@@ -42,6 +42,38 @@
  "penny_stocks": [],
  "etfs": [],
  "projections": [
+  {
+   "player": "Kaelon Black",
+   "team": "SF",
+   "position": "RB",
+   "rush_yds": 32.0,
+   "targets": 0.8,
+   "receptions": 0.5,
+   "rec_yds": 3.2,
+   "carries": 8.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Mike Evans",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.0,
+   "receptions": 4.4,
+   "rec_yds": 61.8,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "position": "QB",
+   "rush_yds": 14.3,
+   "pass_yds": 206.0,
+   "pass_att": 27.4,
+   "carries": 2.6,
+   "tds": 0.1
+  },
   {
    "player": "Christian McCaffrey",
    "team": "SF",
@@ -87,60 +119,6 @@
    "tds": 0.0
   },
   {
-   "player": "Mike Evans",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.0,
-   "receptions": 4.4,
-   "rec_yds": 61.8,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Brock Purdy",
-   "team": "SF",
-   "position": "QB",
-   "rush_yds": 14.3,
-   "pass_yds": 206.0,
-   "pass_att": 27.4,
-   "carries": 2.6,
-   "tds": 0.1
-  },
-  {
-   "player": "Kaelon Black",
-   "team": "SF",
-   "position": "RB",
-   "rush_yds": 32.0,
-   "targets": 0.8,
-   "receptions": 0.5,
-   "rec_yds": 3.2,
-   "carries": 8.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Darnell Mooney",
-   "team": "NYG",
-   "position": "WR",
-   "rush_yds": 4.4,
-   "targets": 3.7,
-   "receptions": 1.9,
-   "rec_yds": 22.9,
-   "carries": 0.8,
-   "tds": 0.0
-  },
-  {
-   "player": "Devin Singletary",
-   "team": "NYG",
-   "position": "RB",
-   "rush_yds": 24.9,
-   "targets": 1.8,
-   "receptions": 1.5,
-   "rec_yds": 10.5,
-   "carries": 8.4,
-   "tds": 0.3
-  },
-  {
    "player": "Malachi Fields",
    "team": "NYG",
    "position": "WR",
@@ -150,17 +128,6 @@
    "rec_yds": 62.3,
    "carries": 0.0,
    "tds": 0.2
-  },
-  {
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.1,
-   "receptions": 6.9,
-   "rec_yds": 81.7,
-   "carries": 0.0,
-   "tds": 0.4
   },
   {
    "player": "Thomas Fidone II",
@@ -174,13 +141,25 @@
    "tds": 0.1
   },
   {
-   "player": "J.J. McCarthy",
+   "player": "Theo Johnson",
    "team": "NYG",
-   "position": "QB",
-   "rush_yds": 20.2,
-   "pass_yds": 281.1,
-   "pass_att": 35.7,
-   "carries": 5.8,
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.3,
+   "rec_yds": 12.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 4.4,
+   "targets": 3.7,
+   "receptions": 1.9,
+   "rec_yds": 22.9,
+   "carries": 0.8,
    "tds": 0.0
   },
   {
@@ -195,15 +174,36 @@
    "tds": 0.4
   },
   {
-   "player": "Theo Johnson",
+   "player": "J.J. McCarthy",
    "team": "NYG",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.3,
-   "rec_yds": 12.6,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 20.2,
+   "pass_yds": 281.1,
+   "pass_att": 35.7,
+   "carries": 5.8,
    "tds": 0.0
+  },
+  {
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "position": "RB",
+   "rush_yds": 24.9,
+   "targets": 1.8,
+   "receptions": 1.5,
+   "rec_yds": 10.5,
+   "carries": 8.4,
+   "tds": 0.3
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.1,
+   "receptions": 6.9,
+   "rec_yds": 81.7,
+   "carries": 0.0,
+   "tds": 0.4
   }
  ]
 }

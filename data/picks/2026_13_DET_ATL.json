@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_DET_ATL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-04T17:19-05:00",
+ "updated_at": "2026-12-05T17:08-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "DET",
@@ -47,17 +47,6 @@
    "tds": 0.3
   },
   {
-   "player": "Sione Vaki",
-   "team": "DET",
-   "position": "RB",
-   "rush_yds": 18.8,
-   "targets": 1.2,
-   "receptions": 1.0,
-   "rec_yds": 7.2,
-   "carries": 4.0,
-   "tds": 0.1
-  },
-  {
    "player": "Jameson Williams",
    "team": "DET",
    "position": "WR",
@@ -69,15 +58,15 @@
    "tds": 0.4
   },
   {
-   "player": "Amon-Ra St. Brown",
+   "player": "Sione Vaki",
    "team": "DET",
-   "position": "WR",
-   "rush_yds": 0.9,
-   "targets": 8.0,
-   "receptions": 5.7,
-   "rec_yds": 72.3,
-   "carries": 0.1,
-   "tds": 0.3
+   "position": "RB",
+   "rush_yds": 18.8,
+   "targets": 1.2,
+   "receptions": 1.0,
+   "rec_yds": 7.2,
+   "carries": 4.0,
+   "tds": 0.1
   },
   {
    "player": "Isaac TeSlaa",
@@ -91,16 +80,6 @@
    "tds": 0.2
   },
   {
-   "player": "Jared Goff",
-   "team": "DET",
-   "position": "QB",
-   "rush_yds": 7.2,
-   "pass_yds": 238.2,
-   "pass_att": 28.7,
-   "carries": 2.9,
-   "tds": 0.0
-  },
-  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "position": "RB",
@@ -112,15 +91,36 @@
    "tds": 1.7
   },
   {
-   "player": "Kyle Pitts",
+   "player": "Jared Goff",
+   "team": "DET",
+   "position": "QB",
+   "rush_yds": 7.2,
+   "pass_yds": 238.2,
+   "pass_att": 28.7,
+   "carries": 2.9,
+   "tds": 0.0
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "position": "WR",
+   "rush_yds": 0.9,
+   "targets": 8.0,
+   "receptions": 5.7,
+   "rec_yds": 72.3,
+   "carries": 0.1,
+   "tds": 0.3
+  },
+  {
+   "player": "Charlie Woerner",
    "team": "ATL",
    "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 6.5,
-   "receptions": 4.9,
-   "rec_yds": 51.0,
-   "carries": 0.0,
-   "tds": 0.2
+   "rush_yds": 0.7,
+   "targets": 2.0,
+   "receptions": 1.4,
+   "rec_yds": 15.1,
+   "carries": 0.4,
+   "tds": 0.1
   },
   {
    "player": "Khalil Herbert",
@@ -156,27 +156,6 @@
    "tds": 0.1
   },
   {
-   "player": "Charlie Woerner",
-   "team": "ATL",
-   "position": "TE",
-   "rush_yds": 0.7,
-   "targets": 2.0,
-   "receptions": 1.4,
-   "rec_yds": 15.1,
-   "carries": 0.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Michael Penix Jr.",
-   "team": "ATL",
-   "position": "QB",
-   "rush_yds": 16.7,
-   "pass_yds": 267.0,
-   "pass_att": 34.0,
-   "carries": 3.5,
-   "tds": 0.2
-  },
-  {
    "player": "Bijan Robinson",
    "team": "ATL",
    "position": "RB",
@@ -197,6 +176,27 @@
    "rec_yds": 117.7,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "position": "QB",
+   "rush_yds": 16.7,
+   "pass_yds": 267.0,
+   "pass_att": 34.0,
+   "carries": 3.5,
+   "tds": 0.2
+  },
+  {
+   "player": "Kyle Pitts",
+   "team": "ATL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 6.5,
+   "receptions": 4.9,
+   "rec_yds": 51.0,
+   "carries": 0.0,
+   "tds": 0.2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_GB_NO",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-04T17:19-05:00",
+ "updated_at": "2026-12-05T17:08-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "GB",
@@ -36,15 +36,14 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Kaleb Johnson",
+   "player": "Jordan Love",
    "team": "GB",
-   "position": "RB",
-   "rush_yds": 45.7,
-   "targets": 0.7,
-   "receptions": 0.5,
-   "rec_yds": 4.5,
-   "carries": 10.4,
-   "tds": 0.2
+   "position": "QB",
+   "rush_yds": 6.9,
+   "pass_yds": 234.9,
+   "pass_att": 31.2,
+   "carries": 1.7,
+   "tds": 0.1
   },
   {
    "player": "MarShawn Lloyd",
@@ -58,17 +57,6 @@
    "tds": 0.2
   },
   {
-   "player": "Christian Watson",
-   "team": "GB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.9,
-   "receptions": 3.7,
-   "rec_yds": 59.6,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
    "player": "Tucker Kraft",
    "team": "GB",
    "position": "TE",
@@ -77,49 +65,6 @@
    "receptions": 3.4,
    "rec_yds": 37.6,
    "carries": 0.2,
-   "tds": 0.4
-  },
-  {
-   "player": "Chris Brooks",
-   "team": "GB",
-   "position": "RB",
-   "rush_yds": 12.9,
-   "targets": 2.3,
-   "receptions": 1.8,
-   "rec_yds": 13.6,
-   "carries": 2.8,
-   "tds": 0.5
-  },
-  {
-   "player": "Savion Williams",
-   "team": "GB",
-   "position": "WR",
-   "rush_yds": 11.7,
-   "targets": 2.6,
-   "receptions": 1.7,
-   "rec_yds": 19.3,
-   "carries": 1.7,
-   "tds": 0.0
-  },
-  {
-   "player": "Jordan Love",
-   "team": "GB",
-   "position": "QB",
-   "rush_yds": 6.9,
-   "pass_yds": 234.9,
-   "pass_att": 31.2,
-   "carries": 1.7,
-   "tds": 0.1
-  },
-  {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 7.9,
-   "receptions": 4.2,
-   "rec_yds": 61.4,
-   "carries": 0.1,
    "tds": 0.4
   },
   {
@@ -134,26 +79,59 @@
    "tds": 0.1
   },
   {
-   "player": "Audric Estime",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 16.9,
-   "targets": 0.6,
-   "receptions": 0.5,
-   "rec_yds": 3.5,
-   "carries": 3.9,
-   "tds": 0.2
+   "player": "Matthew Golden",
+   "team": "GB",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 7.9,
+   "receptions": 4.2,
+   "rec_yds": 61.4,
+   "carries": 0.1,
+   "tds": 0.4
   },
   {
-   "player": "Chris Olave",
-   "team": "NO",
+   "player": "Chris Brooks",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 12.9,
+   "targets": 2.3,
+   "receptions": 1.8,
+   "rec_yds": 13.6,
+   "carries": 2.8,
+   "tds": 0.5
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 10.1,
-   "receptions": 7.0,
-   "rec_yds": 87.8,
+   "targets": 5.9,
+   "receptions": 3.7,
+   "rec_yds": 59.6,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.4
+  },
+  {
+   "player": "Savion Williams",
+   "team": "GB",
+   "position": "WR",
+   "rush_yds": 11.7,
+   "targets": 2.6,
+   "receptions": 1.7,
+   "rec_yds": 19.3,
+   "carries": 1.7,
+   "tds": 0.0
+  },
+  {
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 45.7,
+   "targets": 0.7,
+   "receptions": 0.5,
+   "rec_yds": 4.5,
+   "carries": 10.4,
+   "tds": 0.2
   },
   {
    "player": "Travis Etienne",
@@ -167,24 +145,34 @@
    "tds": 0.4
   },
   {
-   "player": "Alvin Kamara",
+   "player": "Spencer Rattler",
    "team": "NO",
-   "position": "RB",
-   "rush_yds": 7.2,
-   "targets": 3.2,
-   "receptions": 2.5,
-   "rec_yds": 16.6,
-   "carries": 1.8,
-   "tds": 0.4
+   "position": "QB",
+   "rush_yds": 0.0,
+   "pass_yds": 274.6,
+   "pass_att": 40.3,
+   "carries": 0.0,
+   "tds": 0.0
   },
   {
-   "player": "Juwan Johnson",
+   "player": "Devaughn Vele",
    "team": "NO",
-   "position": "TE",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 1.9,
-   "rec_yds": 17.5,
+   "targets": 5.5,
+   "receptions": 3.9,
+   "rec_yds": 40.8,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Chris Olave",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.1,
+   "receptions": 7.0,
+   "rec_yds": 87.8,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -200,26 +188,15 @@
    "tds": 0.1
   },
   {
-   "player": "Devaughn Vele",
+   "player": "Juwan Johnson",
    "team": "NO",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 5.5,
-   "receptions": 3.9,
-   "rec_yds": 40.8,
+   "targets": 2.9,
+   "receptions": 1.9,
+   "rec_yds": 17.5,
    "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "CJ Donaldson",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 5.2,
-   "targets": 2.3,
-   "receptions": 1.8,
-   "rec_yds": 11.3,
-   "carries": 1.1,
-   "tds": 0.0
+   "tds": 0.1
   },
   {
    "player": "Noah Fant",
@@ -233,13 +210,36 @@
    "tds": 0.2
   },
   {
-   "player": "Spencer Rattler",
+   "player": "Alvin Kamara",
    "team": "NO",
-   "position": "QB",
-   "rush_yds": 0.0,
-   "pass_yds": 274.6,
-   "pass_att": 40.3,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 7.2,
+   "targets": 3.2,
+   "receptions": 2.5,
+   "rec_yds": 16.6,
+   "carries": 1.8,
+   "tds": 0.4
+  },
+  {
+   "player": "Audric Estime",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 16.9,
+   "targets": 0.6,
+   "receptions": 0.5,
+   "rec_yds": 3.5,
+   "carries": 3.9,
+   "tds": 0.2
+  },
+  {
+   "player": "CJ Donaldson",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 5.2,
+   "targets": 2.3,
+   "receptions": 1.8,
+   "rec_yds": 11.3,
+   "carries": 1.1,
    "tds": 0.0
   }
  ]

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_BUF_NE",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-04T17:19-05:00",
+ "updated_at": "2026-12-05T17:08-05:00",
  "kickoff": "2026-12-06T16:25",
  "weekday": "Sunday",
  "away": "BUF",
@@ -14,11 +14,11 @@
   "stadium": "Gillette Stadium",
   "kickoff_et": "2026-12-06T16:25:00-05:00",
   "covered": false,
-  "temp_f": 39,
+  "temp_f": 40,
   "wind_mph": 6,
   "gust_mph": 15,
   "precip_in": 0.0,
-  "precip_chance": 0
+  "precip_chance": 1
  },
  "teams": {
   "BUF": {
@@ -41,6 +41,17 @@
  "etfs": [],
  "projections": [
   {
+   "player": "James Cook",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 114.6,
+   "targets": 1.5,
+   "receptions": 1.1,
+   "rec_yds": 9.3,
+   "carries": 23.4,
+   "tds": 1.3
+  },
+  {
    "player": "Dalton Kincaid",
    "team": "BUF",
    "position": "TE",
@@ -50,6 +61,27 @@
    "rec_yds": 27.0,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 2.7,
+   "targets": 5.7,
+   "receptions": 3.6,
+   "rec_yds": 55.0,
+   "carries": 0.6,
+   "tds": 0.3
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "position": "QB",
+   "rush_yds": 21.2,
+   "pass_yds": 207.6,
+   "pass_att": 25.2,
+   "carries": 6.0,
+   "tds": 0.2
   },
   {
    "player": "Dawson Knox",
@@ -63,15 +95,15 @@
    "tds": 0.1
   },
   {
-   "player": "DJ Moore",
+   "player": "Ty Johnson",
    "team": "BUF",
-   "position": "WR",
-   "rush_yds": 2.7,
-   "targets": 5.7,
-   "receptions": 3.6,
-   "rec_yds": 55.0,
-   "carries": 0.6,
-   "tds": 0.3
+   "position": "RB",
+   "rush_yds": 3.3,
+   "targets": 2.4,
+   "receptions": 2.0,
+   "rec_yds": 21.0,
+   "carries": 0.8,
+   "tds": 0.1
   },
   {
    "player": "Khalil Shakir",
@@ -96,59 +128,6 @@
    "tds": 0.1
   },
   {
-   "player": "Josh Allen",
-   "team": "BUF",
-   "position": "QB",
-   "rush_yds": 21.2,
-   "pass_yds": 207.6,
-   "pass_att": 25.2,
-   "carries": 6.0,
-   "tds": 0.2
-  },
-  {
-   "player": "James Cook",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 114.6,
-   "targets": 1.5,
-   "receptions": 1.1,
-   "rec_yds": 9.3,
-   "carries": 23.4,
-   "tds": 1.3
-  },
-  {
-   "player": "Ty Johnson",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 3.3,
-   "targets": 2.4,
-   "receptions": 2.0,
-   "rec_yds": 21.0,
-   "carries": 0.8,
-   "tds": 0.1
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "team": "NE",
-   "position": "RB",
-   "rush_yds": 34.9,
-   "targets": 4.6,
-   "receptions": 3.9,
-   "rec_yds": 34.1,
-   "carries": 9.7,
-   "tds": 0.6
-  },
-  {
-   "player": "Tommy DeVito",
-   "team": "NE",
-   "position": "QB",
-   "rush_yds": 6.1,
-   "pass_yds": 228.4,
-   "pass_att": 33.6,
-   "carries": 1.7,
-   "tds": 0.0
-  },
-  {
    "player": "Mack Hollins",
    "team": "NE",
    "position": "WR",
@@ -158,39 +137,6 @@
    "rec_yds": 47.8,
    "carries": 0.0,
    "tds": 0.3
-  },
-  {
-   "player": "Kyle Williams",
-   "team": "NE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.8,
-   "receptions": 1.0,
-   "rec_yds": 16.1,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "DeMario Douglas",
-   "team": "NE",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 5.6,
-   "receptions": 3.5,
-   "rec_yds": 45.4,
-   "carries": 0.2,
-   "tds": 0.1
-  },
-  {
-   "player": "Hunter Henry",
-   "team": "NE",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 4.6,
-   "rec_yds": 51.9,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Eli Raridon",
@@ -215,6 +161,49 @@
    "tds": 0.1
   },
   {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 4.6,
+   "rec_yds": 51.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "position": "QB",
+   "rush_yds": 6.1,
+   "pass_yds": 228.4,
+   "pass_att": 33.6,
+   "carries": 1.7,
+   "tds": 0.0
+  },
+  {
+   "player": "Kyle Williams",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.8,
+   "receptions": 1.0,
+   "rec_yds": 16.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 5.6,
+   "receptions": 3.5,
+   "rec_yds": 45.4,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
    "player": "Efton Chism III",
    "team": "NE",
    "position": "WR",
@@ -224,6 +213,17 @@
    "rec_yds": 25.7,
    "carries": 0.1,
    "tds": 0.2
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "position": "RB",
+   "rush_yds": 34.9,
+   "targets": 4.6,
+   "receptions": 3.9,
+   "rec_yds": 34.1,
+   "carries": 9.7,
+   "tds": 0.6
   }
  ]
 }
