@@ -1,24 +1,24 @@
 {
  "game_id": "2026_13_SF_NYG",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-05T17:08-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-06T11:40-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "SF",
  "home": "NYG",
  "stadium": "MetLife Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-06T11:40-05:00",
  "weather": {
   "game_id": "2026_13_SF_NYG",
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 45,
-  "wind_mph": 9,
-  "gust_mph": 17,
+  "temp_f": 46,
+  "wind_mph": 8,
+  "gust_mph": 18,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 2
  },
  "teams": {
   "SF": {
@@ -38,10 +38,144 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 260.5,
+   "title": "Brock Purdy Under 260.5 passing yards",
+   "price": -111,
+   "book": "draftkings",
+   "model_prob": 0.6025,
+   "fair_prob": 0.4979,
+   "prob_edge": 0.1046,
+   "edge": 0.1454,
+   "projection": 205.96,
+   "flags": [],
+   "why": [
+    "Model projects 206 yards vs. a line of 260.5 (80% chance to go under on its own).",
+    "Expected to throw about 27 times; completion % over expected is +12.2 lately.",
+    "The Giants defense allows 9% fewer passing yards to QBs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 5.5,
+   "title": "Malik Nabers Over 5.5 receptions",
+   "price": 117,
+   "book": "draftkings",
+   "model_prob": 0.5057,
+   "fair_prob": 0.4344,
+   "prob_edge": 0.0712,
+   "edge": 0.0973,
+   "projection": 6.91,
+   "flags": [],
+   "why": [
+    "Model projects 7 catches vs. a line of 5.5 (64% chance to go over on its own).",
+    "Earns 28% of the Giants' targets and 28% of their air yards, on 78% of snaps.",
+    "The 49ers defense allows 8% more receptions to WRs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
- "etfs": [],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "J.J. McCarthy",
+     "team": "NYG",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 226.5,
+     "title": "J.J. McCarthy Over 226.5 passing yards",
+     "price": -110,
+     "book": "draftkings",
+     "model_prob": 0.5639,
+     "fair_prob": 0.4958,
+     "prob_edge": 0.0681,
+     "edge": 0.0766,
+     "projection": 281.05,
+     "flags": [
+      "playing time has swung a lot"
+     ],
+     "why": [
+      "Model projects 281 yards vs. a line of 226.5 (69% chance to go over on its own).",
+      "Expected to throw about 36 times; completion % over expected is -4.6 lately.",
+      "The Giants are 7-point underdogs, so they should be throwing to catch up."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Malik Nabers",
+     "team": "NYG",
+     "position": "WR",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 5.5,
+     "title": "Malik Nabers Over 5.5 receptions",
+     "price": 117,
+     "book": "draftkings",
+     "model_prob": 0.5057,
+     "fair_prob": 0.4344,
+     "prob_edge": 0.0712,
+     "edge": 0.0973,
+     "projection": 6.91,
+     "flags": [],
+     "why": [
+      "Model projects 7 catches vs. a line of 5.5 (64% chance to go over on its own).",
+      "Earns 28% of the Giants' targets and 28% of their air yards, on 78% of snaps.",
+      "The 49ers defense allows 8% more receptions to WRs than average."
+     ]
+    }
+   ],
+   "model_prob": 0.3719,
+   "price": 196,
+   "edge": 0.0992,
+   "why": [
+    "J.J. McCarthy and Malik Nabers are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 37% chance to hit together. The price (about +196) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
  "projections": [
+  {
+   "player": "Jordan Watkins",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.0,
+   "receptions": 1.3,
+   "rec_yds": 20.3,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.5,
+   "receptions": 2.2,
+   "rec_yds": 25.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
   {
    "player": "Kaelon Black",
    "team": "SF",
@@ -52,6 +186,28 @@
    "rec_yds": 3.2,
    "carries": 8.0,
    "tds": 0.2
+  },
+  {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "position": "RB",
+   "rush_yds": 65.3,
+   "targets": 4.6,
+   "receptions": 3.4,
+   "rec_yds": 27.7,
+   "carries": 15.5,
+   "tds": 1.3
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.9,
+   "receptions": 4.2,
+   "rec_yds": 43.6,
+   "carries": 0.0,
+   "tds": 0.6
   },
   {
    "player": "Mike Evans",
@@ -75,92 +231,15 @@
    "tds": 0.1
   },
   {
-   "player": "Christian McCaffrey",
-   "team": "SF",
+   "player": "Devin Singletary",
+   "team": "NYG",
    "position": "RB",
-   "rush_yds": 65.3,
-   "targets": 4.6,
-   "receptions": 3.4,
-   "rec_yds": 27.7,
-   "carries": 15.5,
-   "tds": 1.3
-  },
-  {
-   "player": "Jordan Watkins",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.3,
-   "rec_yds": 20.3,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "George Kittle",
-   "team": "SF",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.9,
-   "receptions": 4.2,
-   "rec_yds": 43.6,
-   "carries": 0.0,
-   "tds": 0.6
-  },
-  {
-   "player": "Keenan Allen",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.5,
-   "receptions": 2.2,
-   "rec_yds": 25.6,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Malachi Fields",
-   "team": "NYG",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.7,
-   "receptions": 3.9,
-   "rec_yds": 62.3,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Thomas Fidone II",
-   "team": "NYG",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.6,
-   "receptions": 1.2,
-   "rec_yds": 11.8,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Theo Johnson",
-   "team": "NYG",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.3,
-   "rec_yds": 12.6,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Darnell Mooney",
-   "team": "NYG",
-   "position": "WR",
-   "rush_yds": 4.4,
-   "targets": 3.7,
-   "receptions": 1.9,
-   "rec_yds": 22.9,
-   "carries": 0.8,
-   "tds": 0.0
+   "rush_yds": 24.9,
+   "targets": 1.8,
+   "receptions": 1.5,
+   "rec_yds": 10.5,
+   "carries": 8.4,
+   "tds": 0.3
   },
   {
    "player": "Isaiah Likely",
@@ -184,15 +263,15 @@
    "tds": 0.0
   },
   {
-   "player": "Devin Singletary",
+   "player": "Thomas Fidone II",
    "team": "NYG",
-   "position": "RB",
-   "rush_yds": 24.9,
-   "targets": 1.8,
-   "receptions": 1.5,
-   "rec_yds": 10.5,
-   "carries": 8.4,
-   "tds": 0.3
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.2,
+   "rec_yds": 11.8,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Malik Nabers",
@@ -204,6 +283,39 @@
    "rec_yds": 81.7,
    "carries": 0.0,
    "tds": 0.4
+  },
+  {
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 4.4,
+   "targets": 3.7,
+   "receptions": 1.9,
+   "rec_yds": 22.9,
+   "carries": 0.8,
+   "tds": 0.0
+  },
+  {
+   "player": "Theo Johnson",
+   "team": "NYG",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.3,
+   "rec_yds": 12.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Malachi Fields",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.7,
+   "receptions": 3.9,
+   "rec_yds": 62.3,
+   "carries": 0.0,
+   "tds": 0.2
   }
  ]
 }

@@ -1,24 +1,24 @@
 {
  "game_id": "2026_13_WAS_TEN",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-05T17:08-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-06T11:40-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "WAS",
  "home": "TEN",
  "stadium": "Nissan Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-06T11:40-05:00",
  "weather": {
   "game_id": "2026_13_WAS_TEN",
   "stadium": "Nissan Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 68,
-  "wind_mph": 14,
-  "gust_mph": 38,
-  "precip_in": 0.16,
-  "precip_chance": 100
+  "temp_f": 71,
+  "wind_mph": 10,
+  "gust_mph": 25,
+  "precip_in": 0.0,
+  "precip_chance": 77
  },
  "teams": {
   "WAS": {
@@ -40,10 +40,127 @@
    ]
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Calvin Ridley",
+   "team": "TEN",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 1.5,
+   "title": "Calvin Ridley Over 1.5 receptions",
+   "price": -124,
+   "book": "draftkings",
+   "model_prob": 0.6065,
+   "fair_prob": 0.523,
+   "prob_edge": 0.0835,
+   "edge": 0.0955,
+   "projection": 3.17,
+   "flags": [],
+   "why": [
+    "Model projects 3 catches vs. a line of 1.5 (76% chance to go over on its own).",
+    "Earns 14% of the Titans' targets and 13% of their air yards, on 41% of snaps.",
+    "The Commanders defense allows 6% more receptions to WRs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Gunnar Helm",
+   "team": "TEN",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Gunnar Helm Over 2.5 receptions",
+   "price": -108,
+   "book": "fanduel",
+   "model_prob": 0.5562,
+   "fair_prob": 0.4858,
+   "prob_edge": 0.0704,
+   "edge": 0.0712,
+   "projection": 3.9,
+   "flags": [],
+   "why": [
+    "Model projects 4 catches vs. a line of 2.5 (69% chance to go over on its own).",
+    "Earns 14% of the Titans' targets and 8% of their air yards, on 77% of snaps.",
+    "The Commanders defense allows 20% more receptions to TEs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 23.5,
+   "title": "Austin Ekeler Under 23.5 rushing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.5795,
+   "fair_prob": 0.5,
+   "prob_edge": 0.0795,
+   "edge": 0.0924,
+   "projection": 18.29,
+   "flags": [],
+   "why": [
+    "Model projects 18 yards vs. a line of 23.5 (73% chance to go under on its own).",
+    "Handles 19% of the Commanders' carries (about 4 expected).",
+    "With Antonio Williams out, there's more work to go around."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
+  {
+   "player": "Stefon Diggs",
+   "team": "WAS",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 8.2,
+   "receptions": 5.8,
+   "rec_yds": 69.7,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "position": "RB",
+   "rush_yds": 18.3,
+   "targets": 3.4,
+   "receptions": 2.5,
+   "rec_yds": 17.7,
+   "carries": 4.4,
+   "tds": 0.2
+  },
+  {
+   "player": "Chig Okonkwo",
+   "team": "WAS",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 7.3,
+   "receptions": 4.9,
+   "rec_yds": 43.8,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Van Jefferson",
+   "team": "WAS",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.1,
+   "rec_yds": 15.7,
+   "carries": 0.0,
+   "tds": 0.2
+  },
   {
    "player": "Rachaad White",
    "team": "WAS",
@@ -67,25 +184,14 @@
    "tds": 0.1
   },
   {
-   "player": "Van Jefferson",
+   "player": "Ben Sinnott",
    "team": "WAS",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.1,
-   "rec_yds": 15.7,
+   "targets": 2.3,
+   "receptions": 1.6,
+   "rec_yds": 14.3,
    "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Austin Ekeler",
-   "team": "WAS",
-   "position": "RB",
-   "rush_yds": 18.3,
-   "targets": 3.4,
-   "receptions": 2.5,
-   "rec_yds": 17.7,
-   "carries": 4.4,
    "tds": 0.2
   },
   {
@@ -110,47 +216,46 @@
    "tds": 0.9
   },
   {
-   "player": "Ben Sinnott",
-   "team": "WAS",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.6,
-   "rec_yds": 14.3,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Chig Okonkwo",
-   "team": "WAS",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 7.3,
-   "receptions": 4.9,
-   "rec_yds": 43.8,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Stefon Diggs",
-   "team": "WAS",
+   "player": "Elic Ayomanor",
+   "team": "TEN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 8.2,
-   "receptions": 5.8,
-   "rec_yds": 69.7,
+   "targets": 6.0,
+   "receptions": 3.5,
+   "rec_yds": 44.6,
    "carries": 0.0,
    "tds": 0.3
   },
   {
-   "player": "Carnell Tate",
+   "player": "Xavier Restrepo",
    "team": "TEN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 10.3,
-   "receptions": 7.0,
-   "rec_yds": 85.3,
+   "targets": 1.7,
+   "receptions": 1.1,
+   "rec_yds": 12.5,
    "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Calvin Ridley",
+   "team": "TEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.0,
+   "receptions": 3.2,
+   "rec_yds": 38.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "position": "QB",
+   "rush_yds": 14.0,
+   "pass_yds": 241.0,
+   "pass_att": 35.9,
+   "carries": 2.6,
    "tds": 0.2
   },
   {
@@ -165,28 +270,6 @@
    "tds": 0.1
   },
   {
-   "player": "Calvin Ridley",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.0,
-   "receptions": 3.2,
-   "rec_yds": 38.2,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Xavier Restrepo",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.1,
-   "rec_yds": 12.5,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
    "player": "Tony Pollard",
    "team": "TEN",
    "position": "RB",
@@ -198,13 +281,14 @@
    "tds": 0.7
   },
   {
-   "player": "Cam Ward",
+   "player": "Carnell Tate",
    "team": "TEN",
-   "position": "QB",
-   "rush_yds": 14.0,
-   "pass_yds": 241.0,
-   "pass_att": 35.9,
-   "carries": 2.6,
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.3,
+   "receptions": 7.0,
+   "rec_yds": 85.3,
+   "carries": 0.0,
    "tds": 0.2
   },
   {
@@ -217,17 +301,6 @@
    "rec_yds": 38.5,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Elic Ayomanor",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.0,
-   "receptions": 3.5,
-   "rec_yds": 44.6,
-   "carries": 0.0,
-   "tds": 0.3
   }
  ]
 }

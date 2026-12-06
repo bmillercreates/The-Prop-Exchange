@@ -669,22 +669,22 @@
   "stadium": "Soldier Field",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 49,
-  "wind_mph": 16,
-  "gust_mph": 30,
-  "precip_in": 0.33,
-  "precip_chance": 93
+  "temp_f": 50,
+  "wind_mph": 10,
+  "gust_mph": 20,
+  "precip_in": 0.18,
+  "precip_chance": 98
  },
  "2026_13_CIN_CLE": {
   "game_id": "2026_13_CIN_CLE",
   "stadium": "Huntington Bank Field",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 59,
-  "wind_mph": 10,
-  "gust_mph": 24,
-  "precip_in": 0.32,
-  "precip_chance": 100
+  "temp_f": 61,
+  "wind_mph": 15,
+  "gust_mph": 35,
+  "precip_in": 0.06,
+  "precip_chance": 91
  },
  "2026_13_GB_NO": {
   "game_id": "2026_13_GB_NO",
@@ -697,11 +697,11 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 45,
-  "wind_mph": 9,
-  "gust_mph": 17,
+  "temp_f": 46,
+  "wind_mph": 8,
+  "gust_mph": 18,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 2
  },
  "2026_13_LAC_TB": {
   "game_id": "2026_13_LAC_TB",
@@ -710,20 +710,20 @@
   "covered": false,
   "temp_f": 80,
   "wind_mph": 9,
-  "gust_mph": 14,
+  "gust_mph": 13,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "2026_13_WAS_TEN": {
   "game_id": "2026_13_WAS_TEN",
   "stadium": "Nissan Stadium",
   "kickoff_et": "2026-12-06T13:00:00-05:00",
   "covered": false,
-  "temp_f": 68,
-  "wind_mph": 14,
-  "gust_mph": 38,
-  "precip_in": 0.16,
-  "precip_chance": 100
+  "temp_f": 71,
+  "wind_mph": 10,
+  "gust_mph": 25,
+  "precip_in": 0.0,
+  "precip_chance": 77
  },
  "2026_13_PHI_ARI": {
   "game_id": "2026_13_PHI_ARI",

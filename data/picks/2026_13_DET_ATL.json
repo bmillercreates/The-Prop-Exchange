@@ -1,14 +1,14 @@
 {
  "game_id": "2026_13_DET_ATL",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-05T17:08-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-06T11:40-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "DET",
  "home": "ATL",
  "stadium": "Mercedes-Benz Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-06T11:40-05:00",
  "weather": {
   "game_id": "2026_13_DET_ATL",
   "stadium": "Mercedes-Benz Stadium",
@@ -31,18 +31,101 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Drake London",
+   "team": "ATL",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 5.5,
+   "title": "Drake London Over 5.5 receptions",
+   "price": -118,
+   "book": "draftkings",
+   "model_prob": 0.5891,
+   "fair_prob": 0.5104,
+   "prob_edge": 0.0787,
+   "edge": 0.0884,
+   "projection": 7.83,
+   "flags": [],
+   "why": [
+    "Model projects 8 catches vs. a line of 5.5 (74% chance to go over on its own).",
+    "Earns 35% of the Falcons' targets and 42% of their air yards, on 90% of snaps.",
+    "The Lions defense allows 10% more receptions to WRs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Kyle Pitts",
+   "team": "ATL",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 3.5,
+   "title": "Kyle Pitts Over 3.5 receptions",
+   "price": -114,
+   "book": "fanduel",
+   "model_prob": 0.5576,
+   "fair_prob": 0.5,
+   "prob_edge": 0.0576,
+   "edge": 0.0467,
+   "projection": 4.9,
+   "flags": [],
+   "why": [
+    "Model projects 5 catches vs. a line of 3.5 (66% chance to go over on its own).",
+    "Earns 19% of the Falcons' targets and 9% of their air yards, on 70% of snaps.",
+    "The Lions defense allows 20% more receptions to TEs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "position": "TE",
+   "market": "player_reception_yds",
+   "label": "receiving yards",
+   "side": "Under",
+   "line": 44.5,
+   "title": "Sam LaPorta Under 44.5 receiving yards",
+   "price": -113,
+   "book": "draftkings",
+   "model_prob": 0.5672,
+   "fair_prob": 0.5021,
+   "prob_edge": 0.0651,
+   "edge": 0.0692,
+   "projection": 37.43,
+   "flags": [],
+   "why": [
+    "Model projects 37 yards vs. a line of 44.5 (69% chance to go under on its own).",
+    "Earns 16% of the Lions' targets and 17% of their air yards, on 90% of snaps."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
   {
-   "player": "Sam LaPorta",
+   "player": "Jahmyr Gibbs",
    "team": "DET",
-   "position": "TE",
-   "rush_yds": 0.1,
+   "position": "RB",
+   "rush_yds": 133.4,
    "targets": 4.7,
-   "receptions": 3.3,
-   "rec_yds": 37.4,
+   "receptions": 3.8,
+   "rec_yds": 32.3,
+   "carries": 23.1,
+   "tds": 1.7
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "position": "WR",
+   "rush_yds": 0.9,
+   "targets": 8.0,
+   "receptions": 5.7,
+   "rec_yds": 72.3,
    "carries": 0.1,
    "tds": 0.3
   },
@@ -69,6 +152,27 @@
    "tds": 0.1
   },
   {
+   "player": "Jared Goff",
+   "team": "DET",
+   "position": "QB",
+   "rush_yds": 7.2,
+   "pass_yds": 238.2,
+   "pass_att": 28.7,
+   "carries": 2.9,
+   "tds": 0.0
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 4.7,
+   "receptions": 3.3,
+   "rec_yds": 37.4,
+   "carries": 0.1,
+   "tds": 0.3
+  },
+  {
    "player": "Isaac TeSlaa",
    "team": "DET",
    "position": "WR",
@@ -80,36 +184,26 @@
    "tds": 0.2
   },
   {
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "position": "RB",
-   "rush_yds": 133.4,
-   "targets": 4.7,
-   "receptions": 3.8,
-   "rec_yds": 32.3,
-   "carries": 23.1,
-   "tds": 1.7
-  },
-  {
-   "player": "Jared Goff",
-   "team": "DET",
-   "position": "QB",
-   "rush_yds": 7.2,
-   "pass_yds": 238.2,
-   "pass_att": 28.7,
-   "carries": 2.9,
-   "tds": 0.0
-  },
-  {
-   "player": "Amon-Ra St. Brown",
-   "team": "DET",
+   "player": "Olamide Zaccheaus",
+   "team": "ATL",
    "position": "WR",
-   "rush_yds": 0.9,
-   "targets": 8.0,
-   "receptions": 5.7,
-   "rec_yds": 72.3,
-   "carries": 0.1,
-   "tds": 0.3
+   "rush_yds": 0.0,
+   "targets": 2.5,
+   "receptions": 1.4,
+   "rec_yds": 14.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Drake London",
+   "team": "ATL",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 11.9,
+   "receptions": 7.8,
+   "rec_yds": 117.7,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Charlie Woerner",
@@ -134,26 +228,14 @@
    "tds": 0.1
   },
   {
-   "player": "Austin Hooper",
+   "player": "Michael Penix Jr.",
    "team": "ATL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.6,
-   "receptions": 1.3,
-   "rec_yds": 14.0,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Olamide Zaccheaus",
-   "team": "ATL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.5,
-   "receptions": 1.4,
-   "rec_yds": 14.5,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "QB",
+   "rush_yds": 16.7,
+   "pass_yds": 267.0,
+   "pass_att": 34.0,
+   "carries": 3.5,
+   "tds": 0.2
   },
   {
    "player": "Bijan Robinson",
@@ -167,25 +249,15 @@
    "tds": 0.8
   },
   {
-   "player": "Drake London",
+   "player": "Austin Hooper",
    "team": "ATL",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 11.9,
-   "receptions": 7.8,
-   "rec_yds": 117.7,
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.3,
+   "rec_yds": 14.0,
    "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Michael Penix Jr.",
-   "team": "ATL",
-   "position": "QB",
-   "rush_yds": 16.7,
-   "pass_yds": 267.0,
-   "pass_att": 34.0,
-   "carries": 3.5,
-   "tds": 0.2
+   "tds": 0.0
   },
   {
    "player": "Kyle Pitts",

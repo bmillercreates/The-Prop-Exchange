@@ -1,14 +1,14 @@
 {
  "game_id": "2026_13_LAC_TB",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-05T17:08-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-06T11:40-05:00",
  "kickoff": "2026-12-06T13:00",
  "weekday": "Sunday",
  "away": "LAC",
  "home": "TB",
  "stadium": "Raymond James Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-06T11:40-05:00",
  "weather": {
   "game_id": "2026_13_LAC_TB",
   "stadium": "Raymond James Stadium",
@@ -16,9 +16,9 @@
   "covered": false,
   "temp_f": 80,
   "wind_mph": 9,
-  "gust_mph": 14,
+  "gust_mph": 13,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "teams": {
   "LAC": {
@@ -38,74 +38,105 @@
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
- "projections": [
+ "blue_chips": [
   {
+   "tier": "Blue Chip",
    "player": "Omarion Hampton",
    "team": "LAC",
    "position": "RB",
-   "rush_yds": 46.2,
-   "targets": 1.8,
-   "receptions": 1.4,
-   "rec_yds": 8.5,
-   "carries": 12.8,
-   "tds": 0.7
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 65.5,
+   "title": "Omarion Hampton Under 65.5 rushing yards",
+   "price": -113,
+   "book": "draftkings",
+   "model_prob": 0.5978,
+   "fair_prob": 0.5021,
+   "prob_edge": 0.0957,
+   "edge": 0.1268,
+   "projection": 46.23,
+   "flags": [],
+   "why": [
+    "Model projects 46 yards vs. a line of 65.5 (78% chance to go under on its own).",
+    "Handles 56% of the Chargers' carries (about 13 expected).",
+    "The Buccaneers defense allows 10% fewer rushing yards to RBs than average."
+   ]
   },
   {
-   "player": "KeAndre Lambert-Smith",
-   "team": "LAC",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.3,
-   "rec_yds": 17.3,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
+   "tier": "Blue Chip",
    "player": "Justin Herbert",
    "team": "LAC",
    "position": "QB",
-   "rush_yds": 16.8,
-   "pass_yds": 210.7,
-   "pass_att": 31.1,
-   "carries": 4.4,
-   "tds": 0.1
-  },
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Over",
+   "line": 184.5,
+   "title": "Justin Herbert Over 184.5 passing yards",
+   "price": -112,
+   "book": "draftkings",
+   "model_prob": 0.5369,
+   "fair_prob": 0.5,
+   "prob_edge": 0.0369,
+   "edge": 0.0162,
+   "projection": 210.7,
+   "flags": [],
+   "why": [
+    "Model projects 211 yards vs. a line of 184.5 (61% chance to go over on its own).",
+    "Expected to throw about 31 times; completion % over expected is -0.8 lately.",
+    "The Chargers are 6-point underdogs, so they should be throwing to catch up."
+   ]
+  }
+ ],
+ "penny_stocks": [
   {
-   "player": "Theo Wease Jr.",
+   "tier": "Penny Stock",
+   "player": "Oronde Gadsden II",
    "team": "LAC",
-   "position": "WR",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 1.5,
+   "title": "Oronde Gadsden II Over 1.5 receptions",
+   "price": 152,
+   "book": "draftkings",
+   "model_prob": 0.426,
+   "fair_prob": 0.3751,
+   "prob_edge": 0.0509,
+   "edge": 0.0735,
+   "projection": 1.92,
+   "flags": [],
+   "why": [
+    "Model projects 2 catches vs. a line of 1.5 (52% chance to go over on its own).",
+    "Earns 9% of the Chargers' targets and 7% of their air yards, on 40% of snaps.",
+    "With Kimani Vidal out, there's more work to go around."
+   ]
+  }
+ ],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "David Njoku",
+   "team": "LAC",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 1.6,
-   "receptions": 1.0,
-   "rec_yds": 12.6,
+   "targets": 3.2,
+   "receptions": 2.2,
+   "rec_yds": 24.2,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Keaton Mitchell",
-   "team": "LAC",
-   "position": "RB",
-   "rush_yds": 12.3,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 9.6,
-   "carries": 3.6,
-   "tds": 0.2
-  },
-  {
-   "player": "Tre Harris",
+   "player": "Ladd McConkey",
    "team": "LAC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.0,
-   "receptions": 3.3,
-   "rec_yds": 41.1,
+   "targets": 5.5,
+   "receptions": 3.5,
+   "rec_yds": 47.8,
    "carries": 0.0,
-   "tds": 0.0
+   "tds": 0.1
   },
   {
    "player": "Oronde Gadsden II",
@@ -115,28 +146,6 @@
    "targets": 2.8,
    "receptions": 1.9,
    "rec_yds": 19.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Charlie Kolar",
-   "team": "LAC",
-   "position": "TE",
-   "rush_yds": 0.2,
-   "targets": 2.6,
-   "receptions": 1.8,
-   "rec_yds": 18.9,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "David Njoku",
-   "team": "LAC",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 2.2,
-   "rec_yds": 24.2,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -152,36 +161,80 @@
    "tds": 0.0
   },
   {
-   "player": "Ladd McConkey",
+   "player": "KeAndre Lambert-Smith",
    "team": "LAC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.5,
-   "receptions": 3.5,
-   "rec_yds": 47.8,
+   "targets": 2.3,
+   "receptions": 1.3,
+   "rec_yds": 17.3,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.0
   },
   {
-   "player": "Cade Otton",
-   "team": "TB",
+   "player": "Charlie Kolar",
+   "team": "LAC",
    "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.7,
-   "receptions": 3.0,
-   "rec_yds": 33.8,
-   "carries": 0.0,
+   "rush_yds": 0.2,
+   "targets": 2.6,
+   "receptions": 1.8,
+   "rec_yds": 18.9,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Keaton Mitchell",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 12.3,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 9.6,
+   "carries": 3.6,
    "tds": 0.2
   },
   {
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "position": "QB",
-   "rush_yds": 15.2,
-   "pass_yds": 178.7,
-   "pass_att": 26.7,
-   "carries": 4.1,
+   "player": "Theo Wease Jr.",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.0,
+   "rec_yds": 12.6,
+   "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "position": "QB",
+   "rush_yds": 16.8,
+   "pass_yds": 210.7,
+   "pass_att": 31.1,
+   "carries": 4.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Tre Harris",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.0,
+   "receptions": 3.3,
+   "rec_yds": 41.1,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Omarion Hampton",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 46.2,
+   "targets": 1.8,
+   "receptions": 1.4,
+   "rec_yds": 8.5,
+   "carries": 12.8,
+   "tds": 0.7
   },
   {
    "player": "Chris Godwin Jr.",
@@ -195,15 +248,25 @@
    "tds": 0.1
   },
   {
-   "player": "Emeka Egbuka",
+   "player": "Bucky Irving",
    "team": "TB",
-   "position": "WR",
-   "rush_yds": 2.1,
-   "targets": 5.8,
-   "receptions": 3.4,
-   "rec_yds": 35.6,
-   "carries": 0.3,
-   "tds": 0.3
+   "position": "RB",
+   "rush_yds": 128.2,
+   "targets": 3.2,
+   "receptions": 2.5,
+   "rec_yds": 13.3,
+   "carries": 23.4,
+   "tds": 1.3
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 15.2,
+   "pass_yds": 178.7,
+   "pass_att": 26.7,
+   "carries": 4.1,
+   "tds": 0.1
   },
   {
    "player": "Tez Johnson",
@@ -217,6 +280,28 @@
    "tds": 0.0
   },
   {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 2.1,
+   "targets": 5.8,
+   "receptions": 3.4,
+   "rec_yds": 35.6,
+   "carries": 0.3,
+   "tds": 0.3
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.7,
+   "receptions": 3.0,
+   "rec_yds": 33.8,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
    "player": "Ted Hurst III",
    "team": "TB",
    "position": "WR",
@@ -226,17 +311,6 @@
    "rec_yds": 30.1,
    "carries": 0.0,
    "tds": 0.2
-  },
-  {
-   "player": "Bucky Irving",
-   "team": "TB",
-   "position": "RB",
-   "rush_yds": 128.2,
-   "targets": 3.2,
-   "receptions": 2.5,
-   "rec_yds": 13.3,
-   "carries": 23.4,
-   "tds": 1.3
   }
  ]
 }
