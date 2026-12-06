@@ -1,93 +1,51 @@
 [
  {
-  "event_id": "c94419ba8fb818fc36a5b21b526aab75",
-  "game_id": null,
-  "away": "Detroit Lions",
-  "home": "Atlanta Falcons",
-  "kickoff_et": "2026-12-06T13:02:28-05:00"
- },
- {
-  "event_id": "ae3429e95ee704c7fd001cade20072d0",
-  "game_id": null,
-  "away": "Washington Commanders",
-  "home": "Tennessee Titans",
-  "kickoff_et": "2026-12-06T13:02:32-05:00"
- },
- {
-  "event_id": "b447fab53534af892f98a74eae26c1c6",
-  "game_id": null,
-  "away": "Cincinnati Bengals",
-  "home": "Cleveland Browns",
-  "kickoff_et": "2026-12-06T13:02:35-05:00"
- },
- {
-  "event_id": "0236f9aa68d65ea03bd1ca025b749c20",
-  "game_id": null,
-  "away": "Jacksonville Jaguars",
-  "home": "Chicago Bears",
-  "kickoff_et": "2026-12-06T13:02:38-05:00"
- },
- {
-  "event_id": "a5495c3360b3bb13da76ba23a675c9ef",
-  "game_id": null,
-  "away": "San Francisco 49ers",
-  "home": "New York Giants",
-  "kickoff_et": "2026-12-06T13:02:47-05:00"
- },
- {
-  "event_id": "f8a92363386bd337975650879086cca6",
-  "game_id": null,
-  "away": "Los Angeles Chargers",
-  "home": "Tampa Bay Buccaneers",
-  "kickoff_et": "2026-12-06T13:02:51-05:00"
- },
- {
-  "event_id": "1ccb61b811b7aae4270df22a67e6459f",
-  "game_id": null,
-  "away": "Green Bay Packers",
-  "home": "New Orleans Saints",
-  "kickoff_et": "2026-12-06T13:02:54-05:00"
- },
- {
   "event_id": "f4897f48a5351881280f7598bd826408",
-  "game_id": null,
+  "game_id": "2026_13_PHI_ARI",
   "away": "Philadelphia Eagles",
   "home": "Arizona Cardinals",
-  "kickoff_et": "2026-12-06T16:05:00-05:00"
+  "kickoff_et": "2026-12-06T16:05:28-05:00"
  },
  {
   "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-  "game_id": null,
+  "game_id": "2026_13_MIA_DEN",
   "away": "Miami Dolphins",
   "home": "Denver Broncos",
-  "kickoff_et": "2026-12-06T16:05:00-05:00"
+  "kickoff_et": "2026-12-06T16:05:34-05:00"
  },
  {
   "event_id": "4116dbff75ab7957b69c2152f204b74d",
   "game_id": "2026_13_BUF_NE",
   "away": "Buffalo Bills",
   "home": "New England Patriots",
-  "kickoff_et": "2026-12-06T16:25:00-05:00"
+  "kickoff_et": "2026-12-06T16:25:30-05:00"
  },
  {
   "event_id": "c186c605febd6370b292469c9151cfb3",
   "game_id": "2026_13_CAR_MIN",
   "away": "Carolina Panthers",
   "home": "Minnesota Vikings",
-  "kickoff_et": "2026-12-06T16:25:00-05:00"
+  "kickoff_et": "2026-12-06T16:25:55-05:00"
  },
  {
   "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-  "game_id": null,
+  "game_id": "2026_13_HOU_PIT",
   "away": "Houston Texans",
   "home": "Pittsburgh Steelers",
   "kickoff_et": "2026-12-06T20:20:00-05:00"
  },
  {
   "event_id": "0db4646c964ecdff19957373fe707546",
-  "game_id": null,
+  "game_id": "2026_13_DAL_SEA",
   "away": "Dallas Cowboys",
   "home": "Seattle Seahawks",
   "kickoff_et": "2026-12-07T20:15:00-05:00"
+ },
+ {
+  "event_id": "bec99e2f2b4c80e345731d69ee38d831",
+  "game_id": "2026_14_TB_BAL",
+  "away": "Tampa Bay Buccaneers",
+  "home": "Baltimore Ravens",
+  "kickoff_et": "2026-12-13T13:00:00-05:00"
  }
 ]

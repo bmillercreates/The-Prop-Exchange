@@ -1,7 +1,7 @@
 {
  "game_id": "2026_13_DAL_SEA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-05T17:08-05:00",
+ "updated_at": "2026-12-06T17:14-05:00",
  "kickoff": "2026-12-07T20:15",
  "weekday": "Monday",
  "away": "DAL",
@@ -15,10 +15,10 @@
   "kickoff_et": "2026-12-07T20:15:00-05:00",
   "covered": false,
   "temp_f": 48,
-  "wind_mph": 10,
-  "gust_mph": 22,
+  "wind_mph": 12,
+  "gust_mph": 31,
   "precip_in": 0.0,
-  "precip_chance": 38
+  "precip_chance": 46
  },
  "teams": {
   "DAL": {
@@ -31,7 +31,7 @@
   "SEA": {
    "implied_pts": 29.2,
    "margin": 7.0,
-   "plays": 62.2,
+   "plays": 62.3,
    "pass_att": 28.4,
    "notes": []
   }
@@ -41,37 +41,36 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "position": "QB",
+   "rush_yds": 10.2,
+   "pass_yds": 224.3,
+   "pass_att": 37.6,
+   "carries": 2.6,
+   "tds": 0.1
+  },
+  {
    "player": "Ryan Flournoy",
    "team": "DAL",
    "position": "WR",
    "rush_yds": 0.4,
    "targets": 4.1,
    "receptions": 2.6,
-   "rec_yds": 27.9,
+   "rec_yds": 28.0,
    "carries": 0.1,
    "tds": 0.2
   },
   {
-   "player": "CeeDee Lamb",
+   "player": "George Pickens",
    "team": "DAL",
    "position": "WR",
-   "rush_yds": 0.5,
-   "targets": 13.3,
-   "receptions": 8.1,
-   "rec_yds": 91.0,
-   "carries": 0.1,
-   "tds": 0.4
-  },
-  {
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "position": "RB",
-   "rush_yds": 49.7,
-   "targets": 3.1,
-   "receptions": 2.6,
-   "rec_yds": 15.1,
-   "carries": 15.5,
-   "tds": 0.9
+   "rush_yds": 1.5,
+   "targets": 10.3,
+   "receptions": 6.0,
+   "rec_yds": 69.8,
+   "carries": 0.2,
+   "tds": 0.3
   },
   {
    "player": "Brevyn Spann-Ford",
@@ -85,25 +84,37 @@
    "tds": 0.1
   },
   {
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "position": "QB",
-   "rush_yds": 10.3,
-   "pass_yds": 224.1,
-   "pass_att": 37.6,
-   "carries": 2.6,
-   "tds": 0.1
-  },
-  {
-   "player": "George Pickens",
+   "player": "CeeDee Lamb",
    "team": "DAL",
    "position": "WR",
-   "rush_yds": 1.5,
-   "targets": 10.3,
-   "receptions": 6.0,
-   "rec_yds": 69.7,
-   "carries": 0.2,
-   "tds": 0.3
+   "rush_yds": 0.5,
+   "targets": 13.3,
+   "receptions": 8.1,
+   "rec_yds": 91.2,
+   "carries": 0.1,
+   "tds": 0.4
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "position": "RB",
+   "rush_yds": 49.7,
+   "targets": 3.1,
+   "receptions": 2.6,
+   "rec_yds": 15.2,
+   "carries": 15.6,
+   "tds": 0.9
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 2.2,
+   "targets": 12.3,
+   "receptions": 9.2,
+   "rec_yds": 152.9,
+   "carries": 0.3,
+   "tds": 0.5
   },
   {
    "player": "AJ Barner",
@@ -112,9 +123,30 @@
    "rush_yds": 0.7,
    "targets": 5.4,
    "receptions": 3.5,
-   "rec_yds": 29.3,
+   "rec_yds": 29.4,
    "carries": 0.5,
    "tds": 1.1
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "position": "QB",
+   "rush_yds": 22.2,
+   "pass_yds": 218.6,
+   "pass_att": 28.4,
+   "carries": 3.7,
+   "tds": 0.0
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "position": "RB",
+   "rush_yds": 126.5,
+   "targets": 2.0,
+   "receptions": 1.5,
+   "rec_yds": 11.0,
+   "carries": 26.1,
+   "tds": 0.3
   },
   {
    "player": "Cooper Kupp",
@@ -137,38 +169,6 @@
    "rec_yds": 23.8,
    "carries": 0.4,
    "tds": 0.2
-  },
-  {
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "rush_yds": 22.2,
-   "pass_yds": 218.4,
-   "pass_att": 28.4,
-   "carries": 3.7,
-   "tds": 0.0
-  },
-  {
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 2.2,
-   "targets": 12.3,
-   "receptions": 9.2,
-   "rec_yds": 153.2,
-   "carries": 0.3,
-   "tds": 0.5
-  },
-  {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "position": "RB",
-   "rush_yds": 126.3,
-   "targets": 2.0,
-   "receptions": 1.5,
-   "rec_yds": 10.9,
-   "carries": 26.1,
-   "tds": 0.3
   }
  ]
 }

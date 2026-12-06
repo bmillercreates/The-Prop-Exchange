@@ -1,11 +1,11 @@
 team,player,position,status,detail,source
+ARI,Jon Gaines II,G,Out,Ankle,espn
+ARI,Max Melton,CB,Out,Foot,espn
+ARI,Eku Leota,LB,Out,Ribs,espn
+ARI,Zaven Collins,LB,Active,"Collins (hip) is active for Sunday's game against the Eagles, Darren Urban of th",espn
+ARI,Joey Aguilar,QB,Out,Coach's Decision,espn
 ARI,Cody Simon,LB,Out,Shoulder,espn
 ARI,Bam Knight,RB,Out,Back,espn
-ARI,Eku Leota,LB,Out,Ribs,espn
-ARI,Max Melton,CB,Out,Foot,espn
-ARI,Jon Gaines II,G,Out,Ankle,espn
-ARI,Zaven Collins,LB,Active,"",espn
-ARI,Joey Aguilar,QB,Out,Coach's Decision,espn
 ARI,Carson Beck,QB,Out,Back,espn
 ARI,Phillip Dorsett II,WR,Active,The Cardinals elevated Dorsett from the practice squad to the active roster Satu,espn
 ARI,Jerome Ford,RB,Active,The Cardinals elevated Ford from the practice squad to the active roster Saturda,espn
@@ -24,11 +24,13 @@ ARI,Elijah Higgins,TE,Active,Higgins failed to catch any of his three targets in
 ARI,Chad Ryland,PK,Active,Ryland made his lone field-goal attempt and both of his extra-point tries during,espn
 ARI,Zay Jones,WR,Active,"Jones reverted to the Cardinals' practice squad Monday, per the NFL's transactio",espn
 ARI,Starling Thomas V,CB,Active,"",espn
+ATL,Andy Dalton,QB,Active,"Dalton, who replaced Michael Penix (shoulder) in the first quarter of Sunday's 2",espn
+ATL,Michael Penix Jr.,QB,Questionable,Shoulder,espn
+ATL,Drake London,WR,Active,London brought in eight of 11 targets for 88 yards and a touchdown in the Falcon,espn
+ATL,Bijan Robinson,RB,Active,Robinson rushed 15 times for 18 yards and brought in six of 11 targets for 74 ya,espn
 ATL,Beaux Collins,WR,Questionable,Concussion,espn
 ATL,Austin Hooper,TE,Questionable,Head,espn
 ATL,Sydney Brown,S,Questionable,Calf,espn
-ATL,Drake London,WR,Active,"London (shoulder) has returned to Sunday's contest against the Lions, Tori McElh",espn
-ATL,Michael Penix Jr.,QB,Out,Shoulder,espn
 ATL,Matthew Bergeron,G,Active,"Bergeron (back) is active for Sunday's game against the Lions, Marc Raimondi of ",espn
 ATL,Jack Strand,QB,Out,Coach's Decision,espn
 ATL,DeMarcco Hellams,S,Active,"Hellams (foot) is active for Sunday's matchup against the Lions, Marc Raimondi o",espn
@@ -43,12 +45,10 @@ ATL,Divine Deablo,LB,Injured Reserve,Hamstring,espn
 ATL,Jam Miller,RB,Active,"The Falcons signed Miller off the practice squad to the active roster Saturday, ",espn
 ATL,Kendal Daniels,LB,Active,"",espn
 ATL,James Pearce Jr.,LB,Active,"",espn
-ATL,Andy Dalton,QB,Active,Head coach Kevin Stefanski said Friday that Dalton will start Sunday's game vers,espn
 ATL,Mike Ford Jr.,CB,Active,"Ford was not mentioned in Wednesday's injury report, Will McFadden of the Falcon",espn
 ATL,Khalil Herbert,RB,Active,Herbert didn't log a touch or target Sunday in a loss to the Vikings.,espn
 ATL,Jammie Robinson,S,Active,Robinson recorded eight tackles (five solo) and an interception on two pass brea,espn
 ATL,Olamide Zaccheaus,WR,Active,Zaccheaus failed to catch his lone target in Sunday's 28-14 loss to the Vikings.,espn
-ATL,Charlie Woerner,TE,Active,Woerner caught both of his targets for 10 yards and rushed once for 11 yards in ,espn
 BAL,Roquan Smith,LB,Active,"Smith recorded nine tackles (one solo), including 0.5 sacks, in Sunday's 26-23 o",espn
 BAL,T.J. Tampa,CB,Active,Tampa recorded 11 tackles (five solo) and two pass breakups in Sunday's 26-23 ov,espn
 BAL,Ethan Burke,LB,Active,"Burke recorded six tackles (two solo), including 2.5 sacks, in Sunday's 26-23 ov",espn
@@ -74,12 +74,12 @@ BAL,Zay Flowers,WR,Active,Flowers caught five of seven targets for 110 yards and
 BAL,Derrick Henry,RB,Active,Henry carried the ball 20 times for 83 yards and caught one of three targets for,espn
 BAL,Marlon Humphrey,CB,Active,Humphrey is warming up with Ravens' starters at cornerback ahead of Sunday's mat,espn
 BAL,Elijah Sarratt,WR,Active,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.,espn
+BUF,Christian Benford,CB,Active,Benford (groin) is active for Sunday's game against the Patriots.,espn
 BUF,T.J. Sanders,DT,Out,Shoulder,espn
+BUF,Keon Coleman,WR,Out,Coach's Decision,espn
 BUF,Jalon Kilgore,S,Out,Coach's Decision,espn
 BUF,Mike Danna,DE,Out,Coach's Decision,espn
-BUF,Christian Benford,CB,Active,"",espn
 BUF,Jude Bowry,OT,Out,Coach's Decision,espn
-BUF,Keon Coleman,WR,Out,Coach's Decision,espn
 BUF,James Cook III,RB,Active,"Cook (illness) returned to practice Friday, Matt Parrino of The Syracuse Post-St",espn
 BUF,Joshua Palmer,WR,Injured Reserve,Hamstring,espn
 BUF,Skyler Bell,WR,Active,"",espn
@@ -99,11 +99,16 @@ BUF,Josh Allen,QB,Active,Allen completed 10 of 21 passes for 81 yards with no to
 BUF,Dorian Williams,LB,Active,Williams (calf) is active for Thursday's game against the Chiefs.,espn
 BUF,O'Cyrus Torrence,G,Active,"",espn
 BUF,Spencer Brown,OT,Active,"",espn
-CAR,Jonathon Brooks,RB,Active,"Brooks (groin) is ""expected to return"" Sunday against the Vikings, Adam Schefter",espn
-CAR,Rasheed Walker,OT,Questionable,Groin,espn
-CAR,Monroe Freeling,OT,Questionable,Knee,espn
-CAR,Bobby Okereke,LB,Questionable,Foot,espn
-CAR,Feleipe Franks,TE,Questionable,Wrist,espn
+CAR,Monroe Freeling,OT,Active,"Freeling (knee) is active for Sunday's game against the Vikings, Darin Gantt of ",espn
+CAR,Rasheed Walker,OT,Active,"Walker (groin) is active for Sunday's game against the Vikings, Darin Gantt of t",espn
+CAR,Bobby Okereke,LB,Active,"Okereke (foot) is active for Sunday's game against the Vikings, Darin Gantt of t",espn
+CAR,Ja'Tavion Sanders,TE,Out,Coach's Decision,espn
+CAR,Haynes King,QB,Out,Coach's Decision,espn
+CAR,Aaron Hall,DT,Out,Coach's Decision,espn
+CAR,Sam Hecht,C,Out,Coach's Decision,espn
+CAR,TeRah Edwards,DT,Out,Coach's Decision,espn
+CAR,Feleipe Franks,TE,Active,"",espn
+CAR,Jonathon Brooks,RB,Active,"Brooks (groin) is active for Sunday's Week 13 matchup against the Vikings, Darin",espn
 CAR,Jaelan Phillips,LB,Active,"",espn
 CAR,Tommy Tremble,TE,Active,Tremble (knee) doesn't have an injury designation for Sunday's game at Minnesota,espn
 CAR,Darren Waller,TE,Active,Waller (knee) doesn't have an injury designation for Sunday's game at Minnesota.,espn
@@ -118,12 +123,7 @@ CAR,Jaycee Horn,CB,Injured Reserve,Quadriceps,espn
 CAR,Tershawn Wharton,DT,Active,"Wharton recorded four tackles (two solo), including 2.0 sacks, in Monday night's",espn
 CAR,Zakee Wheatley,S,Active,Wheatley recorded six tackles (three solo) and an interception in Monday night's,espn
 CAR,Tyrel Dodson,LB,Active,"Dodson recorded nine tackles (seven solo), including 1.0 sacks, and an intercept",espn
-CAR,TeRah Edwards,DT,Active,"",espn
 CAR,Marco Wilson,CB,Active,"",espn
-CAR,Haynes King,QB,Active,"",espn
-CAR,Sam Hecht,C,Active,"",espn
-CAR,Bryce Young,QB,Active,Young completed 22 of 29 passes for 304 yards with two touchdowns and no interce,espn
-CAR,Tetairoa McMillan,WR,Active,McMillan secured all six targets for 77 yards and committed a fumble recovered b,espn
 CHI,Josh Blackwell,CB,Questionable,Ankle,espn
 CHI,Darnell Wright,OT,Active,Wight (calf) is active for Sunday's matchup against the Jaguars.,espn
 CHI,Case Keenum,QB,Out,Coach's Decision,espn
@@ -149,7 +149,8 @@ CHI,Cairo Santos,PK,Active,Santos converted his only field-goal attempt and all 
 CHI,Rome Odunze,WR,Active,Odunze caught six of nine targets for 87 yards and two touchdowns in Thursday's ,espn
 CHI,Luther Burden III,WR,Active,Burden caught three of seven targets for 44 yards in Thursday's 39-35 win over t,espn
 CHI,Kyle Monangai,RB,Active,Monangai carried the ball eight times for 15 yards and two touchdowns and caught,espn
-CIN,Joe Burrow,QB,Active,Burrow (ankle) is listed as active for Sunday's game against the Browns.,espn
+CIN,Joe Burrow,QB,Active,Burrow completed 24 of 46 passes for 306 yards with no touchdowns and one interc,espn
+CIN,Ja'Marr Chase,WR,Active,Chase secured 12 of 23 targets for 172 yards in the Bengals' 27-10 loss to the B,espn
 CIN,Tee Higgins,WR,Out,Hamstring,espn
 CIN,Connor Lew,C,Out,Coach's Decision,espn
 CIN,Brian Parker II,OT,Out,Coach's Decision,espn
@@ -171,9 +172,11 @@ CIN,Mike Gesicki,TE,Active,Gesicki caught one pass for 11 yards on two targets i
 CIN,Andrei Iosivas,WR,Active,Iosivas caught two of three targets for 51 yards in Sunday's 19-9 win over the S,espn
 CIN,Samaje Perine,RB,Active,Perine carried the ball 14 times for 64 yards in Sunday's 19-9 win over the Sain,espn
 CIN,Chase Brown,RB,Active,Brown carried the ball 12 times for 27 yards and caught one of two targets for t,espn
-CIN,Ja'Marr Chase,WR,Active,Chase caught just one of five targets for 15 yards in Sunday's 19-9 win over the,espn
 CIN,Kyle Dugger,S,Active,Dugger (quadriceps) was not listed on the Bengals' injury report Wednesday.,espn
 CIN,Cam Grandy,TE,Active,"",espn
+CLE,Carson Schwesinger,LB,Questionable,Lower Leg,espn
+CLE,Quinshon Judkins,RB,Active,"",espn
+CLE,Toriano Pride Jr.,CB,Questionable,Concussion,espn
 CLE,Taylen Green,QB,Out,Coach's Decision,espn
 CLE,Denzel Boston,WR,Active,Boston (quadriceps) is listed as active for Sunday's game against the Bengals.,espn
 CLE,Malachi Corley,WR,Out,Quadriceps,espn
@@ -194,11 +197,8 @@ CLE,KC Concepcion,WR,Active,Concepcion (hamstring) doesn't carry an injury desig
 CLE,Grant Delpit,S,Active,"Delpit (quadriceps) was a full participant in practice Thursday, Mary Kay Cabot ",espn
 CLE,Dillon Bell,WR,Active,The Browns signed Bell off the Vikings' practice squad Tuesday.,espn
 CLE,Maliek Collins,DT,Active,"Collins recorded four tackles (two solo), including 2.0 sacks, in Sunday night's",espn
-CLE,Carson Schwesinger,LB,Active,"Schwesinger recorded 14 tackles (seven solo), including 2.0 sacks, and a pass br",espn
 CLE,Tylan Wallace,WR,Active,Wallace caught three of his six targets for 42 yards in the Browns' 16-13 loss t,espn
 CLE,Raheim Sanders,RB,Active,Sanders didn't record any offensive stats during Cleveland's loss to the Raiders,espn
-CLE,Dylan Sampson,RB,Active,Sampson rushed three times for 11 yards while catching three of five targets for,espn
-CLE,Andre Szmyt,PK,Active,Szmyt made both of his field-goal attempts and his sole PAT in the Browns' 16-13,espn
 DAL,Tyler Booker,G,Questionable,Ankle,espn
 DAL,LT Overton,DT,Out,Shoulder,espn
 DAL,P.J. Locke,S,Active,Locke (concussion) carries no injury designation into Monday's game against the ,espn
@@ -224,11 +224,12 @@ DAL,Brandon Aubrey,PK,Active,Aubrey converted one of his two field-goal attempts
 DAL,George Pickens,WR,Active,Pickens caught five of nine targets for 67 yards in Thursday's 39-38 loss to the,espn
 DAL,CeeDee Lamb,WR,Active,Lamb caught seven of 11 targets for 134 yards in Thursday's 39-38 loss to the Ea,espn
 DAL,Javonte Williams,RB,Active,Williams carried the ball 29 times for 101 yards and two touchdowns while catchi,espn
+DEN,Nate Adkins,TE,Active,"",espn
+DEN,Sam Ehlinger,QB,Out,Coach's Decision,espn
 DEN,RJ Harvey,RB,Active,Harvey (knee) is listed as active for Sunday's game against the Dolphins.,espn
 DEN,Taylor Rapp,S,Out,Coach's Decision,espn
 DEN,Lil'Jordan Humphrey,WR,Out,Coach's Decision,espn
 DEN,Kage Casey,OT,Out,Coach's Decision,espn
-DEN,Sam Ehlinger,QB,Out,Coach's Decision,espn
 DEN,Dallen Bentley,TE,Out,Coach's Decision,espn
 DEN,Caleb Lohner,TE,Injured Reserve,Foot,espn
 DEN,Ja'Quan McMillian,CB,Active,"McMillian and the Broncos agreed Thursday on a four-year, $52 million contract e",espn
@@ -237,7 +238,6 @@ DEN,Gavin Ortega,OT,Active,"",espn
 DEN,Talanoa Hufanga,S,Active,Hufanga logged eight tackles (one solo) Friday in a loss to the Steelers.,espn
 DEN,Alex Singleton,LB,Active,Singleton tallied 13 tackles (three solo) Friday in a loss to the Steelers.,espn
 DEN,Adam Trautman,TE,Active,Trautman caught both of his targets for 17 yards Friday in a loss to Pittsburgh.,espn
-DEN,Nate Adkins,TE,Active,Adkins caught one pass for six yards on two targets in Friday's loss to the Stee,espn
 DEN,Marvin Mims Jr.,WR,Active,Mims wasn't targeted in Friday's loss to the Steelers. He rushed one time for mi,espn
 DEN,Tyler Badie,RB,Active,Badie carried once for 11 yards and returned four kickoffs for 94 yards Friday i,espn
 DEN,Troy Franklin,WR,Active,Franklin caught his lone target for one yard in Friday's loss to the Steelers.,espn
@@ -249,7 +249,9 @@ DEN,Bo Nix,QB,Active,"Nix completed 22 of 40 passes for 169 yards, no touchdowns
 DEN,Jaylen Waddle,WR,Active,Waddle caught five of eight targets for 53 yards in Friday's 27-5 loss to the St,espn
 DEN,Jonah Coleman,RB,Active,Coleman rushed 15 times for 26 yards and caught eight of 10 targets for 46 yards,espn
 DEN,Sai'vion Jones,DE,Injured Reserve,Hamstring,espn
-DET,Penei Sewell,OT,Questionable,Knee,espn
+DET,Amon-Ra St. Brown,WR,Active,St. Brown brought in six of nine targets for 61 yards in the Lions' 20-12 win ov,espn
+DET,Jahmyr Gibbs,RB,Questionable,Ankle,espn
+DET,Penei Sewell,OT,Questionable,Knee - MCL,espn
 DET,Jameson Williams,WR,Active,Williams (arm) made a brief exit during Sunday's game in Atlanta but returned to,espn
 DET,Tate Ratledge,G,Active,Ratledge (knee) is active for Sunday's game against the Falcons.,espn
 DET,DJ Wonnum,LB,Active,Wonnum (back) is  active for Sunday's game against the Falcons.,espn
@@ -272,8 +274,8 @@ DET,Sione Vaki,RB,Active,Vaki carried the ball six times for 19 yards and hauled
 DET,Jake Bates,PK,Active,Bates made both of his field-goal attempts and three of his four extra-point tri,espn
 DET,Sam LaPorta,TE,Active,LaPorta caught four of five targets for 44 yards and a touchdown in Thursday's 3,espn
 DET,Jared Goff,QB,Active,Goff completed 25 of 36 passes for 313 yards and one touchdown with one intercep,espn
-DET,Amon-Ra St. Brown,WR,Active,St. Brown caught seven of 10 targets for 146 yards in Thursday's 39-35 loss to t,espn
-DET,Jahmyr Gibbs,RB,Active,Gibbs carried the ball 21 times for 205 yards and three touchdowns while catchin,espn
+GB,Matthew Golden,WR,Active,"Golden (ankle) returned to Sunday's game against the Saints, Weston Hodkiewicz o",espn
+GB,Aaron Banks,G,Questionable,Elbow,espn
 GB,Sean Rhyan,G,Active,"Rhyan (ankle) has returned to Sunday's game against the Saints, Rob Demovsky of ",espn
 GB,Kevin Zeitler,G,Out,Back,espn
 GB,Zaire Franklin,LB,Active,"Franklin (shin) is active for Sunday's game against the Saints, Mike Spofford of",espn
@@ -288,7 +290,6 @@ GB,Donovan Jennings,G,Out,Coach's Decision,espn
 GB,Mekhi Becton,G,Out,Coach's Decision,espn
 GB,Christian Watson,WR,Active,"Watson (concussion/ribs) is active for Sunday's game against the Saints, Mike Sp",espn
 GB,Josh Jacobs,RB,Active,"Jacobs (finger) remains listed as questionable but ""is slated to return"" Sunday ",espn
-GB,Matthew Golden,WR,Active,"Golden (ankle) remains listed as questionable but will be ""good to go"" for Sunda",espn
 GB,Jonathan Ford,DT,Injured Reserve,Calf,espn
 GB,Micah Parsons,DE,Active,Parsons (knee) doesn't have an injury designation for Sunday's game against the ,espn
 GB,Chris McClellan,DT,Active,"",espn
@@ -298,7 +299,6 @@ GB,Isaiah McDuffie,LB,Active,McDuffie logged nine tackles (four solo) in the Pac
 GB,Evan Williams,S,Active,Williams made nine tackles (eight solo) in the Packers' 26-13 loss to the Rams o,espn
 GB,Ty'Ron Hopper,LB,Active,Hopper logged nine tackles (four solo) and one pass defensed for an interception,espn
 GB,Trey Smack,PK,Active,Smack made both of his field-goal tries and his lone extra-point attempt Wednesd,espn
-GB,Skyy Moore,WR,Active,Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday i,espn
 HOU,Tank Dell,WR,Questionable,Shoulder,espn
 HOU,Marvin Harrison Jr.,WR,Questionable,Hamstring,espn
 HOU,Chad Muma,LB,Active,The Texans signed Muma off the practice squad to the active roster Saturday.,espn
@@ -349,7 +349,9 @@ IND,Sauce Gardner,CB,Active,Gardner (calf) was a full participant in Wednesday's
 IND,Alec Pierce,WR,Injured Reserve,Heel,espn
 IND,Carl Lawson,DE,Active,Indianapolis signed Lawson from its practice squad to its 53-man roster Tuesday.,espn
 IND,Pharaoh Brown,TE,Active,Brown went without a target while playing eight of the Colts' 50 offensive snaps,espn
+JAX,Cole Van Lanen,OT,Questionable,Knee,espn
 JAX,Caleb Ransaw,S,Questionable,Concussion,espn
+JAX,Jalen McLeod,LB,Questionable,Concussion,espn
 JAX,Patrick Mekari,G,Active,Mekari (back) is active for Sunday's game against the Bears.,espn
 JAX,Kaevon Merriweather,S,Out,Foot,espn
 JAX,Albert Regis,DT,Out,Coach's Decision,espn
@@ -372,8 +374,6 @@ JAX,LeQuint Allen Jr.,RB,Active,Allen logged a one-yard carry and caught both of
 JAX,Josh Hines-Allen,DE,Active,"Hines-Allen recorded seven tackles (one solo), including 1.5 sacks, and a pass b",espn
 JAX,Nate Boerkircher,TE,Active,Boerkircher caught his only target for three yards during Sunday's 37-20 win ove,espn
 JAX,Cam Little,PK,Active,Little went 3-for-3 on field-goal attempts and made all four of his PATs during ,espn
-JAX,Matt Dickerson,DE,Active,"",espn
-JAX,Danny Striggow,DE,Active,"",espn
 KC,George Karlaftis,DE,Active,"Karlaftis made three tackles (two solo), including 1.0 sacks, in the Chiefs' 17-",espn
 KC,Chris Jones,DT,Active,"Jones logged three tackles (two solo), including 2.0 sacks, in the Chiefs' 17-10",espn
 KC,Jaydn Ott,RB,Active,Ott played three snaps on special teams and didn't show up in the box score othe,espn
@@ -474,14 +474,15 @@ LAR,Kam Curl,S,Active,Curl holds no injury designation ahead of Thursday night's
 LAR,Steve Avila,G,Active,Avila (hamstring) was a full participant in practice Tuesday,espn
 LAR,Kobie Turner,DE,Active,Turner made three tackles (one solo) in the Rams' 26-13 win over the Packers on ,espn
 LAR,Bill Murray,G,Injured Reserve,Achilles,espn
+MIA,Ollie Gordon II,RB,Active,"",espn
+MIA,Zayne Anderson,S,Active,Anderson (neck) is active for Sunday's game against the Broncos.,espn
+MIA,Willie Gay Jr.,LB,Out,Neck,espn
+MIA,JuJu Brents,CB,Out,Neck,espn
 MIA,Bradley Pinion,P,Out,Groin,espn
 MIA,Jared Wayne,WR,Out,Quadriceps,espn
-MIA,Willie Gay Jr.,LB,Out,Neck,espn
 MIA,Christian Haynes,G,Out,Coach's Decision,espn
 MIA,Austin Jackson,OT,Out,Elbow,espn
 MIA,Justin Joly,TE,Out,Coach's Decision,espn
-MIA,JuJu Brents,CB,Out,Neck,espn
-MIA,Zayne Anderson,S,Active,"",espn
 MIA,Aaron Brewer,C,Active,"",espn
 MIA,Daniel Carlson,PK,Active,The Dolphins signed Carlson off the practice squad to the active roster Saturday,espn
 MIA,Jacob Rodriguez,LB,Active,Rodriguez (hand) does not have an injury designation heading into Sunday's game ,espn
@@ -491,7 +492,6 @@ MIA,Greg Dulcich,TE,Active,"Dulcich (knee) doesn't have an injury designation fo
 MIA,Jaylin Simpson,S,Active,"",espn
 MIA,Dante Trader Jr.,S,Active,"",espn
 MIA,Malik Willis,QB,Injured Reserve,Abdomen,espn
-MIA,Ollie Gordon II,RB,Active,"Gordon (ankle) was a full participant in Thursday's practice, David Furones of t",espn
 MIA,Jalen Reagor,WR,Active,The Dolphins signed Reagor to the active roster from the practice squad Thursday,espn
 MIA,Jalen Tolbert,WR,Active,Tolbert failed to haul in his lone target during the Dolphins' 23-12 loss to the,espn
 MIA,Ronnie Harrison Jr.,LB,Injured Reserve,Wrist,espn
@@ -499,11 +499,14 @@ MIA,Malik Washington,WR,Injured Reserve,Knee - ACL,espn
 MIA,DJ Herman,FB,Active,Herman played 27 of the Dolphins' 73 snaps on offense and registered two recepti,espn
 MIA,Kaytron Allen,RB,Active,Allen didn't play any offensive snaps in Sunday's 23-12 loss to the Jets.,espn
 MIA,Kevin Coleman Jr.,WR,Active,Coleman caught one pass for zero yards on four targets in Sunday's 23-12 loss to,espn
-MIN,Jordan Addison,WR,Questionable,Thumb,espn
-MIN,Christian Darrisaw,OT,Questionable,Shoulder,espn
+MIN,Myles Price,WR,Out,Groin,espn
+MIN,Christian Darrisaw,OT,Active,"Darrisaw (shoulder) is active for Sunday's game against the Panthers, Craig Pete",espn
+MIN,Carson Wentz,QB,Out,Coach's Decision,espn
 MIN,Isaiah Rodgers,CB,Out,Thigh,espn
+MIN,Henry Byrd,G,Out,Coach's Decision,espn
 MIN,Blake Cashman,LB,Out,Back,espn
-MIN,Myles Price,WR,Questionable,Groin,espn
+MIN,Max Brosmer,QB,Out,Coach's Decision,espn
+MIN,Jordan Addison,WR,Active,"Addison (thumb) is active for Sunday's game against the Panthers, Ben Goessling ",espn
 MIN,Jalen Redmond,DT,Active,"",espn
 MIN,Ivan Pace Jr.,LB,Active,Pace recorded 10 tackles (seven solo) in Sunday's 28-14 win over the Falcons.,espn
 MIN,Byron Murphy Jr.,CB,Active,Murphy recorded five tackles (four solo) and an interception in Sunday's 28-14 w,espn
@@ -515,28 +518,29 @@ MIN,Kyler Murray,QB,Active,Murray didn't play in Sunday's game against the Falco
 MIN,Tai Felton,WR,Active,Felton failed to catch his lone target and rushed one time for 11 yards in Sunda,espn
 MIN,Will Reichard,PK,Active,Reichard made all four of his extra-point attempts in Sunday's 28-14 win over th,espn
 MIN,Cody White,WR,Active,"The Vikings claimed White off waivers from the Raiders on Monday, Aaron Wilson o",espn
-MIN,Max Brosmer,QB,Active,"",espn
 MIN,Theo Jackson,S,Active,"",espn
 MIN,Kirk Cousins,QB,Active,Cousins completed 19 of 29 passes for 186 yards with a touchdown and an intercep,espn
 MIN,T.J. Hockenson,TE,Active,Hockenson brought in five of six targets for 73 yards and a touchdown in the Vik,espn
 MIN,Aaron Jones Sr.,RB,Active,Jones rushed nine times for 40 yards and a touchdown and brought in all three ta,espn
 MIN,Jordan Mason,RB,Active,Mason rushed 12 times for 58 yards and a touchdown and brought in his only targe,espn
 MIN,Justin Jefferson,WR,Active,Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win ,espn
-MIN,Carson Wentz,QB,Active,Wentz (coach's decision) is inactive as the emergency third quarterback for Sund,espn
-MIN,Harrison Smith,S,Active,Smith (thigh) is active for Sunday's game against the Falcons.,espn
-NE,Romeo Doubs,WR,Questionable,Shoulder,espn
-NE,Will Campbell,OT,Active,Campbell (ankle) is questionable for Sunday's game against the Bills but is expe,espn
-NE,Christian Barmore,DT,Out,Knee,espn
+NE,Will Campbell,OT,Active,Campbell (ankle) is active for Sunday's game against the Bills.,espn
+NE,Christian Elliss,LB,Active,Elliss (foot) is active for Sunday's game against the Bills.,espn
+NE,Romeo Doubs,WR,Active,"Doubs (shoulder) is listed as active for Sunday's game against the Bills, Mark D",espn
+NE,Karon Prunty,CB,Out,Coach's Decision,espn
+NE,Drake Maye,QB,Out,Lower Leg,espn
+NE,Marcus Bryant,OT,Out,Coach's Decision,espn
+NE,Dametrious Crownover,OT,Out,Coach's Decision,espn
 NE,Carlton Davis III,CB,Out,Knee,espn
-NE,Christian Elliss,LB,Questionable,Foot,espn
+NE,Alijah Vera-Tucker,G,Active,"",espn
+NE,Jared Wilson,C,Active,"",espn
+NE,Charles Woods,CB,Active,"",espn
+NE,Christian Barmore,DT,Out,Knee,espn
 NE,Mack Hollins,WR,Active,Hollins (ankle) was a full practice participant Friday and doesn't have an injur,espn
 NE,Reggie Gilliam,FB,Active,"",espn
 NE,Morgan Moses,OT,Active,"",espn
-NE,Charles Woods,CB,Questionable,Ankle,espn
-NE,Jared Wilson,C,Questionable,questionable,espn
 NE,A.J. Brown,WR,Injured Reserve,Hamstring,espn
 NE,Walter Rouse,OL,Active,Rouse was not listed on Wednesday's injury report.,espn
-NE,Alijah Vera-Tucker,G,Questionable,Hamstring,espn
 NE,TreVeyon Henderson,RB,Injured Reserve,Illness,espn
 NE,Dre'Mont Jones,DE,Active,"Jones posted seven tackles (four solo), including 1.0 sacks, a forced fumble and",espn
 NE,Efton Chism III,WR,Active,Chism wasn't targeted in Sunday's 35-10 win over the Chargers.,espn
@@ -545,10 +549,6 @@ NE,Lan Larison,RB,Active,Larison rushed two times for four yards in Sunday's 35-
 NE,DeMario Douglas,WR,Active,Douglas caught two of three passes for 18 yards during the Patriots' 35-10 win o,espn
 NE,Corey Kiner,RB,Active,Kiner turned seven carries into 28 yards and returned two kickoffs for 53 yards ,espn
 NE,Andy Borregales,PK,Active,Borregales made all five of his extra-point tries during the Patriots' 35-10 win,espn
-NE,Drake Maye,QB,Out,Lower Leg,espn
-NE,Joshua Farmer,DT,Active,"",espn
-NE,Marcus Bryant,OT,Active,"",espn
-NE,Dametrious Crownover,OT,Active,"",espn
 NO,Barion Brown,WR,Questionable,Knee,espn
 NO,CJ Donaldson,RB,Questionable,Knee,espn
 NO,Quincy Riley,CB,Out,Back,espn
@@ -574,6 +574,8 @@ NO,Jordyn Tyson,WR,Active,Tyson caught three of seven targets for 38 yards in Su
 NO,Chris Olave,WR,Active,Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Beng,espn
 NO,Mike Reid,CB,Active,"",espn
 NO,Pete Werner,LB,Active,Werner (hamstring) does not carry an official injury designation ahead of Sunday,espn
+NYG,Dru Phillips,CB,Active,"Phillips (head) was cleared to return to Sunday's game against the 49ers, Dan Du",espn
+NYG,Colton Hood,CB,Out,Concussion,espn
 NYG,Devin Singletary,RB,Active,Singletary worked as the Giants' starting running back during warmups prior to S,espn
 NYG,Francis Mauigoa,OT,Out,Neck,espn
 NYG,Deonte Banks,CB,Active,"Banks (hamstring) is active for Sunday's game against the 49ers, Dan Salomone of",espn
@@ -590,11 +592,9 @@ NYG,Elijah Campbell,S,Active,Campbell (hamstring) does not carry an injury desig
 NYG,Jaxson Dart,QB,Injured Reserve,Knee - Meniscus,espn
 NYG,Jordan Stout,P,Active,"",espn
 NYG,Jameis Winston,QB,Active,Winston (hamstring) doesn't have an injury designation for Sunday's game against,espn
-NYG,Dru Phillips,CB,Active,"Phillips (neck) was a full participant in Thursday's practice, Matt Citak of the",espn
 NYG,Jevon Holland,S,Active,"",espn
 NYG,DJ Reader,DT,Active,"",espn
 NYG,Tyler Nubin,S,Active,Nubin (head) was not listed on the Giants' injury report Wednesday.,espn
-NYG,Colton Hood,CB,Active,Hood was not listed on Wednesday's injury report.,espn
 NYG,Shelby Harris,DT,Active,"Harris was not listed on Wednesday's injury report, Pat Leonard of the New York ",espn
 NYG,Von Miller,LB,Active,"The Giants claimed Miller off waivers from the Cowboys on Wednesday, Jonathan Jo",espn
 NYG,Micah McFadden,LB,Active,McFadden totaled 11 tackles (three solo) Sunday in a 34-30 win over the Colts.,espn
@@ -624,8 +624,9 @@ NYJ,David Onyemata,DT,Injured Reserve,Abdomen,espn
 NYJ,Dylan Parham,G,Active,"",espn
 NYJ,Joseph Ossai,DE,Active,"",espn
 NYJ,Jeremy Ruckert,TE,Active,Ruckert went without a target while logging 16 of the Jets' 60 snaps on offense ,espn
-PHI,DeVonta Smith,WR,Active,Smith (glute/elbow) is listed as active Sunday in Arizona.,espn
+PHI,Jeremiah Trotter Jr.,LB,Questionable,Concussion,espn
 PHI,Cole Payton,QB,Out,Coach's Decision,espn
+PHI,DeVonta Smith,WR,Active,Smith (glute/elbow) is listed as active Sunday in Arizona.,espn
 PHI,Jonathan Jones,CB,Out,Ankle,espn
 PHI,Ajani Cornelius,OT,Out,Coach's Decision,espn
 PHI,A.J. Epenesa,DE,Out,Coach's Decision,espn
@@ -645,7 +646,6 @@ PHI,Michael Carter II,CB,Active,"",espn
 PHI,Gabe Hall,DT,Active,Hall (wrist) was a full participant at the Eagles' practice Wednesday.,espn
 PHI,Grant Calcaterra,TE,Active,"",espn
 PHI,Byron Young,DT,Active,Young registered nine tackles (five solo) during the Eagles' 39-38 win over the ,espn
-PHI,Jeremiah Trotter Jr.,LB,Active,"Trotter posted 12 tackles (seven solo), including 1.0 sacks, during the Eagles' ",espn
 PHI,Eli Stowers,TE,Active,Stowers wasn't targeted in Thursday's win over the Cowboys.,espn
 PHI,Zach Ertz,TE,Active,Ertz wasn't targeted in Thursday's win over the Cowboys.,espn
 PHI,Johnny Mundt,TE,Active,Mundt wasn't targeted in Thursday's win over the Cowboys.,espn
@@ -674,8 +674,11 @@ PIT,Max Hurleman,WR,Active,Hurleman wasn't targeted in Friday's win over the Bro
 PIT,Chris Boswell,PK,Active,Boswell converted both of his field-goal tries and made all three of his extra-p,espn
 PIT,Roman Wilson,WR,Active,Wilson brought in his lone target for 37 yards during the Steelers' 27-5 win ove,espn
 PIT,Darnell Washington,TE,Active,Washington played 37 of the Steelers' 48 offensive snaps but didn't show up in t,espn
+SF,Brock Purdy,QB,Active,Purdy (ankle/personal) completed 25 of 34 passes for 308 yards and four touchdow,espn
+SF,Christian McCaffrey,RB,Active,McCaffrey rushed 15 times for 95 yards while catching five of eight targets for ,espn
+SF,Malik Mustapha,S,Out,Forearm,espn
+SF,C.J. West,DT,Questionable,Knee,espn
 SF,Keenan Allen,WR,Active,"Allen (undisclosed) returned to Sunday's contest at the Giants, Evan Barnes of N",espn
-SF,Malik Mustapha,S,Questionable,Forearm,espn
 SF,Dominick Puni,G,Out,Knee,espn
 SF,DeForest Buckner,DT,Active,"Buckner (neck) is active for Sunday's game against the Giants, Brooke Evans of t",espn
 SF,Mac Jones,QB,Active,"Jones (ankle) is active for Sunday's game at the Giants, Brooke Evans of the 49e",espn
@@ -684,12 +687,10 @@ SF,Deebo Samuel Sr.,WR,Out,Shoulder,espn
 SF,Khalid Kareem,DE,Out,Coach's Decision,espn
 SF,Ephesians Prysock,CB,Out,Coach's Decision,espn
 SF,Mike Evans,WR,Active,"Evans (Achilles) is listed as active Sunday at the Giants, Nick Wagoner of ESPN.",espn
-SF,Brock Purdy,QB,Active,Purdy (personal) has joined the 49ers in New Jersey and will start Sunday's game,espn
 SF,Siran Neal,S,Active,Neal (knee/foot) does not have any injury designation ahead of Sunday's game aga,espn
 SF,Renardo Green,CB,Active,Green (knee) does not carry an injury designation into Sunday's game against the,espn
 SF,Ji'Ayir Brown,S,Active,Brown (illness) does not carry an injury designation into Sunday's game against ,espn
 SF,Dre Greenlaw,LB,Active,Greenlaw (neck) does not have an injury designation for Sunday's game against th,espn
-SF,C.J. West,DT,Active,"",espn
 SF,Upton Stout,CB,Active,"",espn
 SF,Jordan Watkins,WR,Active,Watkins (groin) doesn't have an injury designation for Sunday's game at the Gian,espn
 SF,De'Zhaun Stribling,WR,Injured Reserve,Ankle,espn
@@ -698,7 +699,6 @@ SF,Demarcus Robinson,WR,Active,"Robinson played 20 snaps (17 on offense, three o
 SF,Nick Bosa,DE,Active,"Bosa recorded four tackles (one solo), including 2.0 sacks, in Sunday's 20-17 wi",espn
 SF,Osa Odighizuwa,DT,Active,"Odighizuwa recorded four tackles (two solo), including 2.5 sacks, in Sunday's 20",espn
 SF,Jordan James,RB,Active,James didn't play any offensive snaps in Sunday's 20-17 win over the Seahawks.,espn
-SF,Kaelon Black,RB,Active,Black rushed three times for six yards during Sunday's 20-17 win over the Seahaw,espn
 SEA,Anthony Bradford,G,Out,Knee,espn
 SEA,Jarran Reed,DT,Out,Toe,espn
 SEA,Abraham Lucas,OT,Out,Ankle,espn
@@ -774,7 +774,12 @@ TEN,Brandon Crenshaw-Dickson,OT,Active,"",espn
 TEN,Nazir Stackhouse,DT,Active,"",espn
 TEN,Corey Thornton,CB,Active,"",espn
 TEN,Nicholas Singleton,RB,Active,Singleton carried once for three yards while playing three of the Titans' 70 sna,espn
-WAS,Jayden Daniels,QB,Out,Ankle,espn
+WAS,Chig Okonkwo,TE,Active,Okonkwo caught two of six targets for 12 yards in Sunday's 27-20 loss to the Tit,espn
+WAS,Jayden Daniels,QB,Questionable,Ankle,espn
+WAS,Treylon Burks,WR,Active,Burks caught two of three targets for 76 yards in Sunday's 27-20 loss to the Tit,espn
+WAS,Stefon Diggs,WR,Active,Diggs caught three of five targets for 30 yards in Sunday's 27-20 loss to the Ti,espn
+WAS,Jacory Croskey-Merritt,RB,Active,Croskey-Merritt carried the ball 14 times for 45 yards and a touchdown and caugh,espn
+WAS,Marcus Mariota,QB,Active,Mariota completed 14 of 24 passes for 240 yards without a touchdown or intercept,espn
 WAS,Lucas Patrick,G,Active,Patrick (back) is active for Sunday's game against the Titans.,espn
 WAS,Athan Kaliakmanis,QB,Out,Coach's Decision,espn
 WAS,Robert Henry Jr.,RB,Out,Coach's Decision,espn
@@ -786,16 +791,11 @@ WAS,Esa Pole,OT,Out,Coach's Decision,espn
 WAS,Ale Kaho,LB,Injured Reserve,Hamstring,espn
 WAS,Nick DeGennaro,WR,Active,The Commanders elevated DeGennaro from the practice squad to the active roster S,espn
 WAS,Dyami Brown,WR,Active,The Commanders activated Brown (calf) from injured reserve Saturday and removed ,espn
-WAS,Treylon Burks,WR,Active,Burks (hip) doesn't have an injury designation for Sunday's matchup with Tenness,espn
 WAS,Austin Ekeler,RB,Active,"Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Z",espn
 WAS,Andrew Wylie,G,Active,"",espn
 WAS,Sam Cosmi,G,Active,"",espn
 WAS,Odafe Oweh,LB,Active,"",espn
-WAS,Marcus Mariota,QB,Active,Mariota took the field for the Commanders' final three snaps of Sunday's 27-17 w,espn
 WAS,Ben Sinnott,TE,Active,Sinnott did not record a touch or a target Sunday in a 27-17 victory against Ari,espn
 WAS,Van Jefferson,WR,Active,"Jefferson played 27 snaps (23 on offense, four on special teams) but did not sho",espn
 WAS,Nick Cross,S,Active,Cross recorded five tackles (three solo) and an interception in Sunday's 27-17 w,espn
 WAS,Jeremy Reaves,S,Active,Reaves recorded five tackles (three solo) and two interceptions in Sunday's 27-1,espn
-WAS,Drew Stevens,PK,Active,Stevens went 2-for-3 on field-goal attempts and made all three of his extra-poin,espn
-WAS,Ricky Barber,DT,Active,"",espn
-WAS,Chig Okonkwo,TE,Active,Okonkwo caught four of seven targets for 28 yards in Sunday's 27-17 win over the,espn

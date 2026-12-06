@@ -2,21 +2,21 @@
  "2026_13_DET_ATL": [
   {
    "type": "Milestone",
-   "player": "Michael Penix Jr.",
-   "team": "ATL",
-   "text": "Michael Penix Jr. needs 95 more passing yards to reach 2,000 for the season (has 1,905)."
-  },
-  {
-   "type": "Milestone",
    "player": "Amon-Ra St. Brown",
    "team": "DET",
-   "text": "Amon-Ra St. Brown needs 62 more receiving yards to reach 1,000 for the season (has 938)."
+   "text": "Amon-Ra St. Brown needs 1 more receiving yard to reach 1,000 for the season (has 999)."
   },
   {
    "type": "Milestone",
    "player": "Drake London",
    "team": "ATL",
-   "text": "Drake London needs 91 more receiving yards to reach 1,000 for the season (has 909)."
+   "text": "Drake London needs 3 more receiving yards to reach 1,000 for the season (has 997)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "text": "Michael Penix Jr. needs 95 more passing yards to reach 2,000 for the season (has 1,905)."
   }
  ],
  "2026_13_JAX_CHI": [
@@ -24,7 +24,19 @@
    "type": "Milestone",
    "player": "Trevor Lawrence",
    "team": "JAX",
-   "text": "Trevor Lawrence needs 157 more passing yards to reach 3,000 for the season (has 2,843)."
+   "text": "Trevor Lawrence needs 8 more passing yards to reach 3,000 for the season (has 2,992)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Jakobi Meyers",
+   "team": "JAX",
+   "text": "Jakobi Meyers needs 2 more catches to reach 50 for the season (has 48)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "text": "Rome Odunze needs 3 more catches to reach 50 for the season (has 47)."
   }
  ],
  "2026_13_CIN_CLE": [
@@ -36,69 +48,57 @@
   },
   {
    "type": "Milestone",
-   "player": "Chase Brown",
-   "team": "CIN",
-   "text": "Chase Brown needs 26 more rushing yards to reach 500 for the season (has 474)."
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "text": "KC Concepcion needs 2 more catches to reach 50 for the season (has 48)."
   },
   {
    "type": "Milestone",
-   "player": "Ja'Marr Chase",
+   "player": "Samaje Perine",
    "team": "CIN",
-   "text": "Ja'Marr Chase needs 5 more catches to reach 75 for the season (has 70)."
+   "text": "Samaje Perine needs 1 more total TD to reach 5 for the season (has 4)."
   },
   {
    "type": "Milestone",
    "player": "Quinshon Judkins",
    "team": "CLE",
-   "text": "Quinshon Judkins needs 35 more rushing yards to reach 500 for the season (has 465)."
+   "text": "Quinshon Judkins needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_13_GB_NO": [
   {
    "type": "Milestone",
-   "player": "Chris Olave",
-   "team": "NO",
-   "text": "Chris Olave needs 5 more receiving yards to reach 1,000 for the season (has 995)."
-  },
-  {
-   "type": "Milestone",
    "player": "Christian Watson",
    "team": "GB",
-   "text": "Christian Watson needs 19 more receiving yards to reach 1,000 for the season (has 981)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Devaughn Vele",
-   "team": "NO",
-   "text": "Devaughn Vele needs 18 more receiving yards to reach 500 for the season (has 482)."
+   "text": "Christian Watson needs 1 more total TD to reach 10 for the season (has 9)."
   }
  ],
  "2026_13_SF_NYG": [
   {
    "type": "Milestone",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "text": "Brock Purdy needs 68 more passing yards to reach 3,000 for the season (has 2,932)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "text": "Malik Nabers needs 4 more catches to reach 75 for the season (has 71)."
+  },
+  {
+   "type": "Milestone",
    "player": "George Kittle",
    "team": "SF",
-   "text": "George Kittle needs 1 more catch to reach 50 for the season (has 49)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "text": "Christian McCaffrey needs 30 more receiving yards to reach 500 for the season (has 470)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "text": "Christian McCaffrey needs 3 more catches to reach 50 for the season (has 47)."
+   "text": "George Kittle needs 1 more total TD to reach 10 for the season (has 9)."
   }
  ],
  "2026_13_LAC_TB": [
   {
    "type": "Milestone",
-   "player": "Justin Herbert",
+   "player": "Ladd McConkey",
    "team": "LAC",
-   "text": "Justin Herbert needs 149 more passing yards to reach 2,000 for the season (has 1,851)."
+   "text": "Ladd McConkey needs 27 more receiving yards to reach 500 for the season (has 473)."
   }
  ],
  "2026_13_WAS_TEN": [
@@ -122,21 +122,9 @@
   },
   {
    "type": "Milestone",
-   "player": "Stefon Diggs",
-   "team": "WAS",
-   "text": "Stefon Diggs needs 3 more receiving yards to reach 500 for the season (has 497)."
-  },
-  {
-   "type": "Milestone",
    "player": "Jayden Daniels",
    "team": "WAS",
    "text": "Jayden Daniels needs 52 more passing yards to reach 2,000 for the season (has 1,948)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Stefon Diggs",
-   "team": "WAS",
-   "text": "Stefon Diggs needs 3 more catches to reach 50 for the season (has 47)."
   }
  ],
  "2026_13_PHI_ARI": [

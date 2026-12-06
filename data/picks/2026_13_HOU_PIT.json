@@ -1,116 +1,103 @@
 {
  "game_id": "2026_13_HOU_PIT",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-05T17:08-05:00",
+ "updated_at": "2026-12-06T17:14-05:00",
  "kickoff": "2026-12-06T20:20",
  "weekday": "Sunday",
  "away": "HOU",
  "home": "PIT",
  "stadium": "Acrisure Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-06T17:14-05:00",
  "weather": {
   "game_id": "2026_13_HOU_PIT",
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-06T20:20:00-05:00",
   "covered": false,
   "temp_f": 57,
-  "wind_mph": 24,
-  "gust_mph": 47,
-  "precip_in": 0.06,
-  "precip_chance": 90
+  "wind_mph": 18,
+  "gust_mph": 40,
+  "precip_in": 0.17,
+  "precip_chance": 94
  },
  "teams": {
   "HOU": {
-   "implied_pts": 19.0,
-   "margin": 1.5,
+   "implied_pts": 19.5,
+   "margin": 2.5,
    "plays": 58.2,
-   "pass_att": 30.4,
+   "pass_att": 30.1,
    "notes": [
-    "wind 24 mph",
+    "wind 18 mph",
     "rain/snow expected"
    ]
   },
   "PIT": {
-   "implied_pts": 17.5,
-   "margin": -1.5,
+   "implied_pts": 17.0,
+   "margin": -2.5,
    "plays": 56.5,
-   "pass_att": 28.9,
+   "pass_att": 29.3,
    "notes": [
-    "wind 24 mph",
+    "wind 18 mph",
     "rain/snow expected"
    ]
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
- "projections": [
+ "blue_chips": [
   {
-   "player": "David Montgomery",
-   "team": "HOU",
+   "tier": "Blue Chip",
+   "player": "Rico Dowdle",
+   "team": "PIT",
    "position": "RB",
-   "rush_yds": 28.1,
-   "targets": 2.3,
-   "receptions": 2.0,
-   "rec_yds": 13.9,
-   "carries": 10.0,
-   "tds": 0.2
-  },
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 38.5,
+   "title": "Rico Dowdle Under 38.5 rushing yards",
+   "price": -113,
+   "book": "draftkings",
+   "model_prob": 0.5958,
+   "fair_prob": 0.5021,
+   "prob_edge": 0.0937,
+   "edge": 0.123,
+   "projection": 27.5,
+   "flags": [],
+   "why": [
+    "Model projects 28 yards vs. a line of 38.5 (77% chance to go under on its own).",
+    "Handles 29% of the Steelers' carries (about 7 expected).",
+    "Also factored in: wind 18 mph, rain/snow expected."
+   ]
+  }
+ ],
+ "penny_stocks": [
   {
-   "player": "Nico Collins",
-   "team": "HOU",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 6.0,
-   "receptions": 4.1,
-   "rec_yds": 45.0,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "C.J. Stroud",
-   "team": "HOU",
-   "position": "QB",
-   "rush_yds": 11.1,
-   "pass_yds": 197.2,
-   "pass_att": 30.4,
-   "carries": 3.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Xavier Hutchinson",
-   "team": "HOU",
-   "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 3.6,
-   "receptions": 2.0,
-   "rec_yds": 20.4,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
+   "tier": "Penny Stock",
    "player": "Woody Marks",
    "team": "HOU",
    "position": "RB",
-   "rush_yds": 25.8,
-   "targets": 3.6,
-   "receptions": 2.9,
-   "rec_yds": 19.7,
-   "carries": 8.5,
-   "tds": 0.6
-  },
-  {
-   "player": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 1.7,
-   "rec_yds": 17.7,
-   "carries": 0.0,
-   "tds": 0.1
-  },
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Woody Marks Yes anytime TD",
+   "price": 380,
+   "book": "draftkings",
+   "model_prob": 0.2811,
+   "fair_prob": 0.1947,
+   "prob_edge": 0.0864,
+   "edge": 0.3494,
+   "projection": 0.58,
+   "flags": [
+    "playing time has swung a lot"
+   ],
+   "why": [
+    "Model gives him a 44% chance to score; the odds imply about 19%.",
+    "Gets 35% of the Texans' red-zone touches.",
+    "Also factored in: wind 18 mph, rain/snow expected."
+   ]
+  }
+ ],
+ "etfs": [],
+ "projections": [
   {
    "player": "Dalton Schultz",
    "team": "HOU",
@@ -118,9 +105,41 @@
    "rush_yds": 0.0,
    "targets": 3.4,
    "receptions": 2.3,
-   "rec_yds": 20.1,
+   "rec_yds": 21.3,
    "carries": 0.0,
    "tds": 0.4
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "position": "QB",
+   "rush_yds": 11.2,
+   "pass_yds": 208.6,
+   "pass_att": 30.1,
+   "carries": 3.1,
+   "tds": 0.0
+  },
+  {
+   "player": "David Montgomery",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 28.7,
+   "targets": 2.2,
+   "receptions": 2.0,
+   "rec_yds": 14.8,
+   "carries": 10.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 3.5,
+   "receptions": 2.0,
+   "rec_yds": 21.5,
+   "carries": 0.1,
+   "tds": 0.1
   },
   {
    "player": "Tank Dell",
@@ -129,19 +148,74 @@
    "rush_yds": 2.2,
    "targets": 4.0,
    "receptions": 2.6,
-   "rec_yds": 31.5,
+   "rec_yds": 33.3,
    "carries": 0.5,
    "tds": 0.2
   },
   {
-   "player": "Germie Bernard",
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.6,
+   "receptions": 1.7,
+   "rec_yds": 18.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 26.3,
+   "targets": 3.6,
+   "receptions": 2.9,
+   "rec_yds": 21.0,
+   "carries": 8.6,
+   "tds": 0.6
+  },
+  {
+   "player": "Nico Collins",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 5.9,
+   "receptions": 4.0,
+   "rec_yds": 47.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Roman Wilson",
    "team": "PIT",
    "position": "WR",
-   "rush_yds": 0.7,
-   "targets": 4.1,
-   "receptions": 2.7,
-   "rec_yds": 27.6,
-   "carries": 0.1,
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 1.7,
+   "rec_yds": 23.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Brandon Smith",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.3,
+   "receptions": 0.8,
+   "rec_yds": 10.5,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 60.1,
+   "targets": 3.2,
+   "receptions": 2.4,
+   "rec_yds": 16.0,
+   "carries": 12.8,
    "tds": 0.2
   },
   {
@@ -151,63 +225,40 @@
    "rush_yds": 0.0,
    "targets": 1.3,
    "receptions": 0.9,
-   "rec_yds": 10.0,
+   "rec_yds": 10.9,
    "carries": 0.0,
    "tds": 0.2
   },
   {
-   "player": "DK Metcalf",
+   "player": "Mason Rudolph",
+   "team": "PIT",
+   "position": "QB",
+   "rush_yds": 1.7,
+   "pass_yds": 199.0,
+   "pass_att": 29.3,
+   "carries": 0.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Germie Bernard",
    "team": "PIT",
    "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 5.3,
+   "rush_yds": 0.7,
+   "targets": 4.2,
    "receptions": 2.8,
-   "rec_yds": 32.5,
+   "rec_yds": 29.9,
    "carries": 0.1,
    "tds": 0.2
-  },
-  {
-   "player": "Roman Wilson",
-   "team": "PIT",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.8,
-   "receptions": 1.6,
-   "rec_yds": 21.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jaylen Warren",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 60.9,
-   "targets": 3.2,
-   "receptions": 2.4,
-   "rec_yds": 14.8,
-   "carries": 13.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Pat Freiermuth",
-   "team": "PIT",
-   "position": "TE",
-   "rush_yds": 1.0,
-   "targets": 2.7,
-   "receptions": 1.9,
-   "rec_yds": 15.2,
-   "carries": 0.4,
-   "tds": 0.3
   },
   {
    "player": "Rico Dowdle",
    "team": "PIT",
    "position": "RB",
-   "rush_yds": 27.9,
-   "targets": 2.1,
+   "rush_yds": 27.5,
+   "targets": 2.2,
    "receptions": 1.8,
-   "rec_yds": 8.1,
-   "carries": 6.9,
+   "rec_yds": 8.8,
+   "carries": 6.8,
    "tds": 0.3
   },
   {
@@ -217,19 +268,20 @@
    "rush_yds": 0.0,
    "targets": 2.4,
    "receptions": 1.6,
-   "rec_yds": 14.7,
+   "rec_yds": 16.0,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Mason Rudolph",
+   "player": "Pat Freiermuth",
    "team": "PIT",
-   "position": "QB",
-   "rush_yds": 1.7,
-   "pass_yds": 183.4,
-   "pass_att": 28.9,
-   "carries": 0.5,
-   "tds": 0.0
+   "position": "TE",
+   "rush_yds": 1.0,
+   "targets": 2.7,
+   "receptions": 1.9,
+   "rec_yds": 16.5,
+   "carries": 0.4,
+   "tds": 0.3
   },
   {
    "player": "Michael Pittman",
@@ -238,9 +290,20 @@
    "rush_yds": 0.0,
    "targets": 2.9,
    "receptions": 1.7,
-   "rec_yds": 20.5,
+   "rec_yds": 22.2,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 5.4,
+   "receptions": 2.8,
+   "rec_yds": 35.2,
+   "carries": 0.1,
+   "tds": 0.1
   }
  ]
 }
