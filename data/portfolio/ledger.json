@@ -5144,5 +5144,43 @@
   "actual": 0,
   "result": "win",
   "units": 0.971
+ },
+ {
+  "game_id": "2026_13_HOU_PIT",
+  "matchup": "HOU @ PIT",
+  "kickoff": "2026-12-06T20:20",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-06T23:40-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Rico Dowdle Under 38.5 rushing yards",
+  "player": "Rico Dowdle",
+  "market": "player_rush_yds",
+  "side": "Under",
+  "line": 38.5,
+  "price": -113,
+  "edge": 0.123,
+  "actual": 0.0,
+  "result": "win",
+  "units": 0.885
+ },
+ {
+  "game_id": "2026_13_HOU_PIT",
+  "matchup": "HOU @ PIT",
+  "kickoff": "2026-12-06T20:20",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-06T23:40-05:00",
+  "source": "espn",
+  "tier": "Penny Stock",
+  "title": "Woody Marks Yes anytime TD",
+  "player": "Woody Marks",
+  "market": "player_anytime_td",
+  "side": "Yes",
+  "line": null,
+  "price": 380,
+  "edge": 0.3494,
+  "actual": 0.0,
+  "result": "loss",
+  "units": -1.0
  }
 ]

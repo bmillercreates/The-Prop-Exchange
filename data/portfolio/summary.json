@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-06T19:45-05:00",
+ "updated_at": "2026-12-06T23:40-05:00",
  "overall": {
-  "wins": 105,
-  "losses": 149,
+  "wins": 106,
+  "losses": 150,
   "pushes": 0,
-  "units": -20.4,
-  "roi": -0.0803,
-  "hit_rate": 0.4134,
-  "bets": 254
+  "units": -20.51,
+  "roi": -0.0801,
+  "hit_rate": 0.4141,
+  "bets": 256
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 77,
+   "wins": 78,
    "losses": 95,
    "pushes": 0,
-   "units": -27.33,
-   "roi": -0.1589,
-   "hit_rate": 0.4477,
-   "bets": 172
+   "units": -26.44,
+   "roi": -0.1528,
+   "hit_rate": 0.4509,
+   "bets": 173
   },
   "Penny Stock": {
    "wins": 18,
-   "losses": 40,
+   "losses": 41,
    "pushes": 0,
-   "units": 3.8,
-   "roi": 0.0655,
-   "hit_rate": 0.3103,
-   "bets": 58
+   "units": 2.8,
+   "roi": 0.0475,
+   "hit_rate": 0.3051,
+   "bets": 59
   },
   "ETF": {
    "wins": 10,
@@ -105,10 +105,48 @@
   },
   {
    "date": "2026-12-06",
-   "units": -20.4
+   "units": -20.51
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_13_HOU_PIT",
+   "matchup": "HOU @ PIT",
+   "kickoff": "2026-12-06T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-06T23:40-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Woody Marks Yes anytime TD",
+   "player": "Woody Marks",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 380,
+   "edge": 0.3494,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_13_HOU_PIT",
+   "matchup": "HOU @ PIT",
+   "kickoff": "2026-12-06T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-06T23:40-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Rico Dowdle Under 38.5 rushing yards",
+   "player": "Rico Dowdle",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 38.5,
+   "price": -113,
+   "edge": 0.123,
+   "actual": 0.0,
+   "result": "win",
+   "units": 0.885
+  },
   {
    "game_id": "2026_13_BUF_NE",
    "matchup": "BUF @ NE",
@@ -661,44 +699,6 @@
    "actual": 49.0,
    "result": "win",
    "units": 0.885
-  },
-  {
-   "game_id": "2026_13_LAC_TB",
-   "matchup": "LAC @ TB",
-   "kickoff": "2026-12-06T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-06T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Justin Herbert Over 184.5 passing yards",
-   "player": "Justin Herbert",
-   "market": "player_pass_yds",
-   "side": "Over",
-   "line": 184.5,
-   "price": -112,
-   "edge": 0.0162,
-   "actual": 189.0,
-   "result": "win",
-   "units": 0.893
-  },
-  {
-   "game_id": "2026_13_SF_NYG",
-   "matchup": "SF @ NYG",
-   "kickoff": "2026-12-06T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-06T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Brock Purdy Under 260.5 passing yards",
-   "player": "Brock Purdy",
-   "market": "player_pass_yds",
-   "side": "Under",
-   "line": 260.5,
-   "price": -111,
-   "edge": 0.1454,
-   "actual": 308.0,
-   "result": "loss",
-   "units": -1.0
   }
  ]
 }
