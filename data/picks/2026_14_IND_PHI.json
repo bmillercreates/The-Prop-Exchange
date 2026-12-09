@@ -1,0 +1,124 @@
+{
+ "game_id": "2026_14_IND_PHI",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-08T20:09-05:00",
+ "kickoff": "2026-12-13T13:00",
+ "weekday": "Sunday",
+ "away": "IND",
+ "home": "PHI",
+ "stadium": "Lincoln Financial Field",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_14_IND_PHI",
+  "stadium": "Lincoln Financial Field",
+  "kickoff_et": "2026-12-13T13:00:00-05:00",
+  "covered": false,
+  "temp_f": 52,
+  "wind_mph": 9,
+  "gust_mph": 14,
+  "precip_in": 0.0,
+  "precip_chance": 1
+ },
+ "teams": {
+  "PHI": {
+   "implied_pts": 22.0,
+   "margin": 2.5,
+   "plays": 57.6,
+   "pass_att": 31.4,
+   "notes": []
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 47.0,
+   "targets": 0.7,
+   "receptions": 0.5,
+   "rec_yds": 4.0,
+   "carries": 9.4,
+   "tds": 0.6
+  },
+  {
+   "player": "Eli Stowers",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.0,
+   "receptions": 2.0,
+   "rec_yds": 19.8,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.1,
+   "targets": 4.8,
+   "receptions": 3.0,
+   "rec_yds": 32.0,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Elijah Moore",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.3,
+   "receptions": 1.9,
+   "rec_yds": 26.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Will Shipley",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 24.6,
+   "targets": 0.8,
+   "receptions": 0.6,
+   "rec_yds": 4.9,
+   "carries": 5.7,
+   "tds": 0.3
+  },
+  {
+   "player": "Darius Cooper",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.1,
+   "rec_yds": 31.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.9,
+   "receptions": 6.4,
+   "rec_yds": 91.6,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Joe Milton III",
+   "team": "PHI",
+   "position": "QB",
+   "rush_yds": 15.2,
+   "pass_yds": 223.4,
+   "pass_att": 31.4,
+   "carries": 3.5,
+   "tds": 0.2
+  }
+ ]
+}

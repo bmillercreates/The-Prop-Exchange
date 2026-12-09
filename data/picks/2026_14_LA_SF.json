@@ -1,0 +1,251 @@
+{
+ "game_id": "2026_14_LA_SF",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-08T20:09-05:00",
+ "kickoff": "2026-12-13T16:25",
+ "weekday": "Sunday",
+ "away": "LA",
+ "home": "SF",
+ "stadium": "Levi's Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_14_LA_SF",
+  "stadium": "Levi's Stadium",
+  "kickoff_et": "2026-12-13T16:25:00-05:00",
+  "covered": false,
+  "temp_f": 57,
+  "wind_mph": 6,
+  "gust_mph": 9,
+  "precip_in": 0.0,
+  "precip_chance": 1
+ },
+ "teams": {
+  "LA": {
+   "implied_pts": 20.5,
+   "margin": -5.5,
+   "plays": 63.9,
+   "pass_att": 30.6,
+   "notes": []
+  },
+  "SF": {
+   "implied_pts": 26.0,
+   "margin": 5.5,
+   "plays": 57.9,
+   "pass_att": 27.7,
+   "notes": []
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Konata Mumpfield",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 2.8,
+   "rec_yds": 41.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "CJ Daniels",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.0,
+   "receptions": 1.2,
+   "rec_yds": 16.0,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Ronnie Rivers",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 10.8,
+   "targets": 0.1,
+   "receptions": 0.1,
+   "rec_yds": 0.6,
+   "carries": 3.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.6,
+   "receptions": 1.6,
+   "rec_yds": 22.0,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.6,
+   "receptions": 3.0,
+   "rec_yds": 22.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 38.2,
+   "targets": 5.1,
+   "receptions": 4.2,
+   "rec_yds": 28.3,
+   "carries": 10.8,
+   "tds": 0.5
+  },
+  {
+   "player": "Xavier Smith",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 3.5,
+   "targets": 1.5,
+   "receptions": 1.0,
+   "rec_yds": 12.6,
+   "carries": 0.6,
+   "tds": 0.1
+  },
+  {
+   "player": "Max Klare",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.3,
+   "rec_yds": 12.3,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.4,
+   "receptions": 3.3,
+   "rec_yds": 31.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 60.7,
+   "targets": 3.1,
+   "receptions": 2.4,
+   "rec_yds": 18.6,
+   "carries": 14.3,
+   "tds": 0.6
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LA",
+   "position": "QB",
+   "rush_yds": 3.8,
+   "pass_yds": 216.2,
+   "pass_att": 30.6,
+   "carries": 1.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.7,
+   "rec_yds": 32.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jordan Watkins",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 1.7,
+   "targets": 2.1,
+   "receptions": 1.4,
+   "rec_yds": 20.9,
+   "carries": 0.3,
+   "tds": 0.1
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.8,
+   "rec_yds": 42.2,
+   "carries": 0.0,
+   "tds": 0.6
+  },
+  {
+   "player": "Kyle Juszczyk",
+   "team": "SF",
+   "position": "RB",
+   "rush_yds": 0.2,
+   "targets": 1.6,
+   "receptions": 1.3,
+   "rec_yds": 11.8,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Mike Evans",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.6,
+   "receptions": 4.0,
+   "rec_yds": 55.0,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "position": "QB",
+   "rush_yds": 16.0,
+   "pass_yds": 217.2,
+   "pass_att": 27.7,
+   "carries": 2.9,
+   "tds": 0.1
+  },
+  {
+   "player": "Kaelon Black",
+   "team": "SF",
+   "position": "RB",
+   "rush_yds": 22.1,
+   "targets": 0.8,
+   "receptions": 0.6,
+   "rec_yds": 4.8,
+   "carries": 6.6,
+   "tds": 0.1
+  },
+  {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "position": "RB",
+   "rush_yds": 49.1,
+   "targets": 5.1,
+   "receptions": 4.2,
+   "rec_yds": 43.8,
+   "carries": 13.5,
+   "tds": 1.2
+  }
+ ]
+}

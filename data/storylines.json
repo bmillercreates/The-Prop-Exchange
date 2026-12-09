@@ -1,11 +1,35 @@
 {
- "2026_13_DET_ATL": [
+ "2026_14_MIN_NE": [
   {
    "type": "Milestone",
-   "player": "Amon-Ra St. Brown",
-   "team": "DET",
-   "text": "Amon-Ra St. Brown needs 1 more receiving yard to reach 1,000 for the season (has 999)."
+   "player": "Hunter Henry",
+   "team": "NE",
+   "text": "Hunter Henry needs 46 more receiving yards to reach 500 for the season (has 454)."
   },
+  {
+   "type": "Milestone",
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "text": "Justin Jefferson needs 7 more catches to reach 75 for the season (has 68)."
+  }
+ ],
+ "2026_14_TB_BAL": [
+  {
+   "type": "Milestone",
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "text": "Emeka Egbuka needs 5 more catches to reach 50 for the season (has 45)."
+  }
+ ],
+ "2026_14_NO_CAR": [
+  {
+   "type": "Milestone",
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "text": "Chuba Hubbard needs 1 more total TD to reach 15 for the season (has 14)."
+  }
+ ],
+ "2026_14_ATL_CLE": [
   {
    "type": "Milestone",
    "player": "Drake London",
@@ -14,12 +38,212 @@
   },
   {
    "type": "Milestone",
-   "player": "Michael Penix Jr.",
-   "team": "ATL",
-   "text": "Michael Penix Jr. needs 95 more passing yards to reach 2,000 for the season (has 1,905)."
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "text": "KC Concepcion needs 2 more catches to reach 50 for the season (has 48)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "text": "Quinshon Judkins needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
- "2026_13_JAX_CHI": [
+ "2026_14_TEN_DET": [
+  {
+   "type": "Milestone",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "text": "Amon-Ra St. Brown needs 1 more receiving yard to reach 1,000 for the season (has 999)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "text": "Sam LaPorta needs 4 more catches to reach 50 for the season (has 46)."
+  }
+ ],
+ "2026_14_CHI_MIA": [
+  {
+   "type": "Milestone",
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "text": "Rome Odunze needs 3 more catches to reach 50 for the season (has 47)."
+  }
+ ],
+ "2026_14_DEN_NYJ": [
+  {
+   "type": "Revenge",
+   "player": "Tim Patrick",
+   "team": "NYJ",
+   "text": "Tim Patrick (NYJ WR) faces the Broncos, the team he played for from 2017 to 2023."
+  },
+  {
+   "type": "Milestone",
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "text": "Jaylen Waddle needs 5 more receiving yards to reach 500 for the season (has 495)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "text": "Pat Bryant needs 1 more total TD to reach 5 for the season (has 4)."
+  }
+ ],
+ "2026_14_IND_PHI": [
+  {
+   "type": "Milestone",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "text": "Saquon Barkley needs 22 more rushing yards to reach 500 for the season (has 478)."
+  },
+  {
+   "type": "Milestone",
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "text": "DeVonta Smith needs 4 more catches to reach 50 for the season (has 46)."
+  }
+ ],
+ "2026_14_HOU_WAS": [
+  {
+   "type": "Revenge",
+   "player": "Stefon Diggs",
+   "team": "WAS",
+   "text": "Stefon Diggs (WAS WR) faces the Texans, the team he played for in 2024."
+  },
+  {
+   "type": "Milestone",
+   "player": "Nico Collins",
+   "team": "HOU",
+   "text": "Nico Collins needs 1 more catch to reach 50 for the season (has 49)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "text": "Jayden Daniels needs 52 more passing yards to reach 2,000 for the season (has 1,948)."
+  }
+ ],
+ "2026_14_LAC_LV": [
+  {
+   "type": "Revenge",
+   "player": "Alec Ingold",
+   "team": "LAC",
+   "text": "Alec Ingold (LAC FB) faces the Raiders, the team he played for from 2019 to 2021."
+  },
+  {
+   "type": "Milestone",
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "text": "Ladd McConkey needs 27 more receiving yards to reach 500 for the season (has 473)."
+  }
+ ],
+ "2026_14_KC_CIN": [
+  {
+   "type": "Revenge",
+   "player": "Samaje Perine",
+   "team": "CIN",
+   "text": "Samaje Perine (CIN RB) faces the Chiefs, the team he played for in 2024."
+  },
+  {
+   "type": "Milestone",
+   "player": "Rashee Rice",
+   "team": "KC",
+   "text": "Rashee Rice needs 2 more receiving yards to reach 500 for the season (has 498)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Travis Kelce",
+   "team": "KC",
+   "text": "Travis Kelce needs 2 more catches to reach 50 for the season (has 48)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "text": "Kenneth Walker III needs 68 more rushing yards to reach 1,000 for the season (has 932)."
+  }
+ ],
+ "2026_14_NYG_SEA": [
+  {
+   "type": "Revenge",
+   "player": "Drew Lock",
+   "team": "SEA",
+   "text": "Drew Lock (SEA QB) faces the Giants, the team he played for in 2024."
+  },
+  {
+   "type": "Milestone",
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "text": "Emanuel Wilson needs 10 more rushing yards to reach 500 for the season (has 490)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "text": "Malik Nabers needs 4 more catches to reach 75 for the season (has 71)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "text": "Sam Darnold needs 174 more passing yards to reach 2,000 for the season (has 1,826)."
+  }
+ ],
+ "2026_14_LA_SF": [
+  {
+   "type": "Revenge",
+   "player": "Demarcus Robinson",
+   "team": "SF",
+   "text": "Demarcus Robinson (SF WR) faces the Rams, the team he played for from 2023 to 2024."
+  },
+  {
+   "type": "Revenge",
+   "player": "Brandin Cooks",
+   "team": "SF",
+   "text": "Brandin Cooks (SF WR) faces the Rams, the team he played for from 2018 to 2019."
+  },
+  {
+   "type": "Milestone",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "text": "Brock Purdy needs 68 more passing yards to reach 3,000 for the season (has 2,932)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Matthew Stafford",
+   "team": "LA",
+   "text": "Matthew Stafford needs 111 more passing yards to reach 3,000 for the season (has 2,889)."
+  },
+  {
+   "type": "Milestone",
+   "player": "George Kittle",
+   "team": "SF",
+   "text": "George Kittle needs 1 more total TD to reach 10 for the season (has 9)."
+  }
+ ],
+ "2026_14_BUF_GB": [
+  {
+   "type": "Milestone",
+   "player": "Josh Allen",
+   "team": "BUF",
+   "text": "Josh Allen needs 175 more passing yards to reach 3,000 for the season (has 2,825)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "text": "Khalil Shakir needs 4 more catches to reach 50 for the season (has 46)."
+  }
+ ],
+ "2026_14_PIT_JAX": [
+  {
+   "type": "Birthday",
+   "player": "DK Metcalf",
+   "team": "PIT",
+   "text": "DK Metcalf (PIT WR) turns 29 on game day."
+  },
   {
    "type": "Milestone",
    "player": "Trevor Lawrence",
@@ -31,232 +255,6 @@
    "player": "Jakobi Meyers",
    "team": "JAX",
    "text": "Jakobi Meyers needs 2 more catches to reach 50 for the season (has 48)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Rome Odunze",
-   "team": "CHI",
-   "text": "Rome Odunze needs 3 more catches to reach 50 for the season (has 47)."
-  }
- ],
- "2026_13_CIN_CLE": [
-  {
-   "type": "Birthday",
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "text": "Denzel Boston (CLE WR) turns 23 on game day."
-  },
-  {
-   "type": "Milestone",
-   "player": "KC Concepcion",
-   "team": "CLE",
-   "text": "KC Concepcion needs 2 more catches to reach 50 for the season (has 48)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Samaje Perine",
-   "team": "CIN",
-   "text": "Samaje Perine needs 1 more total TD to reach 5 for the season (has 4)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "text": "Quinshon Judkins needs 1 more total TD to reach 5 for the season (has 4)."
-  }
- ],
- "2026_13_GB_NO": [
-  {
-   "type": "Milestone",
-   "player": "Christian Watson",
-   "team": "GB",
-   "text": "Christian Watson needs 1 more total TD to reach 10 for the season (has 9)."
-  }
- ],
- "2026_13_SF_NYG": [
-  {
-   "type": "Milestone",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "text": "Brock Purdy needs 68 more passing yards to reach 3,000 for the season (has 2,932)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "text": "Malik Nabers needs 4 more catches to reach 75 for the season (has 71)."
-  },
-  {
-   "type": "Milestone",
-   "player": "George Kittle",
-   "team": "SF",
-   "text": "George Kittle needs 1 more total TD to reach 10 for the season (has 9)."
-  }
- ],
- "2026_13_LAC_TB": [
-  {
-   "type": "Milestone",
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "text": "Ladd McConkey needs 27 more receiving yards to reach 500 for the season (has 473)."
-  }
- ],
- "2026_13_WAS_TEN": [
-  {
-   "type": "Revenge",
-   "player": "Marcus Mariota",
-   "team": "WAS",
-   "text": "Marcus Mariota (WAS QB) faces the Titans, the team he played for from 2016 to 2019."
-  },
-  {
-   "type": "Revenge",
-   "player": "Chig Okonkwo",
-   "team": "WAS",
-   "text": "Chig Okonkwo (WAS TE) faces the Titans, the team he played for from 2022 to 2025."
-  },
-  {
-   "type": "Revenge",
-   "player": "Treylon Burks",
-   "team": "WAS",
-   "text": "Treylon Burks (WAS WR) faces the Titans, the team he played for from 2022 to 2024."
-  },
-  {
-   "type": "Milestone",
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "text": "Jayden Daniels needs 52 more passing yards to reach 2,000 for the season (has 1,948)."
-  }
- ],
- "2026_13_PHI_ARI": [
-  {
-   "type": "Revenge",
-   "player": "Gardner Minshew",
-   "team": "ARI",
-   "text": "Gardner Minshew (ARI QB) faces the Eagles, the team he played for from 2021 to 2022."
-  },
-  {
-   "type": "Revenge",
-   "player": "Marquise Brown",
-   "team": "PHI",
-   "text": "Marquise Brown (PHI WR) faces the Cardinals, the team he played for from 2022 to 2023."
-  },
-  {
-   "type": "Milestone",
-   "player": "Tyler Allgeier",
-   "team": "ARI",
-   "text": "Tyler Allgeier needs 11 more rushing yards to reach 500 for the season (has 489)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Trey McBride",
-   "team": "ARI",
-   "text": "Trey McBride needs 7 more catches to reach 100 for the season (has 93)."
-  },
-  {
-   "type": "Milestone",
-   "player": "DeVonta Smith",
-   "team": "PHI",
-   "text": "DeVonta Smith needs 8 more catches to reach 50 for the season (has 42)."
-  }
- ],
- "2026_13_MIA_DEN": [
-  {
-   "type": "Revenge",
-   "player": "Jaylen Waddle",
-   "team": "DEN",
-   "text": "Jaylen Waddle (DEN WR) faces the Dolphins, the team he played for from 2021 to 2025."
-  },
-  {
-   "type": "Revenge",
-   "player": "Greg Dulcich",
-   "team": "MIA",
-   "text": "Greg Dulcich (MIA TE) faces the Broncos, the team he played for from 2022 to 2023."
-  },
-  {
-   "type": "Milestone",
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "text": "Caleb Douglas needs 54 more receiving yards to reach 500 for the season (has 446)."
-  }
- ],
- "2026_13_CAR_MIN": [
-  {
-   "type": "Milestone",
-   "player": "Kirk Cousins",
-   "team": "MIN",
-   "text": "Kirk Cousins needs 32 more passing yards to reach 3,000 for the season (has 2,968)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Bryce Young",
-   "team": "CAR",
-   "text": "Bryce Young needs 45 more passing yards to reach 3,000 for the season (has 2,955)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Chuba Hubbard",
-   "team": "CAR",
-   "text": "Chuba Hubbard needs 1 more total TD to reach 15 for the season (has 14)."
-  }
- ],
- "2026_13_BUF_NE": [
-  {
-   "type": "Birthday",
-   "player": "Jackson Hawes",
-   "team": "BUF",
-   "text": "Jackson Hawes (BUF TE) turns 26 on game day."
-  },
-  {
-   "type": "Revenge",
-   "player": "Mack Hollins",
-   "team": "NE",
-   "text": "Mack Hollins (NE WR) faces the Bills, the team he played for in 2024."
-  },
-  {
-   "type": "Milestone",
-   "player": "DJ Moore",
-   "team": "BUF",
-   "text": "DJ Moore needs 19 more receiving yards to reach 500 for the season (has 481)."
-  },
-  {
-   "type": "Milestone",
-   "player": "DeMario Douglas",
-   "team": "NE",
-   "text": "DeMario Douglas needs 44 more receiving yards to reach 500 for the season (has 456)."
-  }
- ],
- "2026_13_HOU_PIT": [
-  {
-   "type": "Milestone",
-   "player": "DK Metcalf",
-   "team": "PIT",
-   "text": "DK Metcalf needs 30 more receiving yards to reach 500 for the season (has 470)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Nico Collins",
-   "team": "HOU",
-   "text": "Nico Collins needs 4 more catches to reach 50 for the season (has 46)."
-  }
- ],
- "2026_13_DAL_SEA": [
-  {
-   "type": "Milestone",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "text": "Ryan Flournoy needs 23 more receiving yards to reach 500 for the season (has 477)."
-  },
-  {
-   "type": "Milestone",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "text": "CeeDee Lamb needs 5 more catches to reach 100 for the season (has 95)."
-  },
-  {
-   "type": "Milestone",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "text": "CeeDee Lamb needs 1 more total TD to reach 10 for the season (has 9)."
   }
  ]
 }

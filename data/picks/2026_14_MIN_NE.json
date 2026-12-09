@@ -1,0 +1,222 @@
+{
+ "game_id": "2026_14_MIN_NE",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-08T20:09-05:00",
+ "kickoff": "2026-12-10T20:15",
+ "weekday": "Thursday",
+ "away": "MIN",
+ "home": "NE",
+ "stadium": "Gillette Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_14_MIN_NE",
+  "stadium": "Gillette Stadium",
+  "kickoff_et": "2026-12-10T20:15:00-05:00",
+  "covered": false,
+  "temp_f": 40,
+  "wind_mph": 4,
+  "gust_mph": 10,
+  "precip_in": 0.01,
+  "precip_chance": 8
+ },
+ "teams": {
+  "MIN": {
+   "implied_pts": 22.0,
+   "margin": 4.5,
+   "plays": 59.0,
+   "pass_att": 29.9,
+   "notes": [
+    "short week"
+   ]
+  },
+  "NE": {
+   "implied_pts": 17.5,
+   "margin": -4.5,
+   "plays": 55.8,
+   "pass_att": 31.9,
+   "notes": [
+    "short week"
+   ]
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 0.7,
+   "targets": 11.1,
+   "receptions": 7.3,
+   "rec_yds": 96.6,
+   "carries": 0.2,
+   "tds": 0.4
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 4.1,
+   "receptions": 2.4,
+   "rec_yds": 34.2,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Tai Felton",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 2.6,
+   "targets": 2.9,
+   "receptions": 1.7,
+   "rec_yds": 21.0,
+   "carries": 0.5,
+   "tds": 0.1
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.5,
+   "receptions": 3.3,
+   "rec_yds": 30.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "position": "RB",
+   "rush_yds": 48.4,
+   "targets": 1.2,
+   "receptions": 0.8,
+   "rec_yds": 6.2,
+   "carries": 12.1,
+   "tds": 0.5
+  },
+  {
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "position": "RB",
+   "rush_yds": 41.3,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 12.3,
+   "carries": 10.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "position": "QB",
+   "rush_yds": 11.2,
+   "pass_yds": 219.7,
+   "pass_att": 29.9,
+   "carries": 3.6,
+   "tds": 0.0
+  },
+  {
+   "player": "Romeo Doubs",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 1.8,
+   "rec_yds": 27.0,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "position": "RB",
+   "rush_yds": 43.0,
+   "targets": 5.2,
+   "receptions": 3.8,
+   "rec_yds": 28.3,
+   "carries": 10.1,
+   "tds": 0.8
+  },
+  {
+   "player": "Kyle Williams",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 0.8,
+   "rec_yds": 12.5,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Eli Raridon",
+   "team": "NE",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.4,
+   "rec_yds": 30.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Corey Kiner",
+   "team": "NE",
+   "position": "RB",
+   "rush_yds": 22.9,
+   "targets": 0.1,
+   "receptions": 0.1,
+   "rec_yds": 0.3,
+   "carries": 5.3,
+   "tds": 0.1
+  },
+  {
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 6.2,
+   "receptions": 3.9,
+   "rec_yds": 48.1,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "position": "QB",
+   "rush_yds": 8.1,
+   "pass_yds": 203.4,
+   "pass_att": 31.9,
+   "carries": 2.4,
+   "tds": 0.0
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 3.5,
+   "rec_yds": 36.1,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Mack Hollins",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.8,
+   "rec_yds": 42.9,
+   "carries": 0.0,
+   "tds": 0.2
+  }
+ ]
+}
