@@ -100,6 +100,12 @@
   },
   {
    "type": "Milestone",
+   "player": "Tyler Warren",
+   "team": "IND",
+   "text": "Tyler Warren needs 3 more catches to reach 50 for the season (has 47)."
+  },
+  {
+   "type": "Milestone",
    "player": "DeVonta Smith",
    "team": "PHI",
    "text": "DeVonta Smith needs 4 more catches to reach 50 for the season (has 46)."
@@ -123,9 +129,21 @@
    "player": "Jayden Daniels",
    "team": "WAS",
    "text": "Jayden Daniels needs 52 more passing yards to reach 2,000 for the season (has 1,948)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Woody Marks",
+   "team": "HOU",
+   "text": "Woody Marks needs 51 more rushing yards to reach 500 for the season (has 449)."
   }
  ],
  "2026_14_LAC_LV": [
+  {
+   "type": "Birthday",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "text": "Brock Bowers (LV TE) turns 24 on game day."
+  },
   {
    "type": "Revenge",
    "player": "Alec Ingold",
@@ -134,9 +152,21 @@
   },
   {
    "type": "Milestone",
+   "player": "Michael Mayer",
+   "team": "LV",
+   "text": "Michael Mayer needs 19 more receiving yards to reach 500 for the season (has 481)."
+  },
+  {
+   "type": "Milestone",
    "player": "Ladd McConkey",
    "team": "LAC",
    "text": "Ladd McConkey needs 27 more receiving yards to reach 500 for the season (has 473)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Michael Mayer",
+   "team": "LV",
+   "text": "Michael Mayer needs 3 more catches to reach 50 for the season (has 47)."
   }
  ],
  "2026_14_KC_CIN": [

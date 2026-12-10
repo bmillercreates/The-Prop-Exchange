@@ -1,5 +1,5 @@
 {
- "remaining": 423,
+ "remaining": 416,
  "log": [
   {
    "at": "2026-10-29T14:01-04:00",
@@ -684,6 +684,18 @@
    "call": "odds",
    "markets": "spreads,totals",
    "cost": 2
+  },
+  {
+   "at": "2026-12-10T00:27-05:00",
+   "call": "odds",
+   "markets": "spreads,totals",
+   "cost": 2
+  },
+  {
+   "at": "2026-12-10T00:27-05:00",
+   "call": "odds",
+   "markets": "player_pass_yds,player_rush_yds,player_reception_yds,player_receptions,player_anytime_td",
+   "cost": 5
   }
  ]
 }
