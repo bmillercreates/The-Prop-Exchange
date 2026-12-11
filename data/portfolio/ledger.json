@@ -5277,5 +5277,31 @@
   "actual": 0.0,
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_14_MIN_NE",
+  "matchup": "MIN @ NE",
+  "kickoff": "2026-12-10T20:15",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-10T23:35-05:00",
+  "source": "espn",
+  "tier": "ETF",
+  "title": "Tommy DeVito Over 174.5 passing yards + DeMario Douglas Over 3.5 receptions",
+  "player": "Tommy DeVito / DeMario Douglas",
+  "market": "parlay",
+  "side": "Over",
+  "line": null,
+  "price": 209,
+  "edge": 0.0086,
+  "actual": [
+   163.0,
+   3.0
+  ],
+  "leg_results": [
+   "loss",
+   "loss"
+  ],
+  "result": "loss",
+  "units": -1.0
  }
 ]

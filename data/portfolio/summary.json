@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-07T23:35-05:00",
+ "updated_at": "2026-12-10T23:35-05:00",
  "overall": {
   "wins": 107,
-  "losses": 154,
+  "losses": 155,
   "pushes": 0,
-  "units": -22.56,
-  "roi": -0.0864,
-  "hit_rate": 0.41,
-  "bets": 261
+  "units": -23.56,
+  "roi": -0.0899,
+  "hit_rate": 0.4084,
+  "bets": 262
  },
  "tiers": {
   "Blue Chip": {
@@ -30,12 +30,12 @@
   },
   "ETF": {
    "wins": 10,
-   "losses": 14,
+   "losses": 15,
    "pushes": 0,
-   "units": 3.13,
-   "roi": 0.1304,
-   "hit_rate": 0.4167,
-   "bets": 24
+   "units": 2.13,
+   "roi": 0.0852,
+   "hit_rate": 0.4,
+   "bets": 25
   }
  },
  "curve": [
@@ -110,9 +110,39 @@
   {
    "date": "2026-12-07",
    "units": -22.56
+  },
+  {
+   "date": "2026-12-10",
+   "units": -23.56
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_14_MIN_NE",
+   "matchup": "MIN @ NE",
+   "kickoff": "2026-12-10T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-10T23:35-05:00",
+   "source": "espn",
+   "tier": "ETF",
+   "title": "Tommy DeVito Over 174.5 passing yards + DeMario Douglas Over 3.5 receptions",
+   "player": "Tommy DeVito / DeMario Douglas",
+   "market": "parlay",
+   "side": "Over",
+   "line": null,
+   "price": 209,
+   "edge": 0.0086,
+   "actual": [
+    163.0,
+    3.0
+   ],
+   "leg_results": [
+    "loss",
+    "loss"
+   ],
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_13_DAL_SEA",
    "matchup": "DAL @ SEA",
@@ -684,25 +714,6 @@
    "actual": 1.0,
    "result": "loss",
    "units": -1.0
-  },
-  {
-   "game_id": "2026_13_GB_NO",
-   "matchup": "GB @ NO",
-   "kickoff": "2026-12-06T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-06T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Savion Williams Under 2.5 receptions",
-   "player": "Savion Williams",
-   "market": "player_receptions",
-   "side": "Under",
-   "line": 2.5,
-   "price": -140,
-   "edge": 0.0619,
-   "actual": 1.0,
-   "result": "win",
-   "units": 0.714
   }
  ]
 }
