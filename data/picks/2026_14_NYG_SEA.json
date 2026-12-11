@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_NYG_SEA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-10T00:27-05:00",
+ "updated_at": "2026-12-11T02:27-05:00",
  "kickoff": "2026-12-13T16:25",
  "weekday": "Sunday",
  "away": "NYG",
@@ -14,26 +14,30 @@
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-13T16:25:00-05:00",
   "covered": false,
-  "temp_f": 43,
-  "wind_mph": 10,
-  "gust_mph": 26,
-  "precip_in": 0.01,
-  "precip_chance": 41
+  "temp_f": 44,
+  "wind_mph": 5,
+  "gust_mph": 20,
+  "precip_in": 0.03,
+  "precip_chance": 74
  },
  "teams": {
   "NYG": {
-   "implied_pts": 16.5,
-   "margin": -7.5,
-   "plays": 57.2,
-   "pass_att": 33.9,
-   "notes": []
+   "implied_pts": 15.5,
+   "margin": -8.5,
+   "plays": 56.9,
+   "pass_att": 34.1,
+   "notes": [
+    "rain/snow expected"
+   ]
   },
   "SEA": {
    "implied_pts": 24.0,
-   "margin": 7.5,
-   "plays": 58.4,
-   "pass_att": 22.8,
-   "notes": []
+   "margin": 8.5,
+   "plays": 58.0,
+   "pass_att": 22.3,
+   "notes": [
+    "rain/snow expected"
+   ]
   }
  },
  "blue_chips": [],
@@ -41,26 +45,58 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Malik Nabers",
+   "player": "Isaiah Likely",
    "team": "NYG",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 7.9,
-   "receptions": 4.8,
-   "rec_yds": 50.1,
+   "targets": 6.5,
+   "receptions": 4.4,
+   "rec_yds": 40.3,
    "carries": 0.0,
    "tds": 0.2
   },
   {
-   "player": "Thomas Fidone II",
+   "player": "J.J. McCarthy",
    "team": "NYG",
-   "position": "TE",
+   "position": "QB",
+   "rush_yds": 8.6,
+   "pass_yds": 207.3,
+   "pass_att": 34.1,
+   "carries": 2.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 1.3,
+   "targets": 3.4,
+   "receptions": 1.6,
+   "rec_yds": 19.4,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 1.1,
-   "rec_yds": 10.3,
+   "targets": 8.0,
+   "receptions": 4.8,
+   "rec_yds": 48.7,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "position": "RB",
+   "rush_yds": 24.8,
+   "targets": 2.8,
+   "receptions": 2.2,
+   "rec_yds": 14.1,
+   "carries": 7.6,
+   "tds": 0.4
   },
   {
    "player": "Malachi Fields",
@@ -69,74 +105,20 @@
    "rush_yds": 0.0,
    "targets": 5.9,
    "receptions": 3.0,
-   "rec_yds": 41.5,
+   "rec_yds": 40.4,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Cam Skattebo",
-   "team": "NYG",
+   "player": "Emanuel Wilson",
+   "team": "SEA",
    "position": "RB",
-   "rush_yds": 25.5,
-   "targets": 2.8,
-   "receptions": 2.2,
-   "rec_yds": 14.5,
-   "carries": 7.8,
+   "rush_yds": 55.6,
+   "targets": 1.4,
+   "receptions": 1.0,
+   "rec_yds": 7.7,
+   "carries": 13.8,
    "tds": 0.4
-  },
-  {
-   "player": "Darnell Mooney",
-   "team": "NYG",
-   "position": "WR",
-   "rush_yds": 1.4,
-   "targets": 3.4,
-   "receptions": 1.6,
-   "rec_yds": 20.0,
-   "carries": 0.2,
-   "tds": 0.0
-  },
-  {
-   "player": "J.J. McCarthy",
-   "team": "NYG",
-   "position": "QB",
-   "rush_yds": 8.8,
-   "pass_yds": 212.9,
-   "pass_att": 33.9,
-   "carries": 2.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Isaiah Likely",
-   "team": "NYG",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 6.5,
-   "receptions": 4.4,
-   "rec_yds": 41.5,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Rashid Shaheed",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 1.1,
-   "targets": 3.5,
-   "receptions": 1.9,
-   "rec_yds": 21.9,
-   "carries": 0.2,
-   "tds": 0.1
-  },
-  {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "position": "RB",
-   "rush_yds": 70.5,
-   "targets": 2.3,
-   "receptions": 1.7,
-   "rec_yds": 10.7,
-   "carries": 15.9,
-   "tds": 0.8
   },
   {
    "player": "Cooper Kupp",
@@ -145,30 +127,52 @@
    "rush_yds": 0.0,
    "targets": 2.5,
    "receptions": 1.6,
-   "rec_yds": 19.3,
+   "rec_yds": 18.3,
    "carries": 0.0,
    "tds": 0.2
   },
   {
-   "player": "Emanuel Wilson",
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 1.1,
+   "targets": 3.4,
+   "receptions": 1.9,
+   "rec_yds": 20.8,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Zach Charbonnet",
    "team": "SEA",
    "position": "RB",
-   "rush_yds": 55.2,
-   "targets": 1.4,
-   "receptions": 1.0,
-   "rec_yds": 8.1,
-   "carries": 13.8,
-   "tds": 0.4
+   "rush_yds": 70.9,
+   "targets": 2.2,
+   "receptions": 1.7,
+   "rec_yds": 10.1,
+   "carries": 15.9,
+   "tds": 0.8
   },
   {
    "player": "Sam Darnold",
    "team": "SEA",
    "position": "QB",
-   "rush_yds": 9.3,
-   "pass_yds": 154.6,
-   "pass_att": 22.8,
+   "rush_yds": 9.4,
+   "pass_yds": 146.6,
+   "pass_att": 22.3,
    "carries": 1.6,
    "tds": 0.0
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 7.7,
+   "receptions": 5.4,
+   "rec_yds": 76.6,
+   "carries": 0.2,
+   "tds": 0.3
   },
   {
    "player": "AJ Barner",
@@ -176,21 +180,10 @@
    "position": "TE",
    "rush_yds": 1.1,
    "targets": 3.7,
-   "receptions": 2.6,
-   "rec_yds": 22.2,
+   "receptions": 2.5,
+   "rec_yds": 21.0,
    "carries": 0.8,
    "tds": 0.6
-  },
-  {
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 7.9,
-   "receptions": 5.5,
-   "rec_yds": 80.7,
-   "carries": 0.2,
-   "tds": 0.3
   }
  ]
 }

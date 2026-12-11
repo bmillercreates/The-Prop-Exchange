@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_ATL_CLE",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-10T00:27-05:00",
+ "updated_at": "2026-12-11T02:27-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "ATL",
@@ -15,10 +15,10 @@
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
   "temp_f": 46,
-  "wind_mph": 12,
-  "gust_mph": 25,
-  "precip_in": 0.09,
-  "precip_chance": 73
+  "wind_mph": 13,
+  "gust_mph": 26,
+  "precip_in": 0.04,
+  "precip_chance": 80
  },
  "teams": {
   "ATL": {
@@ -33,7 +33,7 @@
   "CLE": {
    "implied_pts": 19.2,
    "margin": 3.0,
-   "plays": 56.2,
+   "plays": 56.3,
    "pass_att": 31.2,
    "notes": [
     "rain/snow expected"
@@ -45,10 +45,31 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Zachariah Branch",
+   "team": "ATL",
+   "position": "WR",
+   "rush_yds": 4.8,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 16.4,
+   "carries": 1.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Andy Dalton",
+   "team": "ATL",
+   "position": "QB",
+   "rush_yds": 6.5,
+   "pass_yds": 204.3,
+   "pass_att": 31.1,
+   "carries": 2.0,
+   "tds": 0.0
+  },
+  {
    "player": "Bijan Robinson",
    "team": "ATL",
    "position": "RB",
-   "rush_yds": 90.5,
+   "rush_yds": 90.7,
    "targets": 5.6,
    "receptions": 3.9,
    "rec_yds": 27.1,
@@ -62,7 +83,7 @@
    "rush_yds": 0.2,
    "targets": 9.3,
    "receptions": 5.9,
-   "rec_yds": 85.2,
+   "rec_yds": 85.3,
    "carries": 0.0,
    "tds": 0.4
   },
@@ -78,27 +99,6 @@
    "tds": 0.2
   },
   {
-   "player": "Andy Dalton",
-   "team": "ATL",
-   "position": "QB",
-   "rush_yds": 6.5,
-   "pass_yds": 204.1,
-   "pass_att": 31.1,
-   "carries": 2.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Zachariah Branch",
-   "team": "ATL",
-   "position": "WR",
-   "rush_yds": 4.8,
-   "targets": 2.5,
-   "receptions": 1.6,
-   "rec_yds": 16.4,
-   "carries": 1.1,
-   "tds": 0.1
-  },
-  {
    "player": "Chris Blair",
    "team": "ATL",
    "position": "WR",
@@ -108,38 +108,6 @@
    "rec_yds": 12.5,
    "carries": 0.0,
    "tds": 0.0
-  },
-  {
-   "player": "KC Concepcion",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 3.0,
-   "targets": 5.3,
-   "receptions": 3.5,
-   "rec_yds": 43.5,
-   "carries": 0.6,
-   "tds": 0.2
-  },
-  {
-   "player": "Shedeur Sanders",
-   "team": "CLE",
-   "position": "QB",
-   "rush_yds": 13.7,
-   "pass_yds": 245.5,
-   "pass_att": 31.2,
-   "carries": 3.9,
-   "tds": 0.1
-  },
-  {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.6,
-   "receptions": 2.7,
-   "rec_yds": 39.2,
-   "carries": 0.0,
-   "tds": 0.3
   },
   {
    "player": "Jerry Jeudy",
@@ -153,21 +121,31 @@
    "tds": 0.4
   },
   {
-   "player": "Harold Fannin Jr.",
+   "player": "Shedeur Sanders",
    "team": "CLE",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 7.6,
-   "receptions": 5.5,
-   "rec_yds": 59.8,
-   "carries": 0.1,
+   "position": "QB",
+   "rush_yds": 13.7,
+   "pass_yds": 245.7,
+   "pass_att": 31.2,
+   "carries": 3.9,
    "tds": 0.1
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 2.7,
+   "rec_yds": 39.3,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Quinshon Judkins",
    "team": "CLE",
    "position": "RB",
-   "rush_yds": 44.1,
+   "rush_yds": 44.2,
    "targets": 2.7,
    "receptions": 2.3,
    "rec_yds": 18.2,
@@ -184,6 +162,28 @@
    "rec_yds": 25.7,
    "carries": 3.0,
    "tds": 0.2
+  },
+  {
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 3.0,
+   "targets": 5.3,
+   "receptions": 3.5,
+   "rec_yds": 43.5,
+   "carries": 0.6,
+   "tds": 0.2
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 7.6,
+   "receptions": 5.5,
+   "rec_yds": 59.8,
+   "carries": 0.1,
+   "tds": 0.1
   }
  ]
 }

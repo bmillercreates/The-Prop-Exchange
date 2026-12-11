@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_NO_CAR",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-10T00:27-05:00",
+ "updated_at": "2026-12-11T02:27-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "NO",
@@ -17,23 +17,27 @@
   "temp_f": 56,
   "wind_mph": 5,
   "gust_mph": 12,
-  "precip_in": 0.0,
-  "precip_chance": 53
+  "precip_in": 0.01,
+  "precip_chance": 67
  },
  "teams": {
   "NO": {
    "implied_pts": 20.0,
    "margin": -5.5,
-   "plays": 64.5,
-   "pass_att": 38.4,
-   "notes": []
+   "plays": 64.6,
+   "pass_att": 38.5,
+   "notes": [
+    "rain/snow expected"
+   ]
   },
   "CAR": {
    "implied_pts": 25.5,
    "margin": 5.5,
-   "plays": 60.9,
+   "plays": 61.0,
    "pass_att": 30.2,
-   "notes": []
+   "notes": [
+    "rain/snow expected"
+   ]
   }
  },
  "blue_chips": [],
@@ -41,56 +45,34 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Juwan Johnson",
+   "player": "CJ Donaldson",
    "team": "NO",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 2.0,
-   "rec_yds": 20.4,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 6.0,
+   "targets": 2.2,
+   "receptions": 1.9,
+   "rec_yds": 10.7,
+   "carries": 1.2,
+   "tds": 0.0
   },
   {
-   "player": "Chris Olave",
+   "player": "Audric Estime",
    "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.1,
-   "receptions": 6.8,
-   "rec_yds": 89.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Noah Fant",
-   "team": "NO",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.7,
-   "receptions": 2.3,
-   "rec_yds": 20.7,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 27.1,
+   "targets": 0.4,
+   "receptions": 0.3,
+   "rec_yds": 2.0,
+   "carries": 5.6,
    "tds": 0.2
-  },
-  {
-   "player": "Jordyn Tyson",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 5.1,
-   "receptions": 3.7,
-   "rec_yds": 40.4,
-   "carries": 0.2,
-   "tds": 0.1
   },
   {
    "player": "Spencer Rattler",
    "team": "NO",
    "position": "QB",
    "rush_yds": 3.7,
-   "pass_yds": 268.4,
-   "pass_att": 38.4,
+   "pass_yds": 260.6,
+   "pass_att": 38.5,
    "carries": 0.8,
    "tds": 0.0
   },
@@ -101,20 +83,53 @@
    "rush_yds": 6.5,
    "targets": 2.7,
    "receptions": 2.3,
-   "rec_yds": 14.1,
+   "rec_yds": 13.7,
    "carries": 1.6,
    "tds": 0.4
   },
   {
-   "player": "CJ Donaldson",
+   "player": "Chris Olave",
    "team": "NO",
-   "position": "RB",
-   "rush_yds": 6.0,
-   "targets": 2.2,
-   "receptions": 1.9,
-   "rec_yds": 11.0,
-   "carries": 1.2,
-   "tds": 0.0
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.1,
+   "receptions": 6.8,
+   "rec_yds": 87.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 5.1,
+   "receptions": 3.7,
+   "rec_yds": 39.2,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Noah Fant",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.3,
+   "rec_yds": 20.1,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 2.0,
+   "rec_yds": 19.8,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Devaughn Vele",
@@ -123,20 +138,9 @@
    "rush_yds": 0.0,
    "targets": 6.0,
    "receptions": 4.3,
-   "rec_yds": 47.0,
+   "rec_yds": 45.6,
    "carries": 0.0,
    "tds": 0.3
-  },
-  {
-   "player": "Audric Estime",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 27.0,
-   "targets": 0.4,
-   "receptions": 0.3,
-   "rec_yds": 2.1,
-   "carries": 5.6,
-   "tds": 0.2
   },
   {
    "player": "Travis Etienne",
@@ -145,38 +149,16 @@
    "rush_yds": 38.2,
    "targets": 2.6,
    "receptions": 2.2,
-   "rec_yds": 12.9,
+   "rec_yds": 12.6,
    "carries": 7.6,
    "tds": 0.4
-  },
-  {
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 5.4,
-   "receptions": 3.1,
-   "rec_yds": 45.2,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "John Metchie III",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.2,
-   "rec_yds": 14.1,
-   "carries": 0.0,
-   "tds": 0.1
   },
   {
    "player": "Bryce Young",
    "team": "CAR",
    "position": "QB",
    "rush_yds": 2.8,
-   "pass_yds": 227.9,
+   "pass_yds": 221.3,
    "pass_att": 30.2,
    "carries": 0.7,
    "tds": 0.0
@@ -188,18 +170,40 @@
    "rush_yds": 0.0,
    "targets": 3.3,
    "receptions": 2.4,
-   "rec_yds": 24.9,
+   "rec_yds": 24.2,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "John Metchie III",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.2,
+   "rec_yds": 13.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.5,
+   "receptions": 4.6,
+   "rec_yds": 62.6,
+   "carries": 0.0,
+   "tds": 0.5
   },
   {
    "player": "Chuba Hubbard",
    "team": "CAR",
    "position": "RB",
-   "rush_yds": 101.2,
-   "targets": 4.0,
+   "rush_yds": 101.4,
+   "targets": 4.1,
    "receptions": 3.3,
-   "rec_yds": 27.6,
+   "rec_yds": 26.8,
    "carries": 19.4,
    "tds": 0.9
   },
@@ -210,9 +214,20 @@
    "rush_yds": 0.0,
    "targets": 3.2,
    "receptions": 2.2,
-   "rec_yds": 28.2,
+   "rec_yds": 27.4,
    "carries": 0.0,
    "tds": 0.3
+  },
+  {
+   "player": "Jonathon Brooks",
+   "team": "CAR",
+   "position": "RB",
+   "rush_yds": 14.1,
+   "targets": 1.3,
+   "receptions": 1.0,
+   "rec_yds": 8.5,
+   "carries": 3.2,
+   "tds": 0.0
   },
   {
    "player": "Mitchell Evans",
@@ -221,31 +236,20 @@
    "rush_yds": 0.1,
    "targets": 2.2,
    "receptions": 1.7,
-   "rec_yds": 19.9,
+   "rec_yds": 19.3,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Jonathon Brooks",
-   "team": "CAR",
-   "position": "RB",
-   "rush_yds": 14.0,
-   "targets": 1.3,
-   "receptions": 1.0,
-   "rec_yds": 8.8,
-   "carries": 3.2,
-   "tds": 0.0
-  },
-  {
-   "player": "Tetairoa McMillan",
+   "player": "Jalen Coker",
    "team": "CAR",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.5,
-   "receptions": 4.6,
-   "rec_yds": 64.5,
-   "carries": 0.0,
-   "tds": 0.5
+   "rush_yds": 1.0,
+   "targets": 5.4,
+   "receptions": 3.1,
+   "rec_yds": 43.9,
+   "carries": 0.2,
+   "tds": 0.2
   }
  ]
 }

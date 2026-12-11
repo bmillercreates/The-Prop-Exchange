@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_IND_PHI",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-10T00:27-05:00",
+ "updated_at": "2026-12-11T02:27-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "IND",
@@ -14,27 +14,27 @@
   "stadium": "Lincoln Financial Field",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 55,
+  "temp_f": 54,
   "wind_mph": 10,
-  "gust_mph": 21,
+  "gust_mph": 20,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "teams": {
   "IND": {
-   "implied_pts": 19.5,
-   "margin": -2.5,
-   "plays": 60.0,
-   "pass_att": 30.7,
+   "implied_pts": 19.8,
+   "margin": -3.0,
+   "plays": 60.5,
+   "pass_att": 31.2,
    "notes": [
     "coming off a bye"
    ]
   },
   "PHI": {
-   "implied_pts": 22.0,
-   "margin": 2.5,
-   "plays": 57.6,
-   "pass_att": 31.4,
+   "implied_pts": 22.8,
+   "margin": 3.0,
+   "plays": 58.0,
+   "pass_att": 31.5,
    "notes": []
   }
  },
@@ -42,17 +42,6 @@
  "penny_stocks": [],
  "etfs": [],
  "projections": [
-  {
-   "player": "Ashton Dulin",
-   "team": "IND",
-   "position": "WR",
-   "rush_yds": 1.2,
-   "targets": 1.9,
-   "receptions": 1.1,
-   "rec_yds": 19.8,
-   "carries": 0.3,
-   "tds": 0.3
-  },
   {
    "player": "DJ Giddens",
    "team": "IND",
@@ -65,24 +54,35 @@
    "tds": 0.0
   },
   {
-   "player": "Deion Burks",
+   "player": "Jonathan Taylor",
    "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 1.6,
-   "receptions": 1.0,
-   "rec_yds": 14.2,
-   "carries": 0.1,
-   "tds": 0.0
+   "position": "RB",
+   "rush_yds": 64.5,
+   "targets": 4.2,
+   "receptions": 2.8,
+   "rec_yds": 20.0,
+   "carries": 13.2,
+   "tds": 0.6
   },
   {
-   "player": "Anthony Gould",
+   "player": "Tyler Warren",
+   "team": "IND",
+   "position": "TE",
+   "rush_yds": 0.2,
+   "targets": 6.3,
+   "receptions": 4.0,
+   "rec_yds": 32.9,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Quez Watkins",
    "team": "IND",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.3,
-   "rec_yds": 25.1,
+   "targets": 1.6,
+   "receptions": 1.0,
+   "rec_yds": 15.2,
    "carries": 0.0,
    "tds": 0.0
   },
@@ -91,9 +91,31 @@
    "team": "IND",
    "position": "QB",
    "rush_yds": 12.3,
-   "pass_yds": 235.4,
-   "pass_att": 30.7,
+   "pass_yds": 238.7,
+   "pass_att": 31.2,
    "carries": 2.8,
+   "tds": 0.1
+  },
+  {
+   "player": "Deion Burks",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 14.4,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Laquon Treadwell",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.0,
+   "receptions": 1.3,
+   "rec_yds": 18.5,
+   "carries": 0.0,
    "tds": 0.1
   },
   {
@@ -108,48 +130,26 @@
    "tds": 0.5
   },
   {
-   "player": "Tyler Warren",
-   "team": "IND",
-   "position": "TE",
-   "rush_yds": 0.2,
-   "targets": 6.2,
-   "receptions": 3.9,
-   "rec_yds": 32.4,
-   "carries": 0.1,
-   "tds": 0.2
-  },
-  {
-   "player": "Jonathan Taylor",
-   "team": "IND",
-   "position": "RB",
-   "rush_yds": 64.5,
-   "targets": 4.1,
-   "receptions": 2.7,
-   "rec_yds": 19.7,
-   "carries": 13.2,
-   "tds": 0.6
-  },
-  {
-   "player": "Quez Watkins",
+   "player": "Anthony Gould",
    "team": "IND",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.6,
-   "receptions": 0.9,
-   "rec_yds": 15.0,
+   "targets": 2.1,
+   "receptions": 1.4,
+   "rec_yds": 25.4,
    "carries": 0.0,
    "tds": 0.0
   },
   {
-   "player": "Laquon Treadwell",
+   "player": "Ashton Dulin",
    "team": "IND",
    "position": "WR",
-   "rush_yds": 0.0,
+   "rush_yds": 1.2,
    "targets": 2.0,
-   "receptions": 1.2,
-   "rec_yds": 18.3,
-   "carries": 0.0,
-   "tds": 0.1
+   "receptions": 1.1,
+   "rec_yds": 20.1,
+   "carries": 0.3,
+   "tds": 0.3
   },
   {
    "player": "DeVonta Smith",
@@ -158,7 +158,7 @@
    "rush_yds": 0.0,
    "targets": 10.4,
    "receptions": 6.1,
-   "rec_yds": 87.0,
+   "rec_yds": 87.3,
    "carries": 0.0,
    "tds": 0.3
   },
@@ -166,55 +166,44 @@
    "player": "Will Shipley",
    "team": "PHI",
    "position": "RB",
-   "rush_yds": 24.3,
+   "rush_yds": 24.7,
    "targets": 0.7,
    "receptions": 0.5,
    "rec_yds": 4.0,
-   "carries": 5.6,
+   "carries": 5.7,
    "tds": 0.2
   },
   {
    "player": "Saquon Barkley",
    "team": "PHI",
    "position": "RB",
-   "rush_yds": 42.8,
+   "rush_yds": 43.5,
    "targets": 0.5,
    "receptions": 0.4,
    "rec_yds": 3.0,
-   "carries": 8.5,
+   "carries": 8.7,
    "tds": 0.6
   },
   {
-   "player": "Elijah Moore",
+   "player": "Darius Cooper",
    "team": "PHI",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 1.7,
-   "rec_yds": 23.5,
+   "targets": 3.7,
+   "receptions": 1.8,
+   "rec_yds": 27.8,
    "carries": 0.0,
-   "tds": 0.0
+   "tds": 0.1
   },
   {
    "player": "Joe Milton III",
    "team": "PHI",
    "position": "QB",
-   "rush_yds": 14.1,
-   "pass_yds": 223.4,
-   "pass_att": 31.4,
-   "carries": 3.2,
+   "rush_yds": 14.3,
+   "pass_yds": 223.9,
+   "pass_att": 31.5,
+   "carries": 3.3,
    "tds": 0.2
-  },
-  {
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.5,
-   "rec_yds": 15.1,
-   "carries": 0.0,
-   "tds": 0.0
   },
   {
    "player": "Eli Stowers",
@@ -228,26 +217,37 @@
    "tds": 0.0
   },
   {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.5,
+   "rec_yds": 15.1,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Elijah Moore",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 1.7,
+   "rec_yds": 23.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
    "player": "Makai Lemon",
    "team": "PHI",
    "position": "WR",
    "rush_yds": 0.1,
-   "targets": 4.3,
+   "targets": 4.4,
    "receptions": 2.7,
-   "rec_yds": 29.1,
+   "rec_yds": 29.2,
    "carries": 0.0,
    "tds": 0.4
-  },
-  {
-   "player": "Darius Cooper",
-   "team": "PHI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.6,
-   "receptions": 1.8,
-   "rec_yds": 27.7,
-   "carries": 0.0,
-   "tds": 0.1
   }
  ]
 }

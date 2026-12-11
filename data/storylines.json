@@ -1,18 +1,4 @@
 {
- "2026_14_MIN_NE": [
-  {
-   "type": "Milestone",
-   "player": "Hunter Henry",
-   "team": "NE",
-   "text": "Hunter Henry needs 46 more receiving yards to reach 500 for the season (has 454)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "text": "Justin Jefferson needs 7 more catches to reach 75 for the season (has 68)."
-  }
- ],
  "2026_14_TB_BAL": [
   {
    "type": "Milestone",
@@ -224,15 +210,15 @@
  "2026_14_LA_SF": [
   {
    "type": "Revenge",
-   "player": "Demarcus Robinson",
-   "team": "SF",
-   "text": "Demarcus Robinson (SF WR) faces the Rams, the team he played for from 2023 to 2024."
-  },
-  {
-   "type": "Revenge",
    "player": "Brandin Cooks",
    "team": "SF",
    "text": "Brandin Cooks (SF WR) faces the Rams, the team he played for from 2018 to 2019."
+  },
+  {
+   "type": "Revenge",
+   "player": "Demarcus Robinson",
+   "team": "SF",
+   "text": "Demarcus Robinson (SF WR) faces the Rams, the team he played for from 2023 to 2024."
   },
   {
    "type": "Milestone",

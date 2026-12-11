@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_TB_BAL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-10T00:27-05:00",
+ "updated_at": "2026-12-11T02:27-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "TB",
@@ -14,11 +14,11 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 56,
+  "temp_f": 54,
   "wind_mph": 9,
-  "gust_mph": 17,
+  "gust_mph": 18,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "teams": {
   "TB": {
@@ -31,7 +31,7 @@
   "BAL": {
    "implied_pts": 23.0,
    "margin": 2.5,
-   "plays": 58.0,
+   "plays": 58.1,
    "pass_att": 28.4,
    "notes": [
     "coming off a bye"
@@ -43,36 +43,24 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Bucky Irving",
-   "team": "TB",
-   "position": "RB",
-   "rush_yds": 86.7,
-   "targets": 3.9,
-   "receptions": 3.0,
-   "rec_yds": 16.6,
-   "carries": 19.2,
-   "tds": 1.2
-  },
-  {
-   "player": "Cade Otton",
-   "team": "TB",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.6,
-   "rec_yds": 38.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Chris Godwin Jr.",
+   "player": "Jalen McMillan",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 1.1,
-   "targets": 6.0,
-   "receptions": 4.3,
-   "rec_yds": 46.4,
-   "carries": 0.2,
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 14.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 18.8,
+   "pass_yds": 237.3,
+   "pass_att": 33.6,
+   "carries": 3.7,
    "tds": 0.1
   },
   {
@@ -87,6 +75,17 @@
    "tds": 0.2
   },
   {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.6,
+   "rec_yds": 38.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Emeka Egbuka",
    "team": "TB",
    "position": "WR",
@@ -98,15 +97,15 @@
    "tds": 0.3
   },
   {
-   "player": "Jalen McMillan",
+   "player": "Chris Godwin Jr.",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 14.2,
-   "carries": 0.0,
-   "tds": 0.0
+   "rush_yds": 1.1,
+   "targets": 6.0,
+   "receptions": 4.3,
+   "rec_yds": 46.5,
+   "carries": 0.2,
+   "tds": 0.1
   },
   {
    "player": "Tez Johnson",
@@ -120,14 +119,15 @@
    "tds": 0.0
   },
   {
-   "player": "Baker Mayfield",
+   "player": "Bucky Irving",
    "team": "TB",
-   "position": "QB",
-   "rush_yds": 18.8,
-   "pass_yds": 237.0,
-   "pass_att": 33.6,
-   "carries": 3.7,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 86.9,
+   "targets": 3.9,
+   "receptions": 3.0,
+   "rec_yds": 16.6,
+   "carries": 19.3,
+   "tds": 1.2
   },
   {
    "player": "Justice Hill",
@@ -141,46 +141,34 @@
    "tds": 0.3
   },
   {
-   "player": "Mark Andrews",
+   "player": "Jacoby Brissett",
    "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.3,
-   "targets": 3.7,
-   "receptions": 2.8,
-   "rec_yds": 27.3,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Devontez Walker",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.1,
-   "receptions": 0.7,
-   "rec_yds": 11.4,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 7.5,
+   "pass_yds": 215.5,
+   "pass_att": 28.4,
+   "carries": 2.5,
    "tds": 0.0
   },
   {
-   "player": "Derrick Henry",
+   "player": "Ja'Kobi Lane",
    "team": "BAL",
-   "position": "RB",
-   "rush_yds": 59.7,
-   "targets": 2.2,
-   "receptions": 1.7,
-   "rec_yds": 9.6,
-   "carries": 16.4,
-   "tds": 1.0
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 1.8,
+   "rec_yds": 23.7,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
-   "player": "Josh Cuevas",
+   "player": "Rashod Bateman",
    "team": "BAL",
-   "position": "TE",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.2,
-   "rec_yds": 15.3,
+   "targets": 2.7,
+   "receptions": 1.6,
+   "rec_yds": 24.3,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -191,7 +179,7 @@
    "rush_yds": 3.4,
    "targets": 6.8,
    "receptions": 4.6,
-   "rec_yds": 66.1,
+   "rec_yds": 66.2,
    "carries": 0.8,
    "tds": 0.3
   },
@@ -207,35 +195,47 @@
    "tds": 0.0
   },
   {
-   "player": "Rashod Bateman",
+   "player": "Devontez Walker",
    "team": "BAL",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 1.6,
-   "rec_yds": 24.2,
+   "targets": 1.1,
+   "receptions": 0.7,
+   "rec_yds": 11.4,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Josh Cuevas",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.2,
+   "rec_yds": 15.3,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Jacoby Brissett",
+   "player": "Derrick Henry",
    "team": "BAL",
-   "position": "QB",
-   "rush_yds": 7.6,
-   "pass_yds": 215.3,
-   "pass_att": 28.4,
-   "carries": 2.5,
-   "tds": 0.0
+   "position": "RB",
+   "rush_yds": 59.8,
+   "targets": 2.2,
+   "receptions": 1.7,
+   "rec_yds": 9.6,
+   "carries": 16.5,
+   "tds": 1.0
   },
   {
-   "player": "Ja'Kobi Lane",
+   "player": "Mark Andrews",
    "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 1.8,
-   "rec_yds": 23.7,
-   "carries": 0.0,
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 3.7,
+   "receptions": 2.8,
+   "rec_yds": 27.3,
+   "carries": 0.2,
    "tds": 0.2
   }
  ]
