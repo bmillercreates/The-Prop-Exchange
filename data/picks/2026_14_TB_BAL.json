@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_TB_BAL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-11T02:27-05:00",
+ "updated_at": "2026-12-12T02:23-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "TB",
@@ -14,11 +14,11 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 54,
+  "temp_f": 56,
   "wind_mph": 9,
-  "gust_mph": 18,
+  "gust_mph": 22,
   "precip_in": 0.0,
-  "precip_chance": 0
+  "precip_chance": 3
  },
  "teams": {
   "TB": {
@@ -43,47 +43,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Jalen McMillan",
+   "player": "Tez Johnson",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 14.2,
-   "carries": 0.0,
+   "rush_yds": 1.8,
+   "targets": 2.6,
+   "receptions": 1.5,
+   "rec_yds": 27.6,
+   "carries": 0.4,
    "tds": 0.0
-  },
-  {
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "position": "QB",
-   "rush_yds": 18.8,
-   "pass_yds": 237.3,
-   "pass_att": 33.6,
-   "carries": 3.7,
-   "tds": 0.1
-  },
-  {
-   "player": "Ted Hurst III",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.7,
-   "receptions": 2.7,
-   "rec_yds": 40.2,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Cade Otton",
-   "team": "TB",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.6,
-   "rec_yds": 38.5,
-   "carries": 0.0,
-   "tds": 0.1
   },
   {
    "player": "Emeka Egbuka",
@@ -97,25 +65,25 @@
    "tds": 0.3
   },
   {
-   "player": "Chris Godwin Jr.",
+   "player": "Ted Hurst III",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 1.1,
-   "targets": 6.0,
-   "receptions": 4.3,
-   "rec_yds": 46.5,
-   "carries": 0.2,
-   "tds": 0.1
+   "rush_yds": 0.0,
+   "targets": 4.7,
+   "receptions": 2.7,
+   "rec_yds": 40.2,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
-   "player": "Tez Johnson",
+   "player": "Jalen McMillan",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 1.8,
-   "targets": 2.6,
-   "receptions": 1.5,
-   "rec_yds": 27.6,
-   "carries": 0.4,
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 14.2,
+   "carries": 0.0,
    "tds": 0.0
   },
   {
@@ -130,14 +98,123 @@
    "tds": 1.2
   },
   {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 1.1,
+   "targets": 6.0,
+   "receptions": 4.3,
+   "rec_yds": 46.5,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.6,
+   "rec_yds": 38.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 18.8,
+   "pass_yds": 237.3,
+   "pass_att": 33.6,
+   "carries": 3.7,
+   "tds": 0.1
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 4.0,
+   "receptions": 3.1,
+   "rec_yds": 30.2,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.6,
+   "receptions": 2.0,
+   "rec_yds": 26.2,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Josh Cuevas",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.8,
+   "receptions": 1.4,
+   "rec_yds": 17.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Justice Hill",
    "team": "BAL",
    "position": "RB",
    "rush_yds": 25.6,
-   "targets": 3.7,
-   "receptions": 2.7,
-   "rec_yds": 16.6,
+   "targets": 4.1,
+   "receptions": 3.0,
+   "rec_yds": 18.4,
    "carries": 4.9,
+   "tds": 0.4
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 59.8,
+   "targets": 2.5,
+   "receptions": 1.9,
+   "rec_yds": 10.6,
+   "carries": 16.5,
+   "tds": 1.0
+  },
+  {
+   "player": "Matthew Hibner",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.6,
+   "rec_yds": 19.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Devontez Walker",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.2,
+   "receptions": 0.7,
+   "rec_yds": 12.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 3.4,
+   "targets": 7.5,
+   "receptions": 5.1,
+   "rec_yds": 73.3,
+   "carries": 0.8,
    "tds": 0.3
   },
   {
@@ -149,94 +226,6 @@
    "pass_att": 28.4,
    "carries": 2.5,
    "tds": 0.0
-  },
-  {
-   "player": "Ja'Kobi Lane",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 1.8,
-   "rec_yds": 23.7,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Rashod Bateman",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 1.6,
-   "rec_yds": 24.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 3.4,
-   "targets": 6.8,
-   "receptions": 4.6,
-   "rec_yds": 66.2,
-   "carries": 0.8,
-   "tds": 0.3
-  },
-  {
-   "player": "Matthew Hibner",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.5,
-   "rec_yds": 17.7,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Devontez Walker",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.1,
-   "receptions": 0.7,
-   "rec_yds": 11.4,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Josh Cuevas",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.2,
-   "rec_yds": 15.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "position": "RB",
-   "rush_yds": 59.8,
-   "targets": 2.2,
-   "receptions": 1.7,
-   "rec_yds": 9.6,
-   "carries": 16.5,
-   "tds": 1.0
-  },
-  {
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.3,
-   "targets": 3.7,
-   "receptions": 2.8,
-   "rec_yds": 27.3,
-   "carries": 0.2,
-   "tds": 0.2
   }
  ]
 }

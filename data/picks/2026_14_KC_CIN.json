@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_KC_CIN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-11T02:27-05:00",
+ "updated_at": "2026-12-12T02:23-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "KC",
@@ -14,27 +14,27 @@
   "stadium": "Paycor Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 49,
+  "temp_f": 47,
   "wind_mph": 6,
-  "gust_mph": 21,
+  "gust_mph": 8,
   "precip_in": 0.0,
-  "precip_chance": 90
+  "precip_chance": 95
  },
  "teams": {
   "KC": {
-   "implied_pts": 25.0,
+   "implied_pts": 25.5,
    "margin": 2.5,
-   "plays": 61.8,
-   "pass_att": 32.6,
+   "plays": 62.2,
+   "pass_att": 32.8,
    "notes": [
     "rain/snow expected"
    ]
   },
   "CIN": {
-   "implied_pts": 22.5,
+   "implied_pts": 23.0,
    "margin": -2.5,
-   "plays": 61.2,
-   "pass_att": 37.8,
+   "plays": 61.6,
+   "pass_att": 38.0,
    "notes": [
     "rain/snow expected"
    ]
@@ -45,67 +45,13 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Josh Downs",
+   "player": "Xavier Worthy",
    "team": "KC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.1,
-   "receptions": 3.3,
-   "rec_yds": 39.7,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.7,
-   "receptions": 3.9,
-   "rec_yds": 45.2,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "position": "QB",
-   "rush_yds": 11.2,
-   "pass_yds": 247.3,
-   "pass_att": 32.6,
-   "carries": 2.3,
-   "tds": 0.0
-  },
-  {
-   "player": "Emmett Johnson",
-   "team": "KC",
-   "position": "RB",
-   "rush_yds": 25.7,
-   "targets": 2.9,
-   "receptions": 2.6,
-   "rec_yds": 25.8,
-   "carries": 6.3,
-   "tds": 0.4
-  },
-  {
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "position": "RB",
-   "rush_yds": 69.0,
-   "targets": 3.3,
-   "receptions": 2.6,
-   "rec_yds": 18.0,
-   "carries": 14.4,
-   "tds": 0.8
-  },
-  {
-   "player": "Noah Gray",
-   "team": "KC",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 2.0,
-   "rec_yds": 23.5,
+   "targets": 4.1,
+   "receptions": 2.5,
+   "rec_yds": 25.6,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -116,18 +62,18 @@
    "rush_yds": 0.1,
    "targets": 5.6,
    "receptions": 3.9,
-   "rec_yds": 57.0,
+   "rec_yds": 57.3,
    "carries": 0.1,
    "tds": 0.2
   },
   {
-   "player": "Xavier Worthy",
+   "player": "Noah Gray",
    "team": "KC",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.1,
-   "receptions": 2.5,
-   "rec_yds": 25.4,
+   "targets": 2.6,
+   "receptions": 2.0,
+   "rec_yds": 23.6,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -138,42 +84,74 @@
    "rush_yds": 0.0,
    "targets": 2.4,
    "receptions": 1.4,
-   "rec_yds": 18.1,
+   "rec_yds": 18.2,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "position": "RB",
+   "rush_yds": 69.4,
+   "targets": 3.3,
+   "receptions": 2.6,
+   "rec_yds": 18.1,
+   "carries": 14.5,
+   "tds": 0.8
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "position": "QB",
+   "rush_yds": 11.3,
+   "pass_yds": 248.8,
+   "pass_att": 32.8,
+   "carries": 2.3,
+   "tds": 0.0
+  },
+  {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.7,
+   "receptions": 3.9,
+   "rec_yds": 45.5,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Emmett Johnson",
+   "team": "KC",
+   "position": "RB",
+   "rush_yds": 25.9,
+   "targets": 3.0,
+   "receptions": 2.6,
+   "rec_yds": 25.9,
+   "carries": 6.3,
+   "tds": 0.4
+  },
+  {
+   "player": "Josh Downs",
+   "team": "KC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.1,
+   "receptions": 3.3,
+   "rec_yds": 40.0,
+   "carries": 0.0,
+   "tds": 0.4
   },
   {
    "player": "Samaje Perine",
    "team": "CIN",
    "position": "RB",
-   "rush_yds": 21.7,
+   "rush_yds": 21.9,
    "targets": 1.2,
    "receptions": 1.0,
-   "rec_yds": 7.9,
+   "rec_yds": 8.0,
    "carries": 6.2,
    "tds": 0.4
-  },
-  {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "position": "RB",
-   "rush_yds": 30.4,
-   "targets": 4.9,
-   "receptions": 3.9,
-   "rec_yds": 22.8,
-   "carries": 8.9,
-   "tds": 0.3
-  },
-  {
-   "player": "Jack Endries",
-   "team": "CIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.8,
-   "rec_yds": 17.6,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Mike Gesicki",
@@ -182,20 +160,74 @@
    "rush_yds": 0.0,
    "targets": 2.8,
    "receptions": 2.2,
-   "rec_yds": 26.6,
+   "rec_yds": 26.7,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "position": "QB",
+   "rush_yds": 10.0,
+   "pass_yds": 257.6,
+   "pass_att": 38.0,
+   "carries": 2.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Andrei Iosivas",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.4,
+   "receptions": 1.9,
+   "rec_yds": 22.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "position": "RB",
+   "rush_yds": 30.6,
+   "targets": 5.0,
+   "receptions": 3.9,
+   "rec_yds": 22.9,
+   "carries": 9.0,
+   "tds": 0.4
   },
   {
    "player": "Tee Higgins",
    "team": "CIN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 6.1,
+   "targets": 6.2,
    "receptions": 3.9,
-   "rec_yds": 49.9,
+   "rec_yds": 50.2,
    "carries": 0.0,
    "tds": 0.3
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.3,
+   "receptions": 6.1,
+   "rec_yds": 69.3,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Dohnte Meyers",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 2.1,
+   "receptions": 1.3,
+   "rec_yds": 13.4,
+   "carries": 0.1,
+   "tds": 0.0
   },
   {
    "player": "Drew Sample",
@@ -209,47 +241,15 @@
    "tds": 0.1
   },
   {
-   "player": "Andrei Iosivas",
+   "player": "Jack Endries",
    "team": "CIN",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 3.4,
+   "targets": 2.3,
    "receptions": 1.9,
-   "rec_yds": 22.1,
+   "rec_yds": 17.7,
    "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Joe Burrow",
-   "team": "CIN",
-   "position": "QB",
-   "rush_yds": 10.0,
-   "pass_yds": 256.0,
-   "pass_att": 37.8,
-   "carries": 2.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.2,
-   "receptions": 6.1,
-   "rec_yds": 68.9,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Dohnte Meyers",
-   "team": "CIN",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 2.1,
-   "receptions": 1.3,
-   "rec_yds": 13.3,
-   "carries": 0.1,
-   "tds": 0.0
+   "tds": 0.2
   }
  ]
 }

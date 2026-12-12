@@ -27,12 +27,6 @@
    "player": "KC Concepcion",
    "team": "CLE",
    "text": "KC Concepcion needs 2 more catches to reach 50 for the season (has 48)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "text": "Quinshon Judkins needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_14_TEN_DET": [
@@ -210,15 +204,15 @@
  "2026_14_LA_SF": [
   {
    "type": "Revenge",
-   "player": "Brandin Cooks",
-   "team": "SF",
-   "text": "Brandin Cooks (SF WR) faces the Rams, the team he played for from 2018 to 2019."
-  },
-  {
-   "type": "Revenge",
    "player": "Demarcus Robinson",
    "team": "SF",
    "text": "Demarcus Robinson (SF WR) faces the Rams, the team he played for from 2023 to 2024."
+  },
+  {
+   "type": "Revenge",
+   "player": "Brandin Cooks",
+   "team": "SF",
+   "text": "Brandin Cooks (SF WR) faces the Rams, the team he played for from 2018 to 2019."
   },
   {
    "type": "Milestone",

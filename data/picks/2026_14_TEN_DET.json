@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_TEN_DET",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-11T02:27-05:00",
+ "updated_at": "2026-12-12T02:23-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "TEN",
@@ -17,17 +17,17 @@
  },
  "teams": {
   "TEN": {
-   "implied_pts": 22.0,
-   "margin": -9.5,
+   "implied_pts": 21.8,
+   "margin": -10.0,
    "plays": 65.2,
-   "pass_att": 38.2,
+   "pass_att": 38.4,
    "notes": []
   },
   "DET": {
-   "implied_pts": 31.5,
-   "margin": 9.5,
+   "implied_pts": 31.8,
+   "margin": 10.0,
    "plays": 65.0,
-   "pass_att": 27.8,
+   "pass_att": 27.6,
    "notes": []
   }
  },
@@ -41,21 +41,42 @@
    "position": "TE",
    "rush_yds": 0.0,
    "targets": 3.2,
-   "receptions": 2.3,
-   "rec_yds": 22.1,
+   "receptions": 2.4,
+   "rec_yds": 22.3,
    "carries": 0.0,
    "tds": 0.2
   },
   {
-   "player": "Xavier Restrepo",
+   "player": "Cam Ward",
    "team": "TEN",
-   "position": "WR",
+   "position": "QB",
+   "rush_yds": 15.0,
+   "pass_yds": 281.5,
+   "pass_att": 38.4,
+   "carries": 2.9,
+   "tds": 0.2
+  },
+  {
+   "player": "Gunnar Helm",
+   "team": "TEN",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.1,
-   "receptions": 3.0,
-   "rec_yds": 32.0,
+   "targets": 4.4,
+   "receptions": 3.4,
+   "rec_yds": 34.4,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.0
+  },
+  {
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "position": "RB",
+   "rush_yds": 55.0,
+   "targets": 4.0,
+   "receptions": 3.2,
+   "rec_yds": 23.3,
+   "carries": 16.2,
+   "tds": 0.7
   },
   {
    "player": "Calvin Ridley",
@@ -64,39 +85,29 @@
    "rush_yds": 0.0,
    "targets": 4.9,
    "receptions": 3.1,
-   "rec_yds": 40.5,
+   "rec_yds": 40.7,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Tony Pollard",
+   "player": "Xavier Restrepo",
    "team": "TEN",
-   "position": "RB",
-   "rush_yds": 55.5,
-   "targets": 4.0,
-   "receptions": 3.2,
-   "rec_yds": 23.1,
-   "carries": 16.4,
-   "tds": 0.7
-  },
-  {
-   "player": "Cam Ward",
-   "team": "TEN",
-   "position": "QB",
-   "rush_yds": 15.2,
-   "pass_yds": 280.1,
-   "pass_att": 38.2,
-   "carries": 2.9,
-   "tds": 0.2
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.1,
+   "receptions": 3.0,
+   "rec_yds": 32.2,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Carnell Tate",
    "team": "TEN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 11.0,
+   "targets": 11.1,
    "receptions": 7.6,
-   "rec_yds": 110.5,
+   "rec_yds": 111.1,
    "carries": 0.0,
    "tds": 0.2
   },
@@ -106,64 +117,75 @@
    "position": "WR",
    "rush_yds": 0.0,
    "targets": 5.5,
-   "receptions": 3.3,
-   "rec_yds": 45.0,
+   "receptions": 3.4,
+   "rec_yds": 45.2,
    "carries": 0.0,
    "tds": 0.3
   },
   {
-   "player": "Gunnar Helm",
-   "team": "TEN",
-   "position": "TE",
+   "player": "Isaac TeSlaa",
+   "team": "DET",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 4.4,
-   "receptions": 3.4,
-   "rec_yds": 34.2,
+   "targets": 2.1,
+   "receptions": 1.2,
+   "rec_yds": 20.7,
    "carries": 0.0,
-   "tds": 0.0
+   "tds": 0.2
   },
   {
-   "player": "Jared Goff",
+   "player": "Amon-Ra St. Brown",
    "team": "DET",
-   "position": "QB",
-   "rush_yds": 13.4,
-   "pass_yds": 256.7,
-   "pass_att": 27.8,
-   "carries": 3.8,
-   "tds": 0.0
+   "position": "WR",
+   "rush_yds": 0.9,
+   "targets": 7.9,
+   "receptions": 6.0,
+   "rec_yds": 81.0,
+   "carries": 0.1,
+   "tds": 0.3
   },
   {
    "player": "Sione Vaki",
    "team": "DET",
    "position": "RB",
-   "rush_yds": 23.4,
+   "rush_yds": 23.5,
    "targets": 1.1,
    "receptions": 0.9,
-   "rec_yds": 6.9,
+   "rec_yds": 6.8,
    "carries": 5.4,
    "tds": 0.2
   },
   {
-   "player": "Jahmyr Gibbs",
+   "player": "Jared Goff",
    "team": "DET",
-   "position": "RB",
-   "rush_yds": 123.7,
-   "targets": 4.7,
-   "receptions": 3.6,
-   "rec_yds": 34.8,
-   "carries": 24.6,
-   "tds": 1.8
+   "position": "QB",
+   "rush_yds": 13.5,
+   "pass_yds": 254.9,
+   "pass_att": 27.6,
+   "carries": 3.8,
+   "tds": 0.0
   },
   {
    "player": "Jameson Williams",
    "team": "DET",
    "position": "WR",
    "rush_yds": 3.1,
-   "targets": 4.6,
+   "targets": 4.5,
    "receptions": 3.1,
-   "rec_yds": 53.3,
+   "rec_yds": 52.9,
    "carries": 0.5,
    "tds": 0.4
+  },
+  {
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "position": "RB",
+   "rush_yds": 124.5,
+   "targets": 4.6,
+   "receptions": 3.6,
+   "rec_yds": 34.5,
+   "carries": 24.8,
+   "tds": 1.8
   },
   {
    "player": "Sam LaPorta",
@@ -172,31 +194,9 @@
    "rush_yds": 0.1,
    "targets": 5.0,
    "receptions": 3.2,
-   "rec_yds": 32.9,
+   "rec_yds": 32.7,
    "carries": 0.1,
    "tds": 0.3
-  },
-  {
-   "player": "Amon-Ra St. Brown",
-   "team": "DET",
-   "position": "WR",
-   "rush_yds": 0.9,
-   "targets": 8.0,
-   "receptions": 6.1,
-   "rec_yds": 81.6,
-   "carries": 0.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Isaac TeSlaa",
-   "team": "DET",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.2,
-   "rec_yds": 20.9,
-   "carries": 0.0,
-   "tds": 0.2
   }
  ]
 }

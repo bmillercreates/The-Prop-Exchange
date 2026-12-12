@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_DEN_NYJ",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-11T02:27-05:00",
+ "updated_at": "2026-12-12T02:23-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "DEN",
@@ -15,10 +15,10 @@
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
   "temp_f": 54,
-  "wind_mph": 10,
-  "gust_mph": 17,
+  "wind_mph": 12,
+  "gust_mph": 22,
   "precip_in": 0.0,
-  "precip_chance": 0
+  "precip_chance": 2
  },
  "teams": {
   "DEN": {
@@ -43,15 +43,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Pat Bryant",
+   "player": "Jaylen Waddle",
    "team": "DEN",
    "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 4.1,
-   "receptions": 2.8,
-   "rec_yds": 32.5,
-   "carries": 0.0,
-   "tds": 0.5
+   "rush_yds": 1.6,
+   "targets": 4.6,
+   "receptions": 2.7,
+   "rec_yds": 28.2,
+   "carries": 0.2,
+   "tds": 0.2
   },
   {
    "player": "Troy Franklin",
@@ -65,46 +65,14 @@
    "tds": 0.0
   },
   {
-   "player": "Bo Nix",
-   "team": "DEN",
-   "position": "QB",
-   "rush_yds": 8.4,
-   "pass_yds": 169.8,
-   "pass_att": 29.4,
-   "carries": 2.5,
-   "tds": 0.1
-  },
-  {
-   "player": "Jonah Coleman",
+   "player": "RJ Harvey",
    "team": "DEN",
    "position": "RB",
-   "rush_yds": 41.5,
-   "targets": 2.9,
-   "receptions": 2.3,
-   "rec_yds": 16.6,
-   "carries": 8.9,
-   "tds": 0.5
-  },
-  {
-   "player": "Jaylen Waddle",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 1.6,
-   "targets": 4.6,
-   "receptions": 2.7,
-   "rec_yds": 28.2,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.2,
-   "receptions": 2.1,
-   "rec_yds": 20.9,
-   "carries": 0.0,
+   "rush_yds": 11.8,
+   "targets": 3.9,
+   "receptions": 3.1,
+   "rec_yds": 25.3,
+   "carries": 2.6,
    "tds": 0.2
   },
   {
@@ -119,15 +87,36 @@
    "tds": 0.1
   },
   {
-   "player": "RJ Harvey",
+   "player": "Courtland Sutton",
    "team": "DEN",
-   "position": "RB",
-   "rush_yds": 11.8,
-   "targets": 3.9,
-   "receptions": 3.1,
-   "rec_yds": 25.3,
-   "carries": 2.6,
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.1,
+   "rec_yds": 20.9,
+   "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 4.1,
+   "receptions": 2.8,
+   "rec_yds": 32.5,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "position": "QB",
+   "rush_yds": 8.4,
+   "pass_yds": 169.8,
+   "pass_att": 29.4,
+   "carries": 2.5,
+   "tds": 0.1
   },
   {
    "player": "Evan Engram",
@@ -141,80 +130,15 @@
    "tds": 0.2
   },
   {
-   "player": "Geno Smith",
-   "team": "NYJ",
-   "position": "QB",
-   "rush_yds": 3.9,
-   "pass_yds": 239.4,
-   "pass_att": 30.3,
-   "carries": 1.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Breece Hall",
-   "team": "NYJ",
+   "player": "Jonah Coleman",
+   "team": "DEN",
    "position": "RB",
-   "rush_yds": 40.5,
-   "targets": 3.0,
-   "receptions": 2.5,
-   "rec_yds": 25.9,
-   "carries": 10.5,
-   "tds": 0.5
-  },
-  {
-   "player": "Mason Taylor",
-   "team": "NYJ",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.3,
-   "receptions": 2.6,
-   "rec_yds": 26.9,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Sterling Shepard",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.3,
-   "rec_yds": 15.7,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Braelon Allen",
-   "team": "NYJ",
-   "position": "RB",
-   "rush_yds": 50.6,
-   "targets": 1.9,
-   "receptions": 1.5,
-   "rec_yds": 12.1,
-   "carries": 10.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.9,
-   "receptions": 4.9,
-   "rec_yds": 64.4,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Isaiah Williams",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 2.3,
+   "rush_yds": 41.5,
    "targets": 2.9,
-   "receptions": 1.8,
-   "rec_yds": 22.2,
-   "carries": 0.3,
-   "tds": 0.1
+   "receptions": 2.3,
+   "rec_yds": 16.6,
+   "carries": 8.9,
+   "tds": 0.5
   },
   {
    "player": "Kenyon Sadiq",
@@ -228,6 +152,50 @@
    "tds": 0.1
   },
   {
+   "player": "Sterling Shepard",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.1,
+   "receptions": 1.3,
+   "rec_yds": 15.7,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Mason Taylor",
+   "team": "NYJ",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.3,
+   "receptions": 2.6,
+   "rec_yds": 26.9,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Isaiah Williams",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 2.3,
+   "targets": 2.9,
+   "receptions": 1.8,
+   "rec_yds": 22.2,
+   "carries": 0.3,
+   "tds": 0.1
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.9,
+   "receptions": 4.9,
+   "rec_yds": 64.4,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
    "player": "Adonai Mitchell",
    "team": "NYJ",
    "position": "WR",
@@ -237,6 +205,38 @@
    "rec_yds": 41.1,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "position": "RB",
+   "rush_yds": 40.5,
+   "targets": 3.0,
+   "receptions": 2.5,
+   "rec_yds": 25.9,
+   "carries": 10.5,
+   "tds": 0.5
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "position": "QB",
+   "rush_yds": 3.9,
+   "pass_yds": 239.4,
+   "pass_att": 30.3,
+   "carries": 1.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Braelon Allen",
+   "team": "NYJ",
+   "position": "RB",
+   "rush_yds": 50.6,
+   "targets": 1.9,
+   "receptions": 1.5,
+   "rec_yds": 12.1,
+   "carries": 10.1,
+   "tds": 0.3
   }
  ]
 }
