@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_CHI_MIA",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-13T00:51-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-13T11:40-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "CHI",
@@ -14,11 +14,11 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 80,
-  "wind_mph": 15,
-  "gust_mph": 25,
+  "temp_f": 81,
+  "wind_mph": 16,
+  "gust_mph": 27,
   "precip_in": 0.0,
-  "precip_chance": 18
+  "precip_chance": 7
  },
  "teams": {
   "CHI": {
@@ -27,7 +27,7 @@
    "plays": 59.2,
    "pass_att": 24.5,
    "notes": [
-    "wind 15 mph"
+    "wind 16 mph"
    ]
   },
   "MIA": {
@@ -36,7 +36,7 @@
    "plays": 57.7,
    "pass_att": 37.1,
    "notes": [
-    "wind 15 mph"
+    "wind 16 mph"
    ]
   }
  },
@@ -53,16 +53,16 @@
    "title": "Caleb Williams Under 231.5 passing yards",
    "price": -113,
    "book": "fanduel",
-   "model_prob": 0.6202,
+   "model_prob": 0.6231,
    "fair_prob": 0.5,
-   "prob_edge": 0.1202,
-   "edge": 0.1691,
-   "projection": 173.11,
+   "prob_edge": 0.1231,
+   "edge": 0.1745,
+   "projection": 171.29,
    "flags": [],
    "why": [
-    "Model projects 173 yards vs. a line of 231.5 (84% chance to go under on its own).",
+    "Model projects 171 yards vs. a line of 231.5 (85% chance to go under on its own).",
     "Expected to throw about 25 times; completion % over expected is -0.6 lately.",
-    "Also factored in: wind 15 mph."
+    "Also factored in: wind 16 mph."
    ]
   },
   {
@@ -143,26 +143,26 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 47.3,
+   "targets": 1.1,
+   "receptions": 0.9,
+   "rec_yds": 6.6,
+   "carries": 9.4,
+   "tds": 0.5
+  },
+  {
    "player": "Stephen Carlson",
    "team": "CHI",
    "position": "TE",
    "rush_yds": 0.0,
    "targets": 1.8,
    "receptions": 1.2,
-   "rec_yds": 12.1,
+   "rec_yds": 11.9,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Rome Odunze",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.2,
-   "receptions": 3.2,
-   "rec_yds": 47.8,
-   "carries": 0.0,
-   "tds": 0.5
   },
   {
    "player": "Sam Roush",
@@ -171,62 +171,18 @@
    "rush_yds": 0.0,
    "targets": 1.7,
    "receptions": 1.2,
-   "rec_yds": 11.7,
+   "rec_yds": 11.5,
    "carries": 0.0,
    "tds": 0.0
-  },
-  {
-   "player": "Zavion Thomas",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 1.7,
-   "receptions": 1.1,
-   "rec_yds": 13.3,
-   "carries": 0.2,
-   "tds": 0.0
-  },
-  {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 57.5,
-   "targets": 2.4,
-   "receptions": 2.0,
-   "rec_yds": 15.4,
-   "carries": 13.2,
-   "tds": 1.2
   },
   {
    "player": "Caleb Williams",
    "team": "CHI",
    "position": "QB",
    "rush_yds": 12.7,
-   "pass_yds": 173.1,
+   "pass_yds": 171.3,
    "pass_att": 24.5,
    "carries": 3.8,
-   "tds": 0.1
-  },
-  {
-   "player": "Kyle Monangai",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 47.3,
-   "targets": 1.1,
-   "receptions": 0.9,
-   "rec_yds": 6.7,
-   "carries": 9.4,
-   "tds": 0.5
-  },
-  {
-   "player": "Kalif Raymond",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 3.9,
-   "receptions": 2.5,
-   "rec_yds": 23.9,
-   "carries": 0.1,
    "tds": 0.1
   },
   {
@@ -241,58 +197,59 @@
    "tds": 0.1
   },
   {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 0.4,
+   "targets": 3.9,
+   "receptions": 2.5,
+   "rec_yds": 23.7,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 57.5,
+   "targets": 2.4,
+   "receptions": 2.0,
+   "rec_yds": 15.3,
+   "carries": 13.2,
+   "tds": 1.2
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.2,
+   "receptions": 3.2,
+   "rec_yds": 47.3,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 1.7,
+   "receptions": 1.1,
+   "rec_yds": 13.2,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
    "player": "Luther Burden III",
    "team": "CHI",
    "position": "WR",
    "rush_yds": 2.2,
    "targets": 5.3,
    "receptions": 3.5,
-   "rec_yds": 41.4,
+   "rec_yds": 41.0,
    "carries": 0.5,
    "tds": 0.2
-  },
-  {
-   "player": "Kevin Coleman Jr.",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 4.2,
-   "targets": 4.5,
-   "receptions": 2.0,
-   "rec_yds": 23.5,
-   "carries": 0.9,
-   "tds": 0.1
-  },
-  {
-   "player": "Kyle McCord",
-   "team": "MIA",
-   "position": "QB",
-   "rush_yds": 11.9,
-   "pass_yds": 219.2,
-   "pass_att": 37.1,
-   "carries": 2.7,
-   "tds": 0.0
-  },
-  {
-   "player": "Kaytron Allen",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 11.2,
-   "targets": 0.8,
-   "receptions": 0.6,
-   "rec_yds": 5.2,
-   "carries": 2.9,
-   "tds": 0.0
-  },
-  {
-   "player": "Chris Bell",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 6.3,
-   "targets": 5.7,
-   "receptions": 2.9,
-   "rec_yds": 37.6,
-   "carries": 1.4,
-   "tds": 0.1
   },
   {
    "player": "Jalen Tolbert",
@@ -301,7 +258,7 @@
    "rush_yds": 0.0,
    "targets": 2.2,
    "receptions": 1.3,
-   "rec_yds": 18.6,
+   "rec_yds": 18.4,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -312,20 +269,20 @@
    "rush_yds": 0.0,
    "targets": 7.3,
    "receptions": 4.8,
-   "rec_yds": 43.8,
+   "rec_yds": 43.4,
    "carries": 0.0,
    "tds": 0.2
   },
   {
-   "player": "Jaylen Wright",
+   "player": "Kaytron Allen",
    "team": "MIA",
    "position": "RB",
-   "rush_yds": 20.0,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 11.0,
-   "carries": 7.3,
-   "tds": 0.1
+   "rush_yds": 11.2,
+   "targets": 0.8,
+   "receptions": 0.6,
+   "rec_yds": 5.1,
+   "carries": 2.9,
+   "tds": 0.0
   },
   {
    "player": "Will Kacmarek",
@@ -334,8 +291,29 @@
    "rush_yds": 0.0,
    "targets": 1.9,
    "receptions": 1.2,
-   "rec_yds": 10.5,
+   "rec_yds": 10.4,
    "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "position": "QB",
+   "rush_yds": 11.9,
+   "pass_yds": 216.9,
+   "pass_att": 37.1,
+   "carries": 2.7,
+   "tds": 0.0
+  },
+  {
+   "player": "Chris Bell",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 6.3,
+   "targets": 5.7,
+   "receptions": 2.9,
+   "rec_yds": 37.2,
+   "carries": 1.4,
    "tds": 0.1
   },
   {
@@ -345,9 +323,31 @@
    "rush_yds": 0.0,
    "targets": 10.8,
    "receptions": 5.8,
-   "rec_yds": 88.7,
+   "rec_yds": 87.8,
    "carries": 0.0,
    "tds": 0.4
+  },
+  {
+   "player": "Kevin Coleman Jr.",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 4.2,
+   "targets": 4.5,
+   "receptions": 2.0,
+   "rec_yds": 23.2,
+   "carries": 0.9,
+   "tds": 0.1
+  },
+  {
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 20.0,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 10.9,
+   "carries": 7.3,
+   "tds": 0.1
   }
  ]
 }

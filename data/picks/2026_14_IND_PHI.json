@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_IND_PHI",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-13T00:51-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-13T11:40-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "IND",
@@ -14,11 +14,11 @@
   "stadium": "Lincoln Financial Field",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 52,
-  "wind_mph": 8,
-  "gust_mph": 18,
+  "temp_f": 53,
+  "wind_mph": 10,
+  "gust_mph": 22,
   "precip_in": 0.0,
-  "precip_chance": 2
+  "precip_chance": 1
  },
  "teams": {
   "IND": {
@@ -91,6 +91,28 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "position": "RB",
+   "rush_yds": 79.2,
+   "targets": 4.1,
+   "receptions": 2.7,
+   "rec_yds": 19.5,
+   "carries": 16.2,
+   "tds": 0.9
+  },
+  {
+   "player": "Quez Watkins",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.3,
+   "receptions": 0.8,
+   "rec_yds": 12.9,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
    "player": "Ashton Dulin",
    "team": "IND",
    "position": "WR",
@@ -102,6 +124,16 @@
    "tds": 0.3
   },
   {
+   "player": "Anthony Richardson",
+   "team": "IND",
+   "position": "QB",
+   "rush_yds": 19.3,
+   "pass_yds": 238.7,
+   "pass_att": 31.2,
+   "carries": 4.4,
+   "tds": 0.2
+  },
+  {
    "player": "Tyler Warren",
    "team": "IND",
    "position": "TE",
@@ -111,6 +143,28 @@
    "rec_yds": 34.4,
    "carries": 0.1,
    "tds": 0.2
+  },
+  {
+   "player": "Anthony Gould",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.0,
+   "receptions": 1.3,
+   "rec_yds": 24.5,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Deion Burks",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 1.5,
+   "receptions": 0.9,
+   "rec_yds": 13.3,
+   "carries": 0.1,
+   "tds": 0.0
   },
   {
    "player": "Laquon Treadwell",
@@ -135,58 +189,25 @@
    "tds": 0.0
   },
   {
-   "player": "Jonathan Taylor",
-   "team": "IND",
+   "player": "Saquon Barkley",
+   "team": "PHI",
    "position": "RB",
-   "rush_yds": 79.2,
-   "targets": 4.1,
-   "receptions": 2.7,
-   "rec_yds": 19.5,
-   "carries": 16.2,
-   "tds": 0.9
+   "rush_yds": 44.9,
+   "targets": 0.6,
+   "receptions": 0.5,
+   "rec_yds": 3.9,
+   "carries": 8.9,
+   "tds": 0.6
   },
   {
-   "player": "Anthony Gould",
-   "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.3,
-   "rec_yds": 24.5,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Anthony Richardson",
-   "team": "IND",
+   "player": "Joe Milton III",
+   "team": "PHI",
    "position": "QB",
-   "rush_yds": 19.3,
-   "pass_yds": 238.7,
-   "pass_att": 31.2,
-   "carries": 4.4,
+   "rush_yds": 14.5,
+   "pass_yds": 223.9,
+   "pass_att": 31.5,
+   "carries": 3.3,
    "tds": 0.2
-  },
-  {
-   "player": "Deion Burks",
-   "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 1.5,
-   "receptions": 0.9,
-   "rec_yds": 13.3,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Quez Watkins",
-   "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.3,
-   "receptions": 0.8,
-   "rec_yds": 12.9,
-   "carries": 0.0,
-   "tds": 0.0
   },
   {
    "player": "Eli Stowers",
@@ -198,6 +219,28 @@
    "rec_yds": 19.1,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.1,
+   "targets": 4.6,
+   "receptions": 2.9,
+   "rec_yds": 31.0,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.6,
+   "receptions": 6.2,
+   "rec_yds": 88.7,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Will Shipley",
@@ -220,49 +263,6 @@
    "rec_yds": 30.9,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "DeVonta Smith",
-   "team": "PHI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.6,
-   "receptions": 6.2,
-   "rec_yds": 88.7,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Joe Milton III",
-   "team": "PHI",
-   "position": "QB",
-   "rush_yds": 14.5,
-   "pass_yds": 223.9,
-   "pass_att": 31.5,
-   "carries": 3.3,
-   "tds": 0.2
-  },
-  {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "position": "RB",
-   "rush_yds": 44.9,
-   "targets": 0.6,
-   "receptions": 0.5,
-   "rec_yds": 3.9,
-   "carries": 8.9,
-   "tds": 0.6
-  },
-  {
-   "player": "Makai Lemon",
-   "team": "PHI",
-   "position": "WR",
-   "rush_yds": 0.1,
-   "targets": 4.6,
-   "receptions": 2.9,
-   "rec_yds": 31.0,
-   "carries": 0.0,
-   "tds": 0.3
   },
   {
    "player": "Elijah Moore",
