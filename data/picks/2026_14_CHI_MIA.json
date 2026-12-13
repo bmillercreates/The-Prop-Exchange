@@ -1,102 +1,168 @@
 {
  "game_id": "2026_14_CHI_MIA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-12T02:23-05:00",
+ "updated_at": "2026-12-13T00:51-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "CHI",
  "home": "MIA",
  "stadium": "Hard Rock Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-13T00:51-05:00",
  "weather": {
   "game_id": "2026_14_CHI_MIA",
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 82,
+  "temp_f": 80,
   "wind_mph": 15,
-  "gust_mph": 26,
+  "gust_mph": 25,
   "precip_in": 0.0,
-  "precip_chance": 35
+  "precip_chance": 18
  },
  "teams": {
   "CHI": {
    "implied_pts": 28.0,
-   "margin": 15.5,
-   "plays": 59.7,
-   "pass_att": 25.1,
+   "margin": 16.5,
+   "plays": 59.2,
+   "pass_att": 24.5,
    "notes": [
     "wind 15 mph"
    ]
   },
   "MIA": {
-   "implied_pts": 12.5,
-   "margin": -15.5,
-   "plays": 58.1,
-   "pass_att": 37.0,
+   "implied_pts": 11.5,
+   "margin": -16.5,
+   "plays": 57.7,
+   "pass_att": 37.1,
    "notes": [
     "wind 15 mph"
    ]
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
- "projections": [
+ "blue_chips": [
   {
+   "tier": "Blue Chip",
    "player": "Caleb Williams",
    "team": "CHI",
    "position": "QB",
-   "rush_yds": 12.6,
-   "pass_yds": 177.0,
-   "pass_att": 25.1,
-   "carries": 3.8,
-   "tds": 0.1
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 231.5,
+   "title": "Caleb Williams Under 231.5 passing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.6202,
+   "fair_prob": 0.5,
+   "prob_edge": 0.1202,
+   "edge": 0.1691,
+   "projection": 173.11,
+   "flags": [],
+   "why": [
+    "Model projects 173 yards vs. a line of 231.5 (84% chance to go under on its own).",
+    "Expected to throw about 25 times; completion % over expected is -0.6 lately.",
+    "Also factored in: wind 15 mph."
+   ]
   },
   {
-   "player": "Zavion Thomas",
-   "team": "CHI",
+   "tier": "Blue Chip",
+   "player": "Caleb Douglas",
+   "team": "MIA",
    "position": "WR",
-   "rush_yds": 0.8,
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 3.5,
+   "title": "Caleb Douglas Over 3.5 receptions",
+   "price": -138,
+   "book": "fanduel",
+   "model_prob": 0.6218,
+   "fair_prob": 0.5419,
+   "prob_edge": 0.0799,
+   "edge": 0.0724,
+   "projection": 5.79,
+   "flags": [],
+   "why": [
+    "Model projects 6 catches vs. a line of 3.5 (77% chance to go over on its own).",
+    "Earns 29% of the Dolphins' targets and 32% of their air yards, on 76% of snaps.",
+    "The Bears defense allows 6% fewer receptions to WRs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Greg Dulcich",
+   "team": "MIA",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Greg Dulcich Over 2.5 receptions",
+   "price": -156,
+   "book": "draftkings",
+   "model_prob": 0.6517,
+   "fair_prob": 0.575,
+   "prob_edge": 0.0768,
+   "edge": 0.0695,
+   "projection": 4.75,
+   "flags": [],
+   "why": [
+    "Model projects 5 catches vs. a line of 2.5 (79% chance to go over on its own).",
+    "Earns 20% of the Dolphins' targets and 10% of their air yards, on 65% of snaps.",
+    "The Bears defense allows 12% fewer receptions to TEs than average."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Chris Bell",
+   "team": "MIA",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Chris Bell Over 2.5 receptions",
+   "price": 148,
+   "book": "draftkings",
+   "model_prob": 0.4281,
+   "fair_prob": 0.3806,
+   "prob_edge": 0.0475,
+   "edge": 0.0616,
+   "projection": 2.92,
+   "flags": [],
+   "why": [
+    "Model projects 3 catches vs. a line of 2.5 (52% chance to go over on its own).",
+    "Earns 15% of the Dolphins' targets and 16% of their air yards, on 66% of snaps.",
+    "The Bears defense allows 6% fewer receptions to WRs than average."
+   ]
+  }
+ ],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Stephen Carlson",
+   "team": "CHI",
+   "position": "TE",
+   "rush_yds": 0.0,
    "targets": 1.8,
-   "receptions": 1.1,
-   "rec_yds": 13.6,
-   "carries": 0.2,
-   "tds": 0.0
+   "receptions": 1.2,
+   "rec_yds": 12.1,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Rome Odunze",
    "team": "CHI",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.3,
-   "receptions": 3.3,
-   "rec_yds": 48.9,
+   "targets": 5.2,
+   "receptions": 3.2,
+   "rec_yds": 47.8,
    "carries": 0.0,
    "tds": 0.5
-  },
-  {
-   "player": "Stephen Carlson",
-   "team": "CHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.3,
-   "rec_yds": 12.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Salvon Ahmed",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 22.1,
-   "targets": 0.4,
-   "receptions": 0.3,
-   "rec_yds": 2.3,
-   "carries": 3.9,
-   "tds": 0.1
   },
   {
    "player": "Sam Roush",
@@ -105,19 +171,51 @@
    "rush_yds": 0.0,
    "targets": 1.7,
    "receptions": 1.2,
-   "rec_yds": 11.9,
+   "rec_yds": 11.7,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 1.7,
+   "receptions": 1.1,
+   "rec_yds": 13.3,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 57.5,
+   "targets": 2.4,
+   "receptions": 2.0,
+   "rec_yds": 15.4,
+   "carries": 13.2,
+   "tds": 1.2
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "position": "QB",
+   "rush_yds": 12.7,
+   "pass_yds": 173.1,
+   "pass_att": 24.5,
+   "carries": 3.8,
+   "tds": 0.1
   },
   {
    "player": "Kyle Monangai",
    "team": "CHI",
    "position": "RB",
-   "rush_yds": 47.0,
+   "rush_yds": 47.3,
    "targets": 1.1,
    "receptions": 0.9,
-   "rec_yds": 6.9,
-   "carries": 9.3,
+   "rec_yds": 6.7,
+   "carries": 9.4,
    "tds": 0.5
   },
   {
@@ -126,9 +224,20 @@
    "position": "WR",
    "rush_yds": 0.4,
    "targets": 3.9,
-   "receptions": 2.6,
-   "rec_yds": 24.5,
+   "receptions": 2.5,
+   "rec_yds": 23.9,
    "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Salvon Ahmed",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 22.2,
+   "targets": 0.4,
+   "receptions": 0.3,
+   "rec_yds": 2.2,
+   "carries": 3.9,
    "tds": 0.1
   },
   {
@@ -136,75 +245,53 @@
    "team": "CHI",
    "position": "WR",
    "rush_yds": 2.2,
-   "targets": 5.4,
-   "receptions": 3.6,
-   "rec_yds": 42.4,
+   "targets": 5.3,
+   "receptions": 3.5,
+   "rec_yds": 41.4,
    "carries": 0.5,
    "tds": 0.2
-  },
-  {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 57.2,
-   "targets": 2.5,
-   "receptions": 2.1,
-   "rec_yds": 15.8,
-   "carries": 13.2,
-   "tds": 1.2
-  },
-  {
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.8,
-   "receptions": 5.8,
-   "rec_yds": 88.6,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Kaytron Allen",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 11.6,
-   "targets": 0.8,
-   "receptions": 0.6,
-   "rec_yds": 5.2,
-   "carries": 3.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Kyle McCord",
-   "team": "MIA",
-   "position": "QB",
-   "rush_yds": 12.3,
-   "pass_yds": 218.7,
-   "pass_att": 37.0,
-   "carries": 2.8,
-   "tds": 0.0
   },
   {
    "player": "Kevin Coleman Jr.",
    "team": "MIA",
    "position": "WR",
-   "rush_yds": 4.4,
+   "rush_yds": 4.2,
    "targets": 4.5,
    "receptions": 2.0,
-   "rec_yds": 23.4,
-   "carries": 1.0,
+   "rec_yds": 23.5,
+   "carries": 0.9,
    "tds": 0.1
+  },
+  {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "position": "QB",
+   "rush_yds": 11.9,
+   "pass_yds": 219.2,
+   "pass_att": 37.1,
+   "carries": 2.7,
+   "tds": 0.0
+  },
+  {
+   "player": "Kaytron Allen",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 11.2,
+   "targets": 0.8,
+   "receptions": 0.6,
+   "rec_yds": 5.2,
+   "carries": 2.9,
+   "tds": 0.0
   },
   {
    "player": "Chris Bell",
    "team": "MIA",
    "position": "WR",
-   "rush_yds": 6.5,
+   "rush_yds": 6.3,
    "targets": 5.7,
    "receptions": 2.9,
-   "rec_yds": 37.5,
-   "carries": 1.5,
+   "rec_yds": 37.6,
+   "carries": 1.4,
    "tds": 0.1
   },
   {
@@ -219,26 +306,26 @@
    "tds": 0.1
   },
   {
-   "player": "Jaylen Wright",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 20.7,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 11.0,
-   "carries": 7.6,
-   "tds": 0.1
-  },
-  {
    "player": "Greg Dulcich",
    "team": "MIA",
    "position": "TE",
    "rush_yds": 0.0,
    "targets": 7.3,
-   "receptions": 4.7,
-   "rec_yds": 43.7,
+   "receptions": 4.8,
+   "rec_yds": 43.8,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 20.0,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 11.0,
+   "carries": 7.3,
+   "tds": 0.1
   },
   {
    "player": "Will Kacmarek",
@@ -250,6 +337,17 @@
    "rec_yds": 10.5,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.8,
+   "receptions": 5.8,
+   "rec_yds": 88.7,
+   "carries": 0.0,
+   "tds": 0.4
   }
  ]
 }

@@ -1,22 +1,22 @@
 {
  "game_id": "2026_14_BUF_GB",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-12T02:23-05:00",
+ "updated_at": "2026-12-13T00:51-05:00",
  "kickoff": "2026-12-13T20:20",
  "weekday": "Sunday",
  "away": "BUF",
  "home": "GB",
  "stadium": "Lambeau Field",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-13T00:51-05:00",
  "weather": {
   "game_id": "2026_14_BUF_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2026-12-13T20:20:00-05:00",
   "covered": false,
-  "temp_f": 32,
-  "wind_mph": 9,
-  "gust_mph": 22,
+  "temp_f": 25,
+  "wind_mph": 5,
+  "gust_mph": 20,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -36,30 +36,78 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Ty Johnson Over 2.5 rushing yards",
+   "price": -102,
+   "book": "fanduel",
+   "model_prob": 0.5444,
+   "fair_prob": 0.4761,
+   "prob_edge": 0.0682,
+   "edge": 0.0781,
+   "projection": 4.22,
+   "flags": [],
+   "why": [
+    "Model projects 4 yards vs. a line of 2.5 (67% chance to go over on its own).",
+    "Handles 3% of the Bills' carries (about 1 expected).",
+    "The Packers defense allows 19% more rushing yards to RBs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Josh Allen",
+   "team": "BUF",
+   "position": "QB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 32.5,
+   "title": "Josh Allen Under 32.5 rushing yards",
+   "price": -116,
+   "book": "draftkings",
+   "model_prob": 0.5951,
+   "fair_prob": 0.5073,
+   "prob_edge": 0.0878,
+   "edge": 0.1081,
+   "projection": 22.88,
+   "flags": [],
+   "why": [
+    "Model projects 23 yards vs. a line of 32.5 (76% chance to go under on its own).",
+    "Handles 19% of the Bills' carries (about 6 expected).",
+    "The Packers defense allows 18% fewer rushing yards to QBs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
   {
-   "player": "Ty Johnson",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 4.2,
-   "targets": 2.6,
-   "receptions": 2.2,
-   "rec_yds": 19.9,
-   "carries": 1.0,
-   "tds": 0.1
-  },
-  {
-   "player": "DJ Moore",
+   "player": "Khalil Shakir",
    "team": "BUF",
    "position": "WR",
-   "rush_yds": 3.1,
-   "targets": 6.2,
-   "receptions": 4.1,
-   "rec_yds": 51.6,
-   "carries": 0.5,
+   "rush_yds": 4.3,
+   "targets": 5.7,
+   "receptions": 3.9,
+   "rec_yds": 51.5,
+   "carries": 0.6,
+   "tds": 0.2
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "position": "QB",
+   "rush_yds": 22.9,
+   "pass_yds": 218.4,
+   "pass_att": 30.1,
+   "carries": 5.9,
    "tds": 0.2
   },
   {
@@ -85,35 +133,14 @@
    "tds": 0.2
   },
   {
-   "player": "James Cook",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 117.3,
-   "targets": 1.7,
-   "receptions": 1.2,
-   "rec_yds": 9.2,
-   "carries": 21.0,
-   "tds": 1.3
-  },
-  {
-   "player": "Khalil Shakir",
+   "player": "DJ Moore",
    "team": "BUF",
    "position": "WR",
-   "rush_yds": 4.3,
-   "targets": 5.7,
-   "receptions": 3.9,
-   "rec_yds": 51.5,
-   "carries": 0.6,
-   "tds": 0.2
-  },
-  {
-   "player": "Josh Allen",
-   "team": "BUF",
-   "position": "QB",
-   "rush_yds": 22.9,
-   "pass_yds": 218.4,
-   "pass_att": 30.1,
-   "carries": 5.9,
+   "rush_yds": 3.1,
+   "targets": 6.2,
+   "receptions": 4.1,
+   "rec_yds": 51.6,
+   "carries": 0.5,
    "tds": 0.2
   },
   {
@@ -126,6 +153,60 @@
    "rec_yds": 27.0,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 117.3,
+   "targets": 1.7,
+   "receptions": 1.2,
+   "rec_yds": 9.2,
+   "carries": 21.0,
+   "tds": 1.3
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 4.2,
+   "targets": 2.6,
+   "receptions": 2.2,
+   "rec_yds": 19.9,
+   "carries": 1.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Savion Williams",
+   "team": "GB",
+   "position": "WR",
+   "rush_yds": 4.6,
+   "targets": 2.4,
+   "receptions": 1.6,
+   "rec_yds": 18.4,
+   "carries": 1.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "position": "QB",
+   "rush_yds": 2.7,
+   "pass_yds": 269.2,
+   "pass_att": 34.3,
+   "carries": 0.8,
+   "tds": 0.1
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.9,
+   "receptions": 4.4,
+   "rec_yds": 71.8,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Chris Brooks",
@@ -150,15 +231,26 @@
    "tds": 0.1
   },
   {
-   "player": "Christian Watson",
+   "player": "Kaleb Johnson",
    "team": "GB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.9,
-   "receptions": 4.4,
-   "rec_yds": 71.8,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 20.9,
+   "targets": 0.6,
+   "receptions": 0.4,
+   "rec_yds": 3.5,
+   "carries": 6.1,
    "tds": 0.3
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 12.1,
+   "targets": 2.1,
+   "receptions": 1.8,
+   "rec_yds": 12.5,
+   "carries": 4.1,
+   "tds": 0.2
   },
   {
    "player": "Tucker Kraft",
@@ -172,28 +264,6 @@
    "tds": 0.2
   },
   {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 9.1,
-   "receptions": 5.1,
-   "rec_yds": 75.2,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Kaleb Johnson",
-   "team": "GB",
-   "position": "RB",
-   "rush_yds": 20.9,
-   "targets": 0.6,
-   "receptions": 0.4,
-   "rec_yds": 3.5,
-   "carries": 6.1,
-   "tds": 0.3
-  },
-  {
    "player": "Josh Jacobs",
    "team": "GB",
    "position": "RB",
@@ -205,36 +275,15 @@
    "tds": 0.6
   },
   {
-   "player": "Savion Williams",
+   "player": "Matthew Golden",
    "team": "GB",
    "position": "WR",
-   "rush_yds": 4.6,
-   "targets": 2.4,
-   "receptions": 1.6,
-   "rec_yds": 18.4,
-   "carries": 1.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Jordan Love",
-   "team": "GB",
-   "position": "QB",
-   "rush_yds": 2.7,
-   "pass_yds": 269.2,
-   "pass_att": 34.3,
-   "carries": 0.8,
-   "tds": 0.1
-  },
-  {
-   "player": "MarShawn Lloyd",
-   "team": "GB",
-   "position": "RB",
-   "rush_yds": 12.1,
-   "targets": 2.1,
-   "receptions": 1.8,
-   "rec_yds": 12.5,
-   "carries": 4.1,
-   "tds": 0.2
+   "rush_yds": 0.2,
+   "targets": 9.1,
+   "receptions": 5.1,
+   "rec_yds": 75.2,
+   "carries": 0.0,
+   "tds": 0.3
   }
  ]
 }

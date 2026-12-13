@@ -1,24 +1,24 @@
 {
  "game_id": "2026_14_NO_CAR",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-12T02:23-05:00",
+ "updated_at": "2026-12-13T00:51-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "NO",
  "home": "CAR",
  "stadium": "Bank of America Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-13T00:51-05:00",
  "weather": {
   "game_id": "2026_14_NO_CAR",
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 54,
+  "temp_f": 51,
   "wind_mph": 5,
-  "gust_mph": 12,
-  "precip_in": 0.24,
-  "precip_chance": 66
+  "gust_mph": 11,
+  "precip_in": 0.0,
+  "precip_chance": 23
  },
  "teams": {
   "NO": {
@@ -26,24 +26,128 @@
    "margin": -5.5,
    "plays": 64.6,
    "pass_att": 38.5,
-   "notes": [
-    "rain/snow expected"
-   ]
+   "notes": []
   },
   "CAR": {
    "implied_pts": 25.5,
    "margin": 5.5,
    "plays": 61.0,
    "pass_att": 30.2,
-   "notes": [
-    "rain/snow expected"
-   ]
+   "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Devaughn Vele Over 2.5 receptions",
+   "price": -134,
+   "book": "draftkings",
+   "model_prob": 0.6179,
+   "fair_prob": 0.54,
+   "prob_edge": 0.0779,
+   "edge": 0.079,
+   "projection": 4.47,
+   "flags": [],
+   "why": [
+    "Model projects 4 catches vs. a line of 2.5 (76% chance to go over on its own).",
+    "Earns 16% of the Saints' targets and 16% of their air yards, on 91% of snaps.",
+    "The Panthers defense allows 16% more receptions to WRs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Chris Olave",
+   "team": "NO",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 5.5,
+   "title": "Chris Olave Over 5.5 receptions",
+   "price": 106,
+   "book": "draftkings",
+   "model_prob": 0.5251,
+   "fair_prob": 0.4572,
+   "prob_edge": 0.0679,
+   "edge": 0.0817,
+   "projection": 7.03,
+   "flags": [],
+   "why": [
+    "Model projects 7 catches vs. a line of 5.5 (65% chance to go over on its own).",
+    "Earns 27% of the Saints' targets and 46% of their air yards, on 85% of snaps.",
+    "The Panthers defense allows 16% more receptions to WRs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Bryce Young",
+   "team": "CAR",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 251.5,
+   "title": "Bryce Young Under 251.5 passing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.5549,
+   "fair_prob": 0.5,
+   "prob_edge": 0.0549,
+   "edge": 0.0459,
+   "projection": 228.16,
+   "flags": [],
+   "why": [
+    "Model projects 228 yards vs. a line of 251.5 (66% chance to go under on its own).",
+    "Expected to throw about 30 times; completion % over expected is +1.8 lately."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Alvin Kamara",
+   "team": "NO",
+   "position": "RB",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 1.5,
+   "title": "Alvin Kamara Over 1.5 receptions",
+   "price": 170,
+   "book": "draftkings",
+   "model_prob": 0.4495,
+   "fair_prob": 0.3501,
+   "prob_edge": 0.0994,
+   "edge": 0.2136,
+   "projection": 2.43,
+   "flags": [],
+   "why": [
+    "Model projects 2 catches vs. a line of 1.5 (63% chance to go over on its own).",
+    "Earns 8% of the Saints' targets and 0% of their air yards, on 20% of snaps.",
+    "The Panthers defense allows 15% more receptions to RBs than average."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
+  {
+   "player": "Alvin Kamara",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 6.6,
+   "targets": 2.9,
+   "receptions": 2.4,
+   "rec_yds": 15.1,
+   "carries": 1.6,
+   "tds": 0.4
+  },
   {
    "player": "Audric Estime",
    "team": "NO",
@@ -56,79 +160,13 @@
    "tds": 0.2
   },
   {
-   "player": "Alvin Kamara",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 6.6,
-   "targets": 2.9,
-   "receptions": 2.4,
-   "rec_yds": 14.6,
-   "carries": 1.6,
-   "tds": 0.4
-  },
-  {
-   "player": "Jordyn Tyson",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 5.9,
-   "receptions": 4.2,
-   "rec_yds": 45.1,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Devaughn Vele",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.3,
-   "receptions": 4.5,
-   "rec_yds": 47.7,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
    "player": "Chris Olave",
    "team": "NO",
    "position": "WR",
    "rush_yds": 0.0,
    "targets": 10.4,
    "receptions": 7.0,
-   "rec_yds": 89.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Travis Etienne",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 41.0,
-   "targets": 3.0,
-   "receptions": 2.5,
-   "rec_yds": 14.5,
-   "carries": 8.1,
-   "tds": 0.4
-  },
-  {
-   "player": "Noah Fant",
-   "team": "NO",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.9,
-   "receptions": 2.5,
-   "rec_yds": 21.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Juwan Johnson",
-   "team": "NO",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 2.2,
-   "rec_yds": 21.3,
+   "rec_yds": 92.3,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -137,9 +175,118 @@
    "team": "NO",
    "position": "QB",
    "rush_yds": 4.1,
-   "pass_yds": 260.6,
+   "pass_yds": 268.6,
    "pass_att": 38.5,
    "carries": 0.9,
+   "tds": 0.0
+  },
+  {
+   "player": "Noah Fant",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.9,
+   "receptions": 2.5,
+   "rec_yds": 22.2,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Travis Etienne",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 41.0,
+   "targets": 3.0,
+   "receptions": 2.5,
+   "rec_yds": 14.9,
+   "carries": 8.1,
+   "tds": 0.4
+  },
+  {
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.3,
+   "receptions": 4.5,
+   "rec_yds": 49.2,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 5.9,
+   "receptions": 4.2,
+   "rec_yds": 46.5,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 2.2,
+   "rec_yds": 22.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 5.4,
+   "receptions": 3.1,
+   "rec_yds": 45.2,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "position": "QB",
+   "rush_yds": 2.8,
+   "pass_yds": 228.2,
+   "pass_att": 30.2,
+   "carries": 0.7,
+   "tds": 0.0
+  },
+  {
+   "player": "Tommy Tremble",
+   "team": "CAR",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.3,
+   "receptions": 2.4,
+   "rec_yds": 24.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Mitchell Evans",
+   "team": "CAR",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.2,
+   "receptions": 1.7,
+   "rec_yds": 19.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jonathon Brooks",
+   "team": "CAR",
+   "position": "RB",
+   "rush_yds": 14.1,
+   "targets": 1.3,
+   "receptions": 1.0,
+   "rec_yds": 8.8,
+   "carries": 3.2,
    "tds": 0.0
   },
   {
@@ -149,42 +296,9 @@
    "rush_yds": 101.4,
    "targets": 4.1,
    "receptions": 3.3,
-   "rec_yds": 26.8,
+   "rec_yds": 27.6,
    "carries": 19.4,
    "tds": 0.9
-  },
-  {
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 5.4,
-   "receptions": 3.1,
-   "rec_yds": 43.9,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Jonathon Brooks",
-   "team": "CAR",
-   "position": "RB",
-   "rush_yds": 14.1,
-   "targets": 1.3,
-   "receptions": 1.0,
-   "rec_yds": 8.5,
-   "carries": 3.2,
-   "tds": 0.0
-  },
-  {
-   "player": "Mitchell Evans",
-   "team": "CAR",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 2.2,
-   "receptions": 1.7,
-   "rec_yds": 19.3,
-   "carries": 0.0,
-   "tds": 0.1
   },
   {
    "player": "John Metchie III",
@@ -193,41 +307,9 @@
    "rush_yds": 0.0,
    "targets": 1.9,
    "receptions": 1.2,
-   "rec_yds": 13.7,
+   "rec_yds": 14.1,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Tommy Tremble",
-   "team": "CAR",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.3,
-   "receptions": 2.4,
-   "rec_yds": 24.2,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Bryce Young",
-   "team": "CAR",
-   "position": "QB",
-   "rush_yds": 2.8,
-   "pass_yds": 221.3,
-   "pass_att": 30.2,
-   "carries": 0.7,
-   "tds": 0.0
-  },
-  {
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.5,
-   "receptions": 4.6,
-   "rec_yds": 62.6,
-   "carries": 0.0,
-   "tds": 0.5
   },
   {
    "player": "Darren Waller",
@@ -236,9 +318,20 @@
    "rush_yds": 0.0,
    "targets": 3.2,
    "receptions": 2.2,
-   "rec_yds": 27.4,
+   "rec_yds": 28.2,
    "carries": 0.0,
    "tds": 0.3
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.5,
+   "receptions": 4.6,
+   "rec_yds": 64.6,
+   "carries": 0.0,
+   "tds": 0.5
   }
  ]
 }

@@ -1,22 +1,22 @@
 {
  "game_id": "2026_14_DEN_NYJ",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-12T02:23-05:00",
+ "updated_at": "2026-12-13T00:51-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "DEN",
  "home": "NYJ",
  "stadium": "MetLife Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-13T00:51-05:00",
  "weather": {
   "game_id": "2026_14_DEN_NYJ",
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 54,
-  "wind_mph": 12,
-  "gust_mph": 22,
+  "temp_f": 52,
+  "wind_mph": 9,
+  "gust_mph": 17,
   "precip_in": 0.0,
   "precip_chance": 2
  },
@@ -38,8 +38,57 @@
    ]
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Bo Nix",
+   "team": "DEN",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 208.5,
+   "title": "Bo Nix Under 208.5 passing yards",
+   "price": -113,
+   "book": "draftkings",
+   "model_prob": 0.5956,
+   "fair_prob": 0.5021,
+   "prob_edge": 0.0935,
+   "edge": 0.1227,
+   "projection": 169.83,
+   "flags": [],
+   "why": [
+    "Model projects 170 yards vs. a line of 208.5 (77% chance to go under on its own).",
+    "Expected to throw about 29 times; completion % over expected is +2.2 lately.",
+    "The Jets defense allows 9% fewer passing yards to QBs than average."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "position": "WR",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Pat Bryant Yes anytime TD",
+   "price": 380,
+   "book": "fanduel",
+   "model_prob": 0.2613,
+   "fair_prob": 0.1947,
+   "prob_edge": 0.0666,
+   "edge": 0.2544,
+   "projection": 0.49,
+   "flags": [],
+   "why": [
+    "Model gives him a 39% chance to score; the odds imply about 19%.",
+    "Gets 22% of the Broncos' red-zone touches."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
   {
@@ -52,71 +101,6 @@
    "rec_yds": 28.2,
    "carries": 0.2,
    "tds": 0.2
-  },
-  {
-   "player": "Troy Franklin",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 1.8,
-   "receptions": 1.0,
-   "rec_yds": 10.3,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "RJ Harvey",
-   "team": "DEN",
-   "position": "RB",
-   "rush_yds": 11.8,
-   "targets": 3.9,
-   "receptions": 3.1,
-   "rec_yds": 25.3,
-   "carries": 2.6,
-   "tds": 0.2
-  },
-  {
-   "player": "Marvin Mims Jr.",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 4.0,
-   "targets": 1.6,
-   "receptions": 1.0,
-   "rec_yds": 11.1,
-   "carries": 0.6,
-   "tds": 0.1
-  },
-  {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.2,
-   "receptions": 2.1,
-   "rec_yds": 20.9,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Pat Bryant",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 4.1,
-   "receptions": 2.8,
-   "rec_yds": 32.5,
-   "carries": 0.0,
-   "tds": 0.5
-  },
-  {
-   "player": "Bo Nix",
-   "team": "DEN",
-   "position": "QB",
-   "rush_yds": 8.4,
-   "pass_yds": 169.8,
-   "pass_att": 29.4,
-   "carries": 2.5,
-   "tds": 0.1
   },
   {
    "player": "Evan Engram",
@@ -141,26 +125,80 @@
    "tds": 0.5
   },
   {
-   "player": "Kenyon Sadiq",
-   "team": "NYJ",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 2.0,
-   "rec_yds": 22.0,
-   "carries": 0.0,
+   "player": "Bo Nix",
+   "team": "DEN",
+   "position": "QB",
+   "rush_yds": 8.4,
+   "pass_yds": 169.8,
+   "pass_att": 29.4,
+   "carries": 2.5,
    "tds": 0.1
   },
   {
-   "player": "Sterling Shepard",
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 4.1,
+   "receptions": 2.8,
+   "rec_yds": 32.5,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Marvin Mims Jr.",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 4.0,
+   "targets": 1.6,
+   "receptions": 1.0,
+   "rec_yds": 11.1,
+   "carries": 0.6,
+   "tds": 0.1
+  },
+  {
+   "player": "Troy Franklin",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 1.8,
+   "receptions": 1.0,
+   "rec_yds": 10.3,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "position": "RB",
+   "rush_yds": 11.8,
+   "targets": 3.9,
+   "receptions": 3.1,
+   "rec_yds": 25.3,
+   "carries": 2.6,
+   "tds": 0.2
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.1,
+   "rec_yds": 20.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Garrett Wilson",
    "team": "NYJ",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.3,
-   "rec_yds": 15.7,
+   "targets": 7.9,
+   "receptions": 4.9,
+   "rec_yds": 64.4,
    "carries": 0.0,
-   "tds": 0.3
+   "tds": 0.2
   },
   {
    "player": "Mason Taylor",
@@ -185,15 +223,36 @@
    "tds": 0.1
   },
   {
-   "player": "Garrett Wilson",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "position": "QB",
+   "rush_yds": 3.9,
+   "pass_yds": 239.4,
+   "pass_att": 30.3,
+   "carries": 1.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Sterling Shepard",
    "team": "NYJ",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 7.9,
-   "receptions": 4.9,
-   "rec_yds": 64.4,
+   "targets": 2.1,
+   "receptions": 1.3,
+   "rec_yds": 15.7,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.3
+  },
+  {
+   "player": "Braelon Allen",
+   "team": "NYJ",
+   "position": "RB",
+   "rush_yds": 50.6,
+   "targets": 1.9,
+   "receptions": 1.5,
+   "rec_yds": 12.1,
+   "carries": 10.1,
+   "tds": 0.3
   },
   {
    "player": "Adonai Mitchell",
@@ -207,6 +266,17 @@
    "tds": 0.1
   },
   {
+   "player": "Kenyon Sadiq",
+   "team": "NYJ",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.7,
+   "receptions": 2.0,
+   "rec_yds": 22.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Breece Hall",
    "team": "NYJ",
    "position": "RB",
@@ -216,27 +286,6 @@
    "rec_yds": 25.9,
    "carries": 10.5,
    "tds": 0.5
-  },
-  {
-   "player": "Geno Smith",
-   "team": "NYJ",
-   "position": "QB",
-   "rush_yds": 3.9,
-   "pass_yds": 239.4,
-   "pass_att": 30.3,
-   "carries": 1.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Braelon Allen",
-   "team": "NYJ",
-   "position": "RB",
-   "rush_yds": 50.6,
-   "targets": 1.9,
-   "receptions": 1.5,
-   "rec_yds": 12.1,
-   "carries": 10.1,
-   "tds": 0.3
   }
  ]
 }

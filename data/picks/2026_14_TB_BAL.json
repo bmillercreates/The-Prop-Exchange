@@ -1,24 +1,24 @@
 {
  "game_id": "2026_14_TB_BAL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-12T02:23-05:00",
+ "updated_at": "2026-12-13T00:51-05:00",
  "kickoff": "2026-12-13T13:00",
  "weekday": "Sunday",
  "away": "TB",
  "home": "BAL",
  "stadium": "M&T Bank Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-13T00:51-05:00",
  "weather": {
   "game_id": "2026_14_TB_BAL",
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-13T13:00:00-05:00",
   "covered": false,
-  "temp_f": 56,
+  "temp_f": 55,
   "wind_mph": 9,
-  "gust_mph": 22,
+  "gust_mph": 18,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 2
  },
  "teams": {
   "TB": {
@@ -38,21 +38,118 @@
    ]
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
- "projections": [
+ "blue_chips": [
   {
-   "player": "Tez Johnson",
+   "tier": "Blue Chip",
+   "player": "Bucky Irving",
    "team": "TB",
-   "position": "WR",
-   "rush_yds": 1.8,
-   "targets": 2.6,
-   "receptions": 1.5,
-   "rec_yds": 27.6,
-   "carries": 0.4,
-   "tds": 0.0
+   "position": "RB",
+   "market": "player_reception_yds",
+   "label": "receiving yards",
+   "side": "Under",
+   "line": 19.5,
+   "title": "Bucky Irving Under 19.5 receiving yards",
+   "price": -112,
+   "book": "draftkings",
+   "model_prob": 0.565,
+   "fair_prob": 0.5,
+   "prob_edge": 0.065,
+   "edge": 0.0695,
+   "projection": 16.58,
+   "flags": [],
+   "why": [
+    "Model projects 17 yards vs. a line of 19.5 (69% chance to go under on its own).",
+    "Earns 12% of the Buccaneers' targets and -1% of their air yards, on 70% of snaps.",
+    "The Ravens defense allows 20% fewer receiving yards to RBs than average."
+   ]
   },
+  {
+   "tier": "Blue Chip",
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Over",
+   "line": 204.5,
+   "title": "Baker Mayfield Over 204.5 passing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.5429,
+   "fair_prob": 0.5,
+   "prob_edge": 0.0429,
+   "edge": 0.0233,
+   "projection": 237.3,
+   "flags": [],
+   "why": [
+    "Model projects 237 yards vs. a line of 204.5 (62% chance to go over on its own).",
+    "Expected to throw about 34 times; completion % over expected is +0.3 lately."
+   ]
+  }
+ ],
+ "penny_stocks": [],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Emeka Egbuka",
+     "team": "TB",
+     "position": "WR",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 3.5,
+     "title": "Emeka Egbuka Over 3.5 receptions",
+     "price": -122,
+     "book": "fanduel",
+     "model_prob": 0.5543,
+     "fair_prob": 0.5142,
+     "prob_edge": 0.0401,
+     "edge": 0.0086,
+     "projection": 4.65,
+     "flags": [],
+     "why": [
+      "Model projects 5 catches vs. a line of 3.5 (63% chance to go over on its own).",
+      "Earns 22% of the Buccaneers' targets and 24% of their air yards, on 78% of snaps.",
+      "With Kenny Gainwell out, there's more work to go around."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Baker Mayfield",
+     "team": "TB",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 204.5,
+     "title": "Baker Mayfield Over 204.5 passing yards",
+     "price": -113,
+     "book": "fanduel",
+     "model_prob": 0.5429,
+     "fair_prob": 0.5,
+     "prob_edge": 0.0429,
+     "edge": 0.0233,
+     "projection": 237.3,
+     "flags": [],
+     "why": [
+      "Model projects 237 yards vs. a line of 204.5 (62% chance to go over on its own).",
+      "Expected to throw about 34 times; completion % over expected is +0.3 lately."
+     ]
+    }
+   ],
+   "model_prob": 0.3876,
+   "price": 159,
+   "edge": 0.0043,
+   "why": [
+    "Emeka Egbuka and Baker Mayfield are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 39% chance to hit together. The price (about +159) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
+ "projections": [
   {
    "player": "Emeka Egbuka",
    "team": "TB",
@@ -65,6 +162,28 @@
    "tds": 0.3
   },
   {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 1.8,
+   "targets": 2.6,
+   "receptions": 1.5,
+   "rec_yds": 27.6,
+   "carries": 0.4,
+   "tds": 0.0
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.6,
+   "rec_yds": 38.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Ted Hurst III",
    "team": "TB",
    "position": "WR",
@@ -74,17 +193,6 @@
    "rec_yds": 40.2,
    "carries": 0.0,
    "tds": 0.2
-  },
-  {
-   "player": "Jalen McMillan",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 14.2,
-   "carries": 0.0,
-   "tds": 0.0
   },
   {
    "player": "Bucky Irving",
@@ -109,17 +217,6 @@
    "tds": 0.1
   },
   {
-   "player": "Cade Otton",
-   "team": "TB",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.6,
-   "rec_yds": 38.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Baker Mayfield",
    "team": "TB",
    "position": "QB",
@@ -130,26 +227,15 @@
    "tds": 0.1
   },
   {
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.3,
-   "targets": 4.0,
-   "receptions": 3.1,
-   "rec_yds": 30.2,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Ja'Kobi Lane",
-   "team": "BAL",
+   "player": "Jalen McMillan",
+   "team": "TB",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 3.6,
-   "receptions": 2.0,
-   "rec_yds": 26.2,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 14.2,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.0
   },
   {
    "player": "Josh Cuevas",
@@ -163,37 +249,15 @@
    "tds": 0.1
   },
   {
-   "player": "Justice Hill",
+   "player": "Zay Flowers",
    "team": "BAL",
-   "position": "RB",
-   "rush_yds": 25.6,
-   "targets": 4.1,
-   "receptions": 3.0,
-   "rec_yds": 18.4,
-   "carries": 4.9,
-   "tds": 0.4
-  },
-  {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "position": "RB",
-   "rush_yds": 59.8,
-   "targets": 2.5,
-   "receptions": 1.9,
-   "rec_yds": 10.6,
-   "carries": 16.5,
-   "tds": 1.0
-  },
-  {
-   "player": "Matthew Hibner",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.6,
-   "rec_yds": 19.6,
-   "carries": 0.0,
-   "tds": 0.0
+   "position": "WR",
+   "rush_yds": 3.4,
+   "targets": 7.5,
+   "receptions": 5.1,
+   "rec_yds": 73.3,
+   "carries": 0.8,
+   "tds": 0.3
   },
   {
    "player": "Devontez Walker",
@@ -207,15 +271,48 @@
    "tds": 0.0
   },
   {
-   "player": "Zay Flowers",
+   "player": "Matthew Hibner",
    "team": "BAL",
-   "position": "WR",
-   "rush_yds": 3.4,
-   "targets": 7.5,
-   "receptions": 5.1,
-   "rec_yds": 73.3,
-   "carries": 0.8,
-   "tds": 0.3
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.6,
+   "rec_yds": 19.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Justice Hill",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 25.6,
+   "targets": 4.1,
+   "receptions": 3.0,
+   "rec_yds": 18.4,
+   "carries": 4.9,
+   "tds": 0.4
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 4.0,
+   "receptions": 3.1,
+   "rec_yds": 30.2,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 59.8,
+   "targets": 2.5,
+   "receptions": 1.9,
+   "rec_yds": 10.6,
+   "carries": 16.5,
+   "tds": 1.0
   },
   {
    "player": "Jacoby Brissett",
@@ -226,6 +323,17 @@
    "pass_att": 28.4,
    "carries": 2.5,
    "tds": 0.0
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.6,
+   "receptions": 2.0,
+   "rec_yds": 26.2,
+   "carries": 0.0,
+   "tds": 0.2
   }
  ]
 }

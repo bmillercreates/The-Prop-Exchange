@@ -1,24 +1,24 @@
 {
  "game_id": "2026_14_NYG_SEA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-12T02:23-05:00",
+ "updated_at": "2026-12-13T00:51-05:00",
  "kickoff": "2026-12-13T16:25",
  "weekday": "Sunday",
  "away": "NYG",
  "home": "SEA",
  "stadium": "Lumen Field",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-13T00:51-05:00",
  "weather": {
   "game_id": "2026_14_NYG_SEA",
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-13T16:25:00-05:00",
   "covered": false,
-  "temp_f": 46,
-  "wind_mph": 5,
-  "gust_mph": 8,
-  "precip_in": 0.0,
-  "precip_chance": 77
+  "temp_f": 47,
+  "wind_mph": 7,
+  "gust_mph": 13,
+  "precip_in": 0.08,
+  "precip_chance": 64
  },
  "teams": {
   "NYG": {
@@ -40,7 +40,56 @@
    ]
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 34.5,
+   "title": "Cam Skattebo Under 34.5 rushing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.597,
+   "fair_prob": 0.5,
+   "prob_edge": 0.097,
+   "edge": 0.1252,
+   "projection": 24.27,
+   "flags": [],
+   "why": [
+    "Model projects 24 yards vs. a line of 34.5 (78% chance to go under on its own).",
+    "Handles 41% of the Giants' carries (about 7 expected).",
+    "The Seahawks defense allows 20% fewer rushing yards to RBs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Malachi Fields",
+   "team": "NYG",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Malachi Fields Over 2.5 receptions",
+   "price": 113,
+   "book": "draftkings",
+   "model_prob": 0.4767,
+   "fair_prob": 0.4424,
+   "prob_edge": 0.0343,
+   "edge": 0.0153,
+   "projection": 3.04,
+   "flags": [],
+   "why": [
+    "Model projects 3 catches vs. a line of 2.5 (54% chance to go over on its own).",
+    "Earns 17% of the Giants' targets and 26% of their air yards, on 84% of snaps.",
+    "The Seahawks defense allows 12% fewer receptions to WRs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
@@ -56,14 +105,24 @@
    "tds": 0.4
   },
   {
-   "player": "Darnell Mooney",
+   "player": "Malik Nabers",
    "team": "NYG",
    "position": "WR",
-   "rush_yds": 1.3,
-   "targets": 3.5,
-   "receptions": 1.7,
-   "rec_yds": 19.7,
-   "carries": 0.2,
+   "rush_yds": 0.0,
+   "targets": 8.0,
+   "receptions": 4.8,
+   "rec_yds": 49.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "position": "QB",
+   "rush_yds": 8.4,
+   "pass_yds": 209.5,
+   "pass_att": 34.4,
+   "carries": 1.9,
    "tds": 0.0
   },
   {
@@ -78,13 +137,14 @@
    "tds": 0.1
   },
   {
-   "player": "J.J. McCarthy",
+   "player": "Darnell Mooney",
    "team": "NYG",
-   "position": "QB",
-   "rush_yds": 8.4,
-   "pass_yds": 209.5,
-   "pass_att": 34.4,
-   "carries": 1.9,
+   "position": "WR",
+   "rush_yds": 1.3,
+   "targets": 3.5,
+   "receptions": 1.7,
+   "rec_yds": 19.7,
+   "carries": 0.2,
    "tds": 0.0
   },
   {
@@ -110,15 +170,47 @@
    "tds": 0.2
   },
   {
-   "player": "Malik Nabers",
-   "team": "NYG",
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "position": "QB",
+   "rush_yds": 9.5,
+   "pass_yds": 144.3,
+   "pass_att": 21.9,
+   "carries": 1.6,
+   "tds": 0.0
+  },
+  {
+   "player": "AJ Barner",
+   "team": "SEA",
+   "position": "TE",
+   "rush_yds": 1.1,
+   "targets": 3.6,
+   "receptions": 2.5,
+   "rec_yds": 20.7,
+   "carries": 0.8,
+   "tds": 0.6
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "SEA",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 8.0,
-   "receptions": 4.8,
-   "rec_yds": 49.2,
+   "targets": 2.4,
+   "receptions": 1.6,
+   "rec_yds": 18.0,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.2
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "position": "RB",
+   "rush_yds": 71.8,
+   "targets": 2.2,
+   "receptions": 1.7,
+   "rec_yds": 10.0,
+   "carries": 16.1,
+   "tds": 0.8
   },
   {
    "player": "Emanuel Wilson",
@@ -143,27 +235,6 @@
    "tds": 0.3
   },
   {
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "rush_yds": 9.5,
-   "pass_yds": 144.3,
-   "pass_att": 21.9,
-   "carries": 1.6,
-   "tds": 0.0
-  },
-  {
-   "player": "AJ Barner",
-   "team": "SEA",
-   "position": "TE",
-   "rush_yds": 1.1,
-   "targets": 3.6,
-   "receptions": 2.5,
-   "rec_yds": 20.7,
-   "carries": 0.8,
-   "tds": 0.6
-  },
-  {
    "player": "Rashid Shaheed",
    "team": "SEA",
    "position": "WR",
@@ -173,28 +244,6 @@
    "rec_yds": 20.4,
    "carries": 0.2,
    "tds": 0.1
-  },
-  {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "position": "RB",
-   "rush_yds": 71.8,
-   "targets": 2.2,
-   "receptions": 1.7,
-   "rec_yds": 10.0,
-   "carries": 16.1,
-   "tds": 0.8
-  },
-  {
-   "player": "Cooper Kupp",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.4,
-   "receptions": 1.6,
-   "rec_yds": 18.0,
-   "carries": 0.0,
-   "tds": 0.2
   }
  ]
 }
