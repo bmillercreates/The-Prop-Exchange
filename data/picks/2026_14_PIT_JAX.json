@@ -1,7 +1,7 @@
 {
  "game_id": "2026_14_PIT_JAX",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-14T00:26-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-14T18:55-05:00",
  "kickoff": "2026-12-14T20:15",
  "weekday": "Monday",
  "away": "PIT",
@@ -14,11 +14,11 @@
   "stadium": "EverBank Stadium",
   "kickoff_et": "2026-12-14T20:15:00-05:00",
   "covered": false,
-  "temp_f": 66,
-  "wind_mph": 7,
-  "gust_mph": 11,
-  "precip_in": 0.04,
-  "precip_chance": 85
+  "temp_f": 65,
+  "wind_mph": 8,
+  "gust_mph": 14,
+  "precip_in": 0.03,
+  "precip_chance": 80
  },
  "teams": {
   "PIT": {
@@ -40,68 +40,37 @@
    ]
   }
  },
- "blue_chips": [
+ "blue_chips": [],
+ "penny_stocks": [
   {
-   "tier": "Blue Chip",
-   "player": "Trevor Lawrence",
+   "tier": "Penny Stock",
+   "player": "Bhayshul Tuten",
    "team": "JAX",
-   "position": "QB",
-   "market": "player_rush_yds",
-   "label": "rushing yards",
-   "side": "Under",
-   "line": 9.5,
-   "title": "Trevor Lawrence Under 9.5 rushing yards",
-   "price": -106,
+   "position": "RB",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Bhayshul Tuten Yes anytime TD",
+   "price": 140,
    "book": "draftkings",
-   "model_prob": 0.5437,
-   "fair_prob": 0.4873,
-   "prob_edge": 0.0564,
-   "edge": 0.0567,
-   "projection": 9.4,
-   "flags": [],
+   "model_prob": 0.4535,
+   "fair_prob": 0.3894,
+   "prob_edge": 0.0641,
+   "edge": 0.0884,
+   "projection": 0.85,
+   "flags": [
+    "missed recent games"
+   ],
    "why": [
-    "Model projects 9 yards vs. a line of 9.5 (65% chance to go under on its own).",
-    "Handles 11% of the Jaguars' carries (about 3 expected).",
-    "The Steelers defense allows 20% fewer rushing yards to QBs than average."
+    "Model gives him a 57% chance to score; the odds imply about 39%.",
+    "Gets 38% of the Jaguars' red-zone touches.",
+    "With Chris Rodriguez Jr., Parker Washington out, there's more work to go around."
    ]
   }
  ],
- "penny_stocks": [],
  "etfs": [],
  "projections": [
-  {
-   "player": "Pat Freiermuth",
-   "team": "PIT",
-   "position": "TE",
-   "rush_yds": 0.5,
-   "targets": 4.4,
-   "receptions": 2.9,
-   "rec_yds": 23.5,
-   "carries": 0.2,
-   "tds": 0.4
-  },
-  {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 13.9,
-   "targets": 2.0,
-   "receptions": 1.7,
-   "rec_yds": 9.7,
-   "carries": 4.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Jaylen Warren",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 45.3,
-   "targets": 3.7,
-   "receptions": 2.8,
-   "rec_yds": 22.5,
-   "carries": 11.8,
-   "tds": 0.2
-  },
   {
    "player": "DK Metcalf",
    "team": "PIT",
@@ -114,14 +83,13 @@
    "tds": 0.1
   },
   {
-   "player": "Michael Pittman",
+   "player": "Mason Rudolph",
    "team": "PIT",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 1.8,
-   "rec_yds": 23.5,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 8.2,
+   "pass_yds": 237.8,
+   "pass_att": 32.1,
+   "carries": 2.0,
    "tds": 0.0
   },
   {
@@ -147,27 +115,6 @@
    "tds": 0.2
   },
   {
-   "player": "Darnell Washington",
-   "team": "PIT",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 1.6,
-   "rec_yds": 17.0,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Mason Rudolph",
-   "team": "PIT",
-   "position": "QB",
-   "rush_yds": 8.2,
-   "pass_yds": 237.8,
-   "pass_att": 32.1,
-   "carries": 2.0,
-   "tds": 0.0
-  },
-  {
    "player": "Roman Wilson",
    "team": "PIT",
    "position": "WR",
@@ -179,46 +126,112 @@
    "tds": 0.0
   },
   {
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "position": "QB",
-   "rush_yds": 9.4,
-   "pass_yds": 222.5,
-   "pass_att": 28.8,
-   "carries": 2.7,
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "position": "TE",
+   "rush_yds": 0.5,
+   "targets": 4.4,
+   "receptions": 2.9,
+   "rec_yds": 23.5,
+   "carries": 0.2,
+   "tds": 0.4
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 13.9,
+   "targets": 2.0,
+   "receptions": 1.7,
+   "rec_yds": 9.7,
+   "carries": 4.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Darnell Washington",
+   "team": "PIT",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.6,
+   "receptions": 1.6,
+   "rec_yds": 17.0,
+   "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 45.3,
+   "targets": 3.7,
+   "receptions": 2.8,
+   "rec_yds": 22.5,
+   "carries": 11.8,
+   "tds": 0.2
+  },
+  {
+   "player": "Michael Pittman",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.7,
+   "receptions": 1.8,
+   "rec_yds": 23.5,
+   "carries": 0.0,
+   "tds": 0.0
   },
   {
    "player": "Nate Boerkircher",
    "team": "JAX",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.3,
-   "rec_yds": 14.1,
+   "targets": 2.1,
+   "receptions": 1.4,
+   "rec_yds": 15.0,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Brian Thomas Jr.",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "position": "QB",
+   "rush_yds": 12.4,
+   "pass_yds": 222.5,
+   "pass_att": 28.8,
+   "carries": 3.6,
+   "tds": 0.1
+  },
+  {
+   "player": "Jakobi Meyers",
    "team": "JAX",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.1,
-   "receptions": 1.7,
-   "rec_yds": 19.9,
-   "carries": 0.0,
-   "tds": 0.3
+   "rush_yds": 0.5,
+   "targets": 7.3,
+   "receptions": 4.8,
+   "rec_yds": 59.6,
+   "carries": 0.1,
+   "tds": 0.4
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 56.5,
+   "targets": 2.7,
+   "receptions": 2.5,
+   "rec_yds": 24.2,
+   "carries": 17.1,
+   "tds": 0.8
   },
   {
    "player": "Ameer Abdullah",
    "team": "JAX",
    "position": "RB",
-   "rush_yds": 10.3,
+   "rush_yds": 13.7,
    "targets": 0.6,
-   "receptions": 0.5,
-   "rec_yds": 4.1,
-   "carries": 3.0,
+   "receptions": 0.6,
+   "rec_yds": 4.4,
+   "carries": 4.0,
    "tds": 0.1
   },
   {
@@ -226,43 +239,21 @@
    "team": "JAX",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 3.4,
-   "receptions": 2.2,
-   "rec_yds": 27.9,
+   "targets": 3.6,
+   "receptions": 2.3,
+   "rec_yds": 29.6,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.2
   },
   {
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 42.8,
-   "targets": 2.6,
-   "receptions": 2.4,
-   "rec_yds": 22.8,
-   "carries": 13.0,
-   "tds": 0.7
-  },
-  {
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 19.5,
-   "targets": 0.8,
-   "receptions": 0.7,
-   "rec_yds": 5.9,
-   "carries": 6.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Jakobi Meyers",
+   "player": "Brian Thomas Jr.",
    "team": "JAX",
    "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 6.9,
-   "receptions": 4.5,
-   "rec_yds": 56.2,
-   "carries": 0.1,
+   "rush_yds": 0.0,
+   "targets": 3.3,
+   "receptions": 1.8,
+   "rec_yds": 21.1,
+   "carries": 0.0,
    "tds": 0.3
   },
   {
@@ -270,9 +261,9 @@
    "team": "JAX",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.7,
-   "receptions": 3.4,
-   "rec_yds": 34.9,
+   "targets": 5.0,
+   "receptions": 3.7,
+   "rec_yds": 37.1,
    "carries": 0.0,
    "tds": 0.1
   }
