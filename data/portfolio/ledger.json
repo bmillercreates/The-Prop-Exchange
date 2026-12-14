@@ -5951,5 +5951,50 @@
   ],
   "result": "win",
   "units": 2.19
+ },
+ {
+  "game_id": "2026_14_LAC_LV",
+  "matchup": "LAC @ LV",
+  "kickoff": "2026-12-13T16:05",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-13T19:25-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Ashton Jeanty Under 44.5 rushing yards",
+  "player": "Ashton Jeanty",
+  "market": "player_rush_yds",
+  "side": "Under",
+  "line": 44.5,
+  "price": -114,
+  "edge": 0.0719,
+  "actual": 54.0,
+  "result": "loss",
+  "units": -1.0
+ },
+ {
+  "game_id": "2026_14_LAC_LV",
+  "matchup": "LAC @ LV",
+  "kickoff": "2026-12-13T16:05",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-13T19:25-05:00",
+  "source": "espn",
+  "tier": "ETF",
+  "title": "Jack Bech Over 1.5 receptions + Fernando Mendoza Over 203.5 passing yards",
+  "player": "Jack Bech / Fernando Mendoza",
+  "market": "parlay",
+  "side": "Over",
+  "line": null,
+  "price": 177,
+  "edge": 0.0667,
+  "actual": [
+   2.0,
+   211.0
+  ],
+  "leg_results": [
+   "win",
+   "win"
+  ],
+  "result": "win",
+  "units": 1.77
  }
 ]
