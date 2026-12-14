@@ -5996,5 +5996,43 @@
   ],
   "result": "win",
   "units": 1.77
+ },
+ {
+  "game_id": "2026_14_NYG_SEA",
+  "matchup": "NYG @ SEA",
+  "kickoff": "2026-12-13T16:25",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-13T19:45-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Cam Skattebo Under 34.5 rushing yards",
+  "player": "Cam Skattebo",
+  "market": "player_rush_yds",
+  "side": "Under",
+  "line": 34.5,
+  "price": -113,
+  "edge": 0.1252,
+  "actual": 45.0,
+  "result": "loss",
+  "units": -1.0
+ },
+ {
+  "game_id": "2026_14_NYG_SEA",
+  "matchup": "NYG @ SEA",
+  "kickoff": "2026-12-13T16:25",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-13T19:45-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Malachi Fields Over 2.5 receptions",
+  "player": "Malachi Fields",
+  "market": "player_receptions",
+  "side": "Over",
+  "line": 2.5,
+  "price": 113,
+  "edge": 0.0153,
+  "actual": 0.0,
+  "result": "loss",
+  "units": -1.0
  }
 ]

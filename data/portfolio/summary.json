@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-13T19:25-05:00",
+ "updated_at": "2026-12-13T19:45-05:00",
  "overall": {
   "wins": 128,
-  "losses": 169,
+  "losses": 171,
   "pushes": 0,
-  "units": -11.1,
-  "roi": -0.0374,
-  "hit_rate": 0.431,
-  "bets": 297
+  "units": -13.1,
+  "roi": -0.0438,
+  "hit_rate": 0.4281,
+  "bets": 299
  },
  "tiers": {
   "Blue Chip": {
    "wins": 91,
-   "losses": 107,
+   "losses": 109,
    "pushes": 0,
-   "units": -27.44,
-   "roi": -0.1386,
-   "hit_rate": 0.4596,
-   "bets": 198
+   "units": -29.44,
+   "roi": -0.1472,
+   "hit_rate": 0.455,
+   "bets": 200
   },
   "Penny Stock": {
    "wins": 23,
@@ -117,10 +117,48 @@
   },
   {
    "date": "2026-12-13",
-   "units": -11.1
+   "units": -13.1
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_14_NYG_SEA",
+   "matchup": "NYG @ SEA",
+   "kickoff": "2026-12-13T16:25",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-13T19:45-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Cam Skattebo Under 34.5 rushing yards",
+   "player": "Cam Skattebo",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 34.5,
+   "price": -113,
+   "edge": 0.1252,
+   "actual": 45.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_14_NYG_SEA",
+   "matchup": "NYG @ SEA",
+   "kickoff": "2026-12-13T16:25",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-13T19:45-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Malachi Fields Over 2.5 receptions",
+   "player": "Malachi Fields",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 2.5,
+   "price": 113,
+   "edge": 0.0153,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_14_LAC_LV",
    "matchup": "LAC @ LV",
@@ -680,44 +718,6 @@
    "actual": 7.0,
    "result": "win",
    "units": 1.06
-  },
-  {
-   "game_id": "2026_14_NO_CAR",
-   "matchup": "NO @ CAR",
-   "kickoff": "2026-12-13T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-13T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Bryce Young Under 251.5 passing yards",
-   "player": "Bryce Young",
-   "market": "player_pass_yds",
-   "side": "Under",
-   "line": 251.5,
-   "price": -113,
-   "edge": 0.0459,
-   "actual": 312.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_14_TEN_DET",
-   "matchup": "TEN @ DET",
-   "kickoff": "2026-12-13T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-13T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Sam LaPorta Under 42.5 receiving yards",
-   "player": "Sam LaPorta",
-   "market": "player_reception_yds",
-   "side": "Under",
-   "line": 42.5,
-   "price": -110,
-   "edge": 0.0994,
-   "actual": 28.0,
-   "result": "win",
-   "units": 0.909
   }
  ]
 }
