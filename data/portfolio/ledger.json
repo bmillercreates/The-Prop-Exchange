@@ -6072,5 +6072,24 @@
   "actual": 49.0,
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_14_PIT_JAX",
+  "matchup": "PIT @ JAX",
+  "kickoff": "2026-12-14T20:15",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-14T23:35-05:00",
+  "source": "espn",
+  "tier": "Penny Stock",
+  "title": "Bhayshul Tuten Yes anytime TD",
+  "player": "Bhayshul Tuten",
+  "market": "player_anytime_td",
+  "side": "Yes",
+  "line": null,
+  "price": 140,
+  "edge": 0.0884,
+  "actual": 1.0,
+  "result": "win",
+  "units": 1.4
  }
 ]

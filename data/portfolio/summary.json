@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-14T00:00-05:00",
+ "updated_at": "2026-12-14T23:35-05:00",
  "overall": {
-  "wins": 128,
+  "wins": 129,
   "losses": 173,
   "pushes": 0,
-  "units": -15.1,
-  "roi": -0.0502,
-  "hit_rate": 0.4252,
-  "bets": 301
+  "units": -13.7,
+  "roi": -0.0454,
+  "hit_rate": 0.4272,
+  "bets": 302
  },
  "tiers": {
   "Blue Chip": {
@@ -20,13 +20,13 @@
    "bets": 202
   },
   "Penny Stock": {
-   "wins": 23,
+   "wins": 24,
    "losses": 47,
    "pushes": 0,
-   "units": 6.99,
-   "roi": 0.0999,
-   "hit_rate": 0.3286,
-   "bets": 70
+   "units": 8.39,
+   "roi": 0.1182,
+   "hit_rate": 0.338,
+   "bets": 71
   },
   "ETF": {
    "wins": 14,
@@ -118,9 +118,32 @@
   {
    "date": "2026-12-13",
    "units": -15.1
+  },
+  {
+   "date": "2026-12-14",
+   "units": -13.7
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_14_PIT_JAX",
+   "matchup": "PIT @ JAX",
+   "kickoff": "2026-12-14T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-14T23:35-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Bhayshul Tuten Yes anytime TD",
+   "player": "Bhayshul Tuten",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 140,
+   "edge": 0.0884,
+   "actual": 1.0,
+   "result": "win",
+   "units": 1.4
+  },
   {
    "game_id": "2026_14_BUF_GB",
    "matchup": "BUF @ GB",
@@ -699,25 +722,6 @@
    "actual": 14.0,
    "result": "win",
    "units": 0.885
-  },
-  {
-   "game_id": "2026_14_KC_CIN",
-   "matchup": "KC @ CIN",
-   "kickoff": "2026-12-13T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-13T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Xavier Worthy Over 1.5 receptions",
-   "player": "Xavier Worthy",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 1.5,
-   "price": -129,
-   "edge": 0.0128,
-   "actual": 0.0,
-   "result": "loss",
-   "units": -1.0
   }
  ]
 }
