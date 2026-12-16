@@ -1,70 +1,24 @@
 {
- "_pulled_on": "2026-12-14",
- "2026_14_PIT_JAX": {
-  "draftkings": {
-   "spreads": {
-    "Jacksonville Jaguars": {
-     "point": -6.0,
-     "price": -112
-    },
-    "Pittsburgh Steelers": {
-     "point": 6.0,
-     "price": -107
-    }
-   },
-   "totals": {
-    "Over": {
-     "point": 37.5,
-     "price": -107
-    },
-    "Under": {
-     "point": 37.5,
-     "price": -113
-    }
-   }
-  },
-  "fanduel": {
-   "spreads": {
-    "Jacksonville Jaguars": {
-     "point": -6.5,
-     "price": -105
-    },
-    "Pittsburgh Steelers": {
-     "point": 6.5,
-     "price": -115
-    }
-   },
-   "totals": {
-    "Over": {
-     "point": 37.5,
-     "price": -110
-    },
-    "Under": {
-     "point": 37.5,
-     "price": -110
-    }
-   }
-  }
- },
+ "_pulled_on": "2026-12-16",
  "2026_15_SF_LAC": {
   "draftkings": {
    "spreads": {
     "Los Angeles Chargers": {
-     "point": 12.5,
-     "price": -104
+     "point": 10.5,
+     "price": -106
     },
     "San Francisco 49ers": {
-     "point": -12.5,
-     "price": -115
+     "point": -10.5,
+     "price": -114
     }
    },
    "totals": {
     "Over": {
-     "point": 47.5,
-     "price": -110
+     "point": 50.5,
+     "price": -109
     },
     "Under": {
-     "point": 47.5,
+     "point": 50.5,
      "price": -110
     }
    }
@@ -72,22 +26,22 @@
   "fanduel": {
    "spreads": {
     "Los Angeles Chargers": {
-     "point": 12.5,
-     "price": -104
+     "point": 10.5,
+     "price": -105
     },
     "San Francisco 49ers": {
-     "point": -12.5,
-     "price": -116
+     "point": -10.5,
+     "price": -115
     }
    },
    "totals": {
     "Over": {
-     "point": 47.5,
-     "price": -116
+     "point": 50.5,
+     "price": -108
     },
     "Under": {
-     "point": 47.5,
-     "price": -104
+     "point": 50.5,
+     "price": -112
     }
    }
   }
@@ -96,33 +50,33 @@
   "draftkings": {
    "spreads": {
     "Philadelphia Eagles": {
-     "point": 10.0,
-     "price": -113
+     "point": 11.5,
+     "price": -111
     },
     "Seattle Seahawks": {
-     "point": -10.0,
-     "price": -106
+     "point": -11.5,
+     "price": -108
     }
    },
    "totals": {
     "Over": {
-     "point": 38.5,
-     "price": -116
+     "point": 39.5,
+     "price": -106
     },
     "Under": {
-     "point": 38.5,
-     "price": -103
+     "point": 39.5,
+     "price": -113
     }
    }
   },
   "fanduel": {
    "spreads": {
     "Philadelphia Eagles": {
-     "point": 9.5,
+     "point": 11.5,
      "price": -110
     },
     "Seattle Seahawks": {
-     "point": -9.5,
+     "point": -11.5,
      "price": -110
     }
    },
@@ -142,22 +96,44 @@
   "draftkings": {
    "spreads": {
     "Buffalo Bills": {
-     "point": -2.5,
-     "price": -110
+     "point": -3.0,
+     "price": -106
     },
     "Chicago Bears": {
-     "point": 2.5,
-     "price": -110
+     "point": 3.0,
+     "price": -113
     }
    },
    "totals": {
     "Over": {
-     "point": 53.5,
-     "price": -115
+     "point": 56.5,
+     "price": -112
     },
     "Under": {
-     "point": 53.5,
-     "price": -104
+     "point": 56.5,
+     "price": -107
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Buffalo Bills": {
+     "point": -2.5,
+     "price": -120
+    },
+    "Chicago Bears": {
+     "point": 2.5,
+     "price": 100
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 56.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 56.5,
+     "price": -110
     }
    }
   }
@@ -166,22 +142,22 @@
   "draftkings": {
    "spreads": {
     "Atlanta Falcons": {
-     "point": 6.0,
-     "price": -109
+     "point": 5.5,
+     "price": -111
     },
     "Washington Commanders": {
-     "point": -6.0,
-     "price": -110
+     "point": -5.5,
+     "price": -108
     }
    },
    "totals": {
     "Over": {
-     "point": 40.5,
-     "price": -110
+     "point": 41.5,
+     "price": -107
     },
     "Under": {
-     "point": 40.5,
-     "price": -110
+     "point": 41.5,
+     "price": -112
     }
    }
   },
@@ -189,21 +165,21 @@
    "spreads": {
     "Atlanta Falcons": {
      "point": 5.5,
-     "price": -104
+     "price": -110
     },
     "Washington Commanders": {
      "point": -5.5,
-     "price": -116
+     "price": -110
     }
    },
    "totals": {
     "Over": {
-     "point": 40.5,
-     "price": -105
+     "point": 41.5,
+     "price": -112
     },
     "Under": {
-     "point": 40.5,
-     "price": -115
+     "point": 41.5,
+     "price": -108
     }
    }
   }
@@ -212,34 +188,34 @@
   "draftkings": {
    "spreads": {
     "Baltimore Ravens": {
-     "point": 3.0,
-     "price": -117
+     "point": 2.5,
+     "price": -104
     },
     "Pittsburgh Steelers": {
-     "point": -3.0,
-     "price": -102
+     "point": -2.5,
+     "price": -115
     }
    },
    "totals": {
     "Over": {
-     "point": 40.5,
-     "price": -103
+     "point": 38.5,
+     "price": -116
     },
     "Under": {
-     "point": 40.5,
-     "price": -116
+     "point": 38.5,
+     "price": -103
     }
    }
   },
   "fanduel": {
    "spreads": {
     "Baltimore Ravens": {
-     "point": 3.0,
-     "price": -108
+     "point": 2.5,
+     "price": -105
     },
     "Pittsburgh Steelers": {
-     "point": -3.0,
-     "price": -112
+     "point": -2.5,
+     "price": -115
     }
    },
    "totals": {
@@ -259,21 +235,21 @@
    "spreads": {
     "Carolina Panthers": {
      "point": 3.5,
-     "price": -115
+     "price": -106
     },
     "Cincinnati Bengals": {
      "point": -3.5,
-     "price": -104
+     "price": -113
     }
    },
    "totals": {
     "Over": {
-     "point": 52.5,
+     "point": 55.5,
      "price": -112
     },
     "Under": {
-     "point": 52.5,
-     "price": -108
+     "point": 55.5,
+     "price": -107
     }
    }
   },
@@ -281,21 +257,21 @@
    "spreads": {
     "Carolina Panthers": {
      "point": 3.5,
-     "price": -115
+     "price": -106
     },
     "Cincinnati Bengals": {
      "point": -3.5,
-     "price": -105
+     "price": -114
     }
    },
    "totals": {
     "Over": {
-     "point": 52.5,
-     "price": -115
+     "point": 55.5,
+     "price": -114
     },
     "Under": {
-     "point": 52.5,
-     "price": -105
+     "point": 55.5,
+     "price": -106
     }
    }
   }
@@ -304,22 +280,22 @@
   "draftkings": {
    "spreads": {
     "Cleveland Browns": {
-     "point": 2.5,
-     "price": -103
+     "point": 3.0,
+     "price": -120
     },
     "New York Giants": {
-     "point": -2.5,
-     "price": -116
+     "point": -3.0,
+     "price": 100
     }
    },
    "totals": {
     "Over": {
-     "point": 38.5,
-     "price": -112
+     "point": 41.5,
+     "price": -106
     },
     "Under": {
-     "point": 38.5,
-     "price": -107
+     "point": 41.5,
+     "price": -113
     }
    }
   },
@@ -327,21 +303,21 @@
    "spreads": {
     "Cleveland Browns": {
      "point": 2.5,
-     "price": -106
+     "price": 100
     },
     "New York Giants": {
      "point": -2.5,
-     "price": -114
+     "price": -120
     }
    },
    "totals": {
     "Over": {
-     "point": 38.5,
-     "price": -110
+     "point": 41.5,
+     "price": -105
     },
     "Under": {
-     "point": 38.5,
-     "price": -110
+     "point": 41.5,
+     "price": -115
     }
    }
   }
@@ -350,22 +326,44 @@
   "draftkings": {
    "spreads": {
     "Green Bay Packers": {
-     "point": -14.0,
-     "price": -110
+     "point": -13.5,
+     "price": -109
     },
     "Miami Dolphins": {
-     "point": 14.0,
+     "point": 13.5,
      "price": -110
     }
    },
    "totals": {
     "Over": {
-     "point": 43.5,
+     "point": 42.5,
+     "price": -111
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -108
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Green Bay Packers": {
+     "point": -13.5,
+     "price": -108
+    },
+    "Miami Dolphins": {
+     "point": 13.5,
+     "price": -112
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
      "price": -110
     },
     "Under": {
-     "point": 43.5,
-     "price": -109
+     "point": 42.5,
+     "price": -110
     }
    }
   }
@@ -374,44 +372,44 @@
   "draftkings": {
    "spreads": {
     "Houston Texans": {
-     "point": 2.5,
-     "price": -114
+     "point": -3.5,
+     "price": 100
     },
     "Jacksonville Jaguars": {
-     "point": -2.5,
-     "price": -105
+     "point": 3.5,
+     "price": -120
     }
    },
    "totals": {
     "Over": {
-     "point": 47.5,
-     "price": -103
+     "point": 42.5,
+     "price": -114
     },
     "Under": {
-     "point": 47.5,
-     "price": -116
+     "point": 42.5,
+     "price": -105
     }
    }
   },
   "fanduel": {
    "spreads": {
     "Houston Texans": {
-     "point": 2.5,
-     "price": -115
+     "point": -3.5,
+     "price": -108
     },
     "Jacksonville Jaguars": {
-     "point": -2.5,
-     "price": -105
+     "point": 3.5,
+     "price": -112
     }
    },
    "totals": {
     "Over": {
-     "point": 47.5,
-     "price": 100
+     "point": 42.5,
+     "price": -110
     },
     "Under": {
-     "point": 47.5,
-     "price": -120
+     "point": 42.5,
+     "price": -110
     }
    }
   }
@@ -421,21 +419,21 @@
    "spreads": {
     "Indianapolis Colts": {
      "point": 1.5,
-     "price": -117
+     "price": -125
     },
     "Tennessee Titans": {
      "point": -1.5,
-     "price": -103
+     "price": 104
     }
    },
    "totals": {
     "Over": {
      "point": 47.5,
-     "price": -105
+     "price": -115
     },
     "Under": {
      "point": 47.5,
-     "price": -115
+     "price": -104
     }
    }
   },
@@ -443,21 +441,21 @@
    "spreads": {
     "Indianapolis Colts": {
      "point": 1.5,
-     "price": -115
+     "price": -120
     },
     "Tennessee Titans": {
      "point": -1.5,
-     "price": -105
+     "price": 100
     }
    },
    "totals": {
     "Over": {
      "point": 47.5,
-     "price": -108
+     "price": -115
     },
     "Under": {
      "point": 47.5,
-     "price": -112
+     "price": -105
     }
    }
   }
@@ -476,12 +474,12 @@
    },
    "totals": {
     "Over": {
-     "point": 44.5,
-     "price": -110
+     "point": 42.5,
+     "price": -114
     },
     "Under": {
-     "point": 44.5,
-     "price": -110
+     "point": 42.5,
+     "price": -105
     }
    }
   },
@@ -498,12 +496,12 @@
    },
    "totals": {
     "Over": {
-     "point": 44.5,
-     "price": -115
+     "point": 42.5,
+     "price": -112
     },
     "Under": {
-     "point": 44.5,
-     "price": -105
+     "point": 42.5,
+     "price": -108
     }
    }
   }
@@ -512,21 +510,21 @@
   "draftkings": {
    "spreads": {
     "Arizona Cardinals": {
-     "point": 3.5,
-     "price": -118
+     "point": 4.5,
+     "price": -110
     },
     "New York Jets": {
-     "point": -3.5,
-     "price": -102
+     "point": -4.5,
+     "price": -110
     }
    },
    "totals": {
     "Over": {
-     "point": 45.5,
+     "point": 43.5,
      "price": -110
     },
     "Under": {
-     "point": 45.5,
+     "point": 43.5,
      "price": -109
     }
    }
@@ -534,22 +532,22 @@
   "fanduel": {
    "spreads": {
     "Arizona Cardinals": {
-     "point": 3.5,
-     "price": -116
+     "point": 4.5,
+     "price": -115
     },
     "New York Jets": {
-     "point": -3.5,
-     "price": -104
+     "point": -4.5,
+     "price": -105
     }
    },
    "totals": {
     "Over": {
-     "point": 45.5,
-     "price": -115
+     "point": 43.5,
+     "price": -110
     },
     "Under": {
-     "point": 45.5,
-     "price": -105
+     "point": 43.5,
+     "price": -110
     }
    }
   }
@@ -558,44 +556,44 @@
   "draftkings": {
    "spreads": {
     "Denver Broncos": {
-     "point": -5.5,
-     "price": -104
+     "point": -6.5,
+     "price": -110
     },
     "Las Vegas Raiders": {
-     "point": 5.5,
-     "price": -116
+     "point": 6.5,
+     "price": -109
     }
    },
    "totals": {
     "Over": {
      "point": 44.5,
-     "price": -109
+     "price": -116
     },
     "Under": {
      "point": 44.5,
-     "price": -110
+     "price": -103
     }
    }
   },
   "fanduel": {
    "spreads": {
     "Denver Broncos": {
-     "point": -5.5,
-     "price": -104
+     "point": -6.5,
+     "price": -105
     },
     "Las Vegas Raiders": {
-     "point": 5.5,
-     "price": -116
+     "point": 6.5,
+     "price": -115
     }
    },
    "totals": {
     "Over": {
-     "point": 43.5,
-     "price": -114
+     "point": 44.5,
+     "price": -112
     },
     "Under": {
-     "point": 43.5,
-     "price": -106
+     "point": 44.5,
+     "price": -108
     }
    }
   }
@@ -604,44 +602,44 @@
   "draftkings": {
    "spreads": {
     "Detroit Lions": {
-     "point": 3.5,
-     "price": -114
+     "point": 4.5,
+     "price": -107
     },
     "Minnesota Vikings": {
-     "point": -3.5,
-     "price": -105
+     "point": -4.5,
+     "price": -112
     }
    },
    "totals": {
     "Over": {
-     "point": 46.5,
+     "point": 45.5,
      "price": -110
     },
     "Under": {
-     "point": 46.5,
-     "price": -110
+     "point": 45.5,
+     "price": -109
     }
    }
   },
   "fanduel": {
    "spreads": {
     "Detroit Lions": {
-     "point": 3.5,
-     "price": -115
+     "point": 4.5,
+     "price": -110
     },
     "Minnesota Vikings": {
-     "point": -3.5,
-     "price": -105
+     "point": -4.5,
+     "price": -110
     }
    },
    "totals": {
     "Over": {
-     "point": 46.5,
-     "price": -115
+     "point": 45.5,
+     "price": -105
     },
     "Under": {
-     "point": 46.5,
-     "price": -105
+     "point": 45.5,
+     "price": -115
     }
    }
   }
@@ -650,22 +648,22 @@
   "draftkings": {
    "spreads": {
     "Kansas City Chiefs": {
-     "point": -10.0,
-     "price": -114
+     "point": -10.5,
+     "price": -110
     },
     "New England Patriots": {
-     "point": 10.0,
-     "price": -105
+     "point": 10.5,
+     "price": -109
     }
    },
    "totals": {
     "Over": {
-     "point": 39.5,
-     "price": -110
+     "point": 38.5,
+     "price": -112
     },
     "Under": {
-     "point": 39.5,
-     "price": -110
+     "point": 38.5,
+     "price": -107
     }
    }
   },
@@ -673,21 +671,711 @@
    "spreads": {
     "Kansas City Chiefs": {
      "point": -10.5,
-     "price": -104
+     "price": -110
     },
     "New England Patriots": {
      "point": 10.5,
-     "price": -116
+     "price": -110
     }
    },
    "totals": {
     "Over": {
      "point": 38.5,
-     "price": -115
+     "price": -105
     },
     "Under": {
      "point": 38.5,
+     "price": -115
+    }
+   }
+  }
+ },
+ "2026_16_HOU_PHI": {
+  "draftkings": {
+   "spreads": {
+    "Houston Texans": {
+     "point": -6.5,
+     "price": -115
+    },
+    "Philadelphia Eagles": {
+     "point": 6.5,
+     "price": -104
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 41.5,
+     "price": -113
+    },
+    "Under": {
+     "point": 41.5,
+     "price": -106
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Houston Texans": {
+     "point": -6.5,
+     "price": -110
+    },
+    "Philadelphia Eagles": {
+     "point": 6.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 41.5,
+     "price": -114
+    },
+    "Under": {
+     "point": 41.5,
+     "price": -106
+    }
+   }
+  }
+ },
+ "2026_16_GB_CHI": {
+  "draftkings": {
+   "spreads": {
+    "Chicago Bears": {
+     "point": -4.5,
+     "price": -110
+    },
+    "Green Bay Packers": {
+     "point": 4.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 49.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 49.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Chicago Bears": {
+     "point": -5.5,
      "price": -105
+    },
+    "Green Bay Packers": {
+     "point": 5.5,
+     "price": -115
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 48.5,
+     "price": -115
+    },
+    "Under": {
+     "point": 48.5,
+     "price": -105
+    }
+   }
+  }
+ },
+ "2026_16_BUF_DEN": {
+  "draftkings": {
+   "spreads": {
+    "Buffalo Bills": {
+     "point": -2.5,
+     "price": -118
+    },
+    "Denver Broncos": {
+     "point": 2.5,
+     "price": -101
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 48.5,
+     "price": -104
+    },
+    "Under": {
+     "point": 48.5,
+     "price": -116
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Buffalo Bills": {
+     "point": -2.5,
+     "price": -120
+    },
+    "Denver Broncos": {
+     "point": 2.5,
+     "price": 100
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 47.5,
+     "price": -105
+    },
+    "Under": {
+     "point": 47.5,
+     "price": -115
+    }
+   }
+  }
+ },
+ "2026_16_CIN_IND": {
+  "draftkings": {
+   "spreads": {
+    "Cincinnati Bengals": {
+     "point": -7.5,
+     "price": -114
+    },
+    "Indianapolis Colts": {
+     "point": 7.5,
+     "price": -105
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 51.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 51.5,
+     "price": -109
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Cincinnati Bengals": {
+     "point": -8.5,
+     "price": -110
+    },
+    "Indianapolis Colts": {
+     "point": 8.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 51.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 51.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_WAS_MIN": {
+  "draftkings": {
+   "spreads": {
+    "Minnesota Vikings": {
+     "point": -6.5,
+     "price": -109
+    },
+    "Washington Commanders": {
+     "point": 6.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 43.5,
+     "price": -103
+    },
+    "Under": {
+     "point": 43.5,
+     "price": -116
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Minnesota Vikings": {
+     "point": -5.5,
+     "price": -115
+    },
+    "Washington Commanders": {
+     "point": 5.5,
+     "price": -105
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_ARI_NO": {
+  "draftkings": {
+   "spreads": {
+    "Arizona Cardinals": {
+     "point": 3.5,
+     "price": -117
+    },
+    "New Orleans Saints": {
+     "point": -3.5,
+     "price": -103
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 43.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 43.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Arizona Cardinals": {
+     "point": 3.0,
+     "price": -110
+    },
+    "New Orleans Saints": {
+     "point": -3.0,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 44.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 44.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_TB_ATL": {
+  "draftkings": {
+   "spreads": {
+    "Atlanta Falcons": {
+     "point": 3.5,
+     "price": -110
+    },
+    "Tampa Bay Buccaneers": {
+     "point": -3.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 43.5,
+     "price": -109
+    },
+    "Under": {
+     "point": 43.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Atlanta Falcons": {
+     "point": 3.5,
+     "price": -105
+    },
+    "Tampa Bay Buccaneers": {
+     "point": -3.5,
+     "price": -115
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_CLE_BAL": {
+  "draftkings": {
+   "spreads": {
+    "Baltimore Ravens": {
+     "point": -2.5,
+     "price": -105
+    },
+    "Cleveland Browns": {
+     "point": 2.5,
+     "price": -114
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Baltimore Ravens": {
+     "point": -1.5,
+     "price": -110
+    },
+    "Cleveland Browns": {
+     "point": 1.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
+     "price": -105
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -115
+    }
+   }
+  }
+ },
+ "2026_16_CAR_PIT": {
+  "draftkings": {
+   "spreads": {
+    "Carolina Panthers": {
+     "point": 1.5,
+     "price": -104
+    },
+    "Pittsburgh Steelers": {
+     "point": -1.5,
+     "price": -115
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 43.5,
+     "price": -105
+    },
+    "Under": {
+     "point": 43.5,
+     "price": -114
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Carolina Panthers": {
+     "point": 2.5,
+     "price": -115
+    },
+    "Pittsburgh Steelers": {
+     "point": -2.5,
+     "price": -105
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
+     "price": -115
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -105
+    }
+   }
+  }
+ },
+ "2026_16_TEN_LV": {
+  "draftkings": {
+   "spreads": {
+    "Las Vegas Raiders": {
+     "point": -2.5,
+     "price": -115
+    },
+    "Tennessee Titans": {
+     "point": 2.5,
+     "price": -104
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 49.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 49.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Las Vegas Raiders": {
+     "point": -2.5,
+     "price": -115
+    },
+    "Tennessee Titans": {
+     "point": 2.5,
+     "price": -105
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 48.5,
+     "price": -115
+    },
+    "Under": {
+     "point": 48.5,
+     "price": -105
+    }
+   }
+  }
+ },
+ "2026_16_LAC_MIA": {
+  "draftkings": {
+   "spreads": {
+    "Los Angeles Chargers": {
+     "point": -3.5,
+     "price": -104
+    },
+    "Miami Dolphins": {
+     "point": 3.5,
+     "price": -115
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 41.5,
+     "price": -109
+    },
+    "Under": {
+     "point": 41.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Los Angeles Chargers": {
+     "point": -3.5,
+     "price": -105
+    },
+    "Miami Dolphins": {
+     "point": 3.5,
+     "price": -115
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 42.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 42.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_NE_NYJ": {
+  "draftkings": {
+   "spreads": {
+    "New England Patriots": {
+     "point": 2.5,
+     "price": -109
+    },
+    "New York Jets": {
+     "point": -2.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 41.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 41.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "New England Patriots": {
+     "point": 2.5,
+     "price": -110
+    },
+    "New York Jets": {
+     "point": -2.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 41.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 41.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_SF_KC": {
+  "draftkings": {
+   "spreads": {
+    "Kansas City Chiefs": {
+     "point": 2.5,
+     "price": -110
+    },
+    "San Francisco 49ers": {
+     "point": -2.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 48.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 48.5,
+     "price": -110
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Kansas City Chiefs": {
+     "point": 2.5,
+     "price": 100
+    },
+    "San Francisco 49ers": {
+     "point": -2.5,
+     "price": -120
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 48.5,
+     "price": -115
+    },
+    "Under": {
+     "point": 48.5,
+     "price": -105
+    }
+   }
+  }
+ },
+ "2026_16_JAX_DAL": {
+  "draftkings": {
+   "spreads": {
+    "Dallas Cowboys": {
+     "point": 3.5,
+     "price": -115
+    },
+    "Jacksonville Jaguars": {
+     "point": -3.5,
+     "price": -104
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 54.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 54.5,
+     "price": -109
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Dallas Cowboys": {
+     "point": 3.5,
+     "price": -115
+    },
+    "Jacksonville Jaguars": {
+     "point": -3.5,
+     "price": -105
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 55.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 55.5,
+     "price": -110
+    }
+   }
+  }
+ },
+ "2026_16_NYG_DET": {
+  "draftkings": {
+   "spreads": {
+    "Detroit Lions": {
+     "point": -6.5,
+     "price": -110
+    },
+    "New York Giants": {
+     "point": 6.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 49.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 49.5,
+     "price": -109
+    }
+   }
+  },
+  "fanduel": {
+   "spreads": {
+    "Detroit Lions": {
+     "point": -6.5,
+     "price": -110
+    },
+    "New York Giants": {
+     "point": 6.5,
+     "price": -110
+    }
+   },
+   "totals": {
+    "Over": {
+     "point": 49.5,
+     "price": -110
+    },
+    "Under": {
+     "point": 49.5,
+     "price": -110
     }
    }
   }

@@ -1,0 +1,229 @@
+{
+ "game_id": "2026_15_CHI_BUF",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-16T02:16-05:00",
+ "kickoff": "2026-12-19T20:20",
+ "weekday": "Saturday",
+ "away": "CHI",
+ "home": "BUF",
+ "stadium": "Highmark Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_15_CHI_BUF",
+  "stadium": "Highmark Stadium",
+  "kickoff_et": "2026-12-19T20:20:00-05:00",
+  "covered": false,
+  "temp_f": 30,
+  "wind_mph": 10,
+  "gust_mph": 24,
+  "precip_in": 0.0,
+  "precip_chance": 10
+ },
+ "teams": {
+  "CHI": {
+   "implied_pts": 26.8,
+   "margin": -3.0,
+   "plays": 64.4,
+   "pass_att": 33.9,
+   "notes": []
+  },
+  "BUF": {
+   "implied_pts": 29.8,
+   "margin": 3.0,
+   "plays": 67.3,
+   "pass_att": 32.7,
+   "notes": []
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 34.2,
+   "targets": 1.8,
+   "receptions": 1.5,
+   "rec_yds": 11.5,
+   "carries": 8.6,
+   "tds": 0.6
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.7,
+   "receptions": 4.9,
+   "rec_yds": 76.4,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Salvon Ahmed",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 13.9,
+   "targets": 0.7,
+   "receptions": 0.6,
+   "rec_yds": 4.6,
+   "carries": 3.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 20.4,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "position": "QB",
+   "rush_yds": 10.8,
+   "pass_yds": 266.6,
+   "pass_att": 33.9,
+   "carries": 3.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 6.2,
+   "receptions": 4.1,
+   "rec_yds": 41.8,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.3,
+   "receptions": 1.7,
+   "rec_yds": 20.0,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 2.4,
+   "targets": 7.6,
+   "receptions": 5.1,
+   "rec_yds": 65.4,
+   "carries": 0.4,
+   "tds": 0.2
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 36.3,
+   "targets": 3.5,
+   "receptions": 3.0,
+   "rec_yds": 22.7,
+   "carries": 10.4,
+   "tds": 1.1
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "position": "QB",
+   "rush_yds": 35.0,
+   "pass_yds": 258.5,
+   "pass_att": 32.7,
+   "carries": 7.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 3.1,
+   "targets": 6.6,
+   "receptions": 4.5,
+   "rec_yds": 63.3,
+   "carries": 0.7,
+   "tds": 0.2
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 3.2,
+   "rec_yds": 38.6,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 13.8,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 3.4,
+   "targets": 2.4,
+   "receptions": 2.1,
+   "rec_yds": 20.8,
+   "carries": 1.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.2,
+   "rec_yds": 30.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 90.5,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 13.2,
+   "carries": 19.7,
+   "tds": 1.2
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 2.5,
+   "targets": 6.8,
+   "receptions": 4.3,
+   "rec_yds": 62.7,
+   "carries": 0.6,
+   "tds": 0.3
+  }
+ ]
+}
