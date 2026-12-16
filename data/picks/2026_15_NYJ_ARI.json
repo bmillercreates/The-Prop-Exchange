@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_NYJ_ARI",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T02:16-05:00",
+ "updated_at": "2026-12-16T17:29-05:00",
  "kickoff": "2026-12-20T16:05",
  "weekday": "Sunday",
  "away": "NYJ",
@@ -38,24 +38,13 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Adonai Mitchell",
+   "player": "Mason Taylor",
    "team": "NYJ",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.4,
-   "receptions": 2.2,
-   "rec_yds": 33.9,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Omar Cooper Jr.",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.9,
-   "receptions": 2.6,
-   "rec_yds": 37.3,
+   "targets": 3.2,
+   "receptions": 2.4,
+   "rec_yds": 22.4,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -71,6 +60,17 @@
    "tds": 0.3
   },
   {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "position": "RB",
+   "rush_yds": 49.0,
+   "targets": 3.4,
+   "receptions": 2.4,
+   "rec_yds": 22.3,
+   "carries": 11.9,
+   "tds": 0.5
+  },
+  {
    "player": "Braelon Allen",
    "team": "NYJ",
    "position": "RB",
@@ -82,15 +82,26 @@
    "tds": 0.6
   },
   {
-   "player": "Breece Hall",
+   "player": "Omar Cooper Jr.",
    "team": "NYJ",
-   "position": "RB",
-   "rush_yds": 49.0,
-   "targets": 3.4,
-   "receptions": 2.4,
-   "rec_yds": 22.3,
-   "carries": 11.9,
-   "tds": 0.5
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.9,
+   "receptions": 2.6,
+   "rec_yds": 37.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Adonai Mitchell",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.4,
+   "receptions": 2.2,
+   "rec_yds": 33.9,
+   "carries": 0.0,
+   "tds": 0.4
   },
   {
    "player": "Geno Smith",
@@ -114,13 +125,24 @@
    "tds": 0.1
   },
   {
-   "player": "Mason Taylor",
-   "team": "NYJ",
+   "player": "Simi Fehoko",
+   "team": "ARI",
+   "position": "WR",
+   "rush_yds": 2.9,
+   "targets": 3.0,
+   "receptions": 1.6,
+   "rec_yds": 19.0,
+   "carries": 0.5,
+   "tds": 0.1
+  },
+  {
+   "player": "Elijah Higgins",
+   "team": "ARI",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 2.4,
-   "rec_yds": 22.4,
+   "targets": 1.7,
+   "receptions": 1.3,
+   "rec_yds": 13.5,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -136,14 +158,15 @@
    "tds": 0.0
   },
   {
-   "player": "Josh Johnson",
+   "player": "Zay Jones",
    "team": "ARI",
-   "position": "QB",
-   "rush_yds": 3.0,
-   "pass_yds": 193.2,
-   "pass_att": 31.4,
-   "carries": 0.8,
-   "tds": 0.0
+   "position": "WR",
+   "rush_yds": 1.7,
+   "targets": 1.6,
+   "receptions": 0.9,
+   "rec_yds": 10.7,
+   "carries": 0.3,
+   "tds": 0.2
   },
   {
    "player": "Trey McBride",
@@ -157,6 +180,17 @@
    "tds": 0.4
   },
   {
+   "player": "Tyler Allgeier",
+   "team": "ARI",
+   "position": "RB",
+   "rush_yds": 52.5,
+   "targets": 1.8,
+   "receptions": 1.5,
+   "rec_yds": 10.1,
+   "carries": 11.0,
+   "tds": 0.5
+  },
+  {
    "player": "Reggie Virgil",
    "team": "ARI",
    "position": "WR",
@@ -168,6 +202,16 @@
    "tds": 0.2
   },
   {
+   "player": "Josh Johnson",
+   "team": "ARI",
+   "position": "QB",
+   "rush_yds": 3.0,
+   "pass_yds": 193.2,
+   "pass_att": 31.4,
+   "carries": 0.8,
+   "tds": 0.0
+  },
+  {
    "player": "Bam Knight",
    "team": "ARI",
    "position": "RB",
@@ -177,50 +221,6 @@
    "rec_yds": 7.0,
    "carries": 5.6,
    "tds": 0.2
-  },
-  {
-   "player": "Zay Jones",
-   "team": "ARI",
-   "position": "WR",
-   "rush_yds": 1.7,
-   "targets": 1.6,
-   "receptions": 0.9,
-   "rec_yds": 10.7,
-   "carries": 0.3,
-   "tds": 0.2
-  },
-  {
-   "player": "Elijah Higgins",
-   "team": "ARI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.3,
-   "rec_yds": 13.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Simi Fehoko",
-   "team": "ARI",
-   "position": "WR",
-   "rush_yds": 2.9,
-   "targets": 3.0,
-   "receptions": 1.6,
-   "rec_yds": 19.0,
-   "carries": 0.5,
-   "tds": 0.1
-  },
-  {
-   "player": "Tyler Allgeier",
-   "team": "ARI",
-   "position": "RB",
-   "rush_yds": 52.5,
-   "targets": 1.8,
-   "receptions": 1.5,
-   "rec_yds": 10.1,
-   "carries": 11.0,
-   "tds": 0.5
   }
  ]
 }

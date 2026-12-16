@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_JAX_HOU",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T02:16-05:00",
+ "updated_at": "2026-12-16T17:29-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "JAX",
@@ -36,14 +36,47 @@
  "etfs": [],
  "projections": [
   {
-   "player": "J.K. Dobbins",
+   "player": "Bhayshul Tuten",
    "team": "JAX",
    "position": "RB",
-   "rush_yds": 11.1,
-   "targets": 0.0,
-   "receptions": 0.0,
-   "rec_yds": 0.0,
-   "carries": 2.6,
+   "rush_yds": 41.4,
+   "targets": 2.2,
+   "receptions": 1.9,
+   "rec_yds": 13.4,
+   "carries": 10.2,
+   "tds": 0.6
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.4,
+   "receptions": 1.7,
+   "rec_yds": 23.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Nate Boerkircher",
+   "team": "JAX",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.2,
+   "rec_yds": 13.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 18.7,
+   "targets": 0.8,
+   "receptions": 0.6,
+   "rec_yds": 4.0,
+   "carries": 4.8,
    "tds": 0.3
   },
   {
@@ -58,17 +91,6 @@
    "tds": 0.1
   },
   {
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 18.7,
-   "targets": 0.8,
-   "receptions": 0.6,
-   "rec_yds": 4.0,
-   "carries": 4.8,
-   "tds": 0.3
-  },
-  {
    "player": "Brenton Strange",
    "team": "JAX",
    "position": "TE",
@@ -80,28 +102,6 @@
    "tds": 0.1
   },
   {
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.2,
-   "rec_yds": 13.6,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 41.4,
-   "targets": 2.2,
-   "receptions": 1.9,
-   "rec_yds": 13.4,
-   "carries": 10.2,
-   "tds": 0.6
-  },
-  {
    "player": "Trevor Lawrence",
    "team": "JAX",
    "position": "QB",
@@ -110,17 +110,6 @@
    "pass_att": 32.4,
    "carries": 2.5,
    "tds": 0.0
-  },
-  {
-   "player": "Brian Thomas Jr.",
-   "team": "JAX",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.4,
-   "receptions": 1.7,
-   "rec_yds": 23.3,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Jakobi Meyers",
@@ -134,6 +123,39 @@
    "tds": 0.3
   },
   {
+   "player": "J.K. Dobbins",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 11.1,
+   "targets": 0.0,
+   "receptions": 0.0,
+   "rec_yds": 0.0,
+   "carries": 2.6,
+   "tds": 0.3
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 33.6,
+   "targets": 3.4,
+   "receptions": 2.6,
+   "rec_yds": 17.4,
+   "carries": 11.3,
+   "tds": 0.7
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.9,
+   "receptions": 2.5,
+   "rec_yds": 22.2,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
    "player": "Nico Collins",
    "team": "HOU",
    "position": "WR",
@@ -143,6 +165,27 @@
    "rec_yds": 61.4,
    "carries": 0.1,
    "tds": 0.3
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "position": "QB",
+   "rush_yds": 12.7,
+   "pass_yds": 241.2,
+   "pass_att": 33.3,
+   "carries": 2.6,
+   "tds": 0.0
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 2.0,
+   "targets": 3.8,
+   "receptions": 2.6,
+   "rec_yds": 38.2,
+   "carries": 0.3,
+   "tds": 0.1
   },
   {
    "player": "Xavier Hutchinson",
@@ -167,17 +210,6 @@
    "tds": 0.2
   },
   {
-   "player": "Dalton Schultz",
-   "team": "HOU",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.9,
-   "receptions": 2.5,
-   "rec_yds": 22.2,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
    "player": "Jawhar Jordan",
    "team": "HOU",
    "position": "RB",
@@ -187,38 +219,6 @@
    "rec_yds": 7.1,
    "carries": 6.8,
    "tds": 0.1
-  },
-  {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "position": "WR",
-   "rush_yds": 2.0,
-   "targets": 3.8,
-   "receptions": 2.6,
-   "rec_yds": 38.2,
-   "carries": 0.3,
-   "tds": 0.1
-  },
-  {
-   "player": "C.J. Stroud",
-   "team": "HOU",
-   "position": "QB",
-   "rush_yds": 12.7,
-   "pass_yds": 241.2,
-   "pass_att": 33.3,
-   "carries": 2.6,
-   "tds": 0.0
-  },
-  {
-   "player": "Woody Marks",
-   "team": "HOU",
-   "position": "RB",
-   "rush_yds": 33.6,
-   "targets": 3.4,
-   "receptions": 2.6,
-   "rec_yds": 17.4,
-   "carries": 11.3,
-   "tds": 0.7
   }
  ]
 }

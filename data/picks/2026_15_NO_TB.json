@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_NO_TB",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T02:16-05:00",
+ "updated_at": "2026-12-16T17:29-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "NO",
@@ -14,11 +14,11 @@
   "stadium": "Raymond James Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 58,
-  "wind_mph": 8,
-  "gust_mph": 8,
+  "temp_f": 62,
+  "wind_mph": 7,
+  "gust_mph": 7,
   "precip_in": 0.0,
-  "precip_chance": 2
+  "precip_chance": 0
  },
  "teams": {
   "NO": {
@@ -41,28 +41,6 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Chris Olave",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.4,
-   "receptions": 6.5,
-   "rec_yds": 90.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Audric Estime",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 18.2,
-   "targets": 0.2,
-   "receptions": 0.1,
-   "rec_yds": 0.7,
-   "carries": 4.9,
-   "tds": 0.1
-  },
-  {
    "player": "Juwan Johnson",
    "team": "NO",
    "position": "TE",
@@ -72,6 +50,38 @@
    "rec_yds": 41.6,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 4.9,
+   "receptions": 3.2,
+   "rec_yds": 36.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Spencer Rattler",
+   "team": "NO",
+   "position": "QB",
+   "rush_yds": 6.4,
+   "pass_yds": 263.8,
+   "pass_att": 35.8,
+   "carries": 1.8,
+   "tds": 0.1
+  },
+  {
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.7,
+   "rec_yds": 41.6,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Travis Etienne",
@@ -96,35 +106,25 @@
    "tds": 0.1
   },
   {
-   "player": "Devaughn Vele",
+   "player": "Chris Olave",
    "team": "NO",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.7,
-   "rec_yds": 41.6,
+   "targets": 10.4,
+   "receptions": 6.5,
+   "rec_yds": 90.9,
    "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Spencer Rattler",
-   "team": "NO",
-   "position": "QB",
-   "rush_yds": 6.4,
-   "pass_yds": 263.8,
-   "pass_att": 35.8,
-   "carries": 1.8,
    "tds": 0.1
   },
   {
-   "player": "Jordyn Tyson",
+   "player": "Audric Estime",
    "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 4.9,
-   "receptions": 3.2,
-   "rec_yds": 36.0,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 18.2,
+   "targets": 0.2,
+   "receptions": 0.1,
+   "rec_yds": 0.7,
+   "carries": 4.9,
    "tds": 0.1
   },
   {
@@ -139,69 +139,15 @@
    "tds": 0.1
   },
   {
-   "player": "Cade Otton",
+   "player": "Jalen McMillan",
    "team": "TB",
-   "position": "TE",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.2,
-   "receptions": 3.6,
-   "rec_yds": 39.9,
+   "targets": 1.9,
+   "receptions": 1.1,
+   "rec_yds": 13.9,
    "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Tez Johnson",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 2.3,
-   "targets": 2.4,
-   "receptions": 1.3,
-   "rec_yds": 22.0,
-   "carries": 0.4,
-   "tds": 0.0
-  },
-  {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 1.1,
-   "targets": 6.5,
-   "receptions": 3.8,
-   "rec_yds": 41.3,
-   "carries": 0.2,
-   "tds": 0.3
-  },
-  {
-   "player": "Baker Mayfield",
-   "team": "TB",
-   "position": "QB",
-   "rush_yds": 14.7,
-   "pass_yds": 224.7,
-   "pass_att": 31.5,
-   "carries": 3.4,
    "tds": 0.1
-  },
-  {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 1.6,
-   "targets": 5.3,
-   "receptions": 3.6,
-   "rec_yds": 37.4,
-   "carries": 0.3,
-   "tds": 0.1
-  },
-  {
-   "player": "Bucky Irving",
-   "team": "TB",
-   "position": "RB",
-   "rush_yds": 112.4,
-   "targets": 3.4,
-   "receptions": 2.7,
-   "rec_yds": 20.0,
-   "carries": 20.6,
-   "tds": 1.3
   },
   {
    "player": "Ted Hurst III",
@@ -215,15 +161,69 @@
    "tds": 0.2
   },
   {
-   "player": "Jalen McMillan",
+   "player": "Chris Godwin Jr.",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.1,
-   "rec_yds": 13.9,
-   "carries": 0.0,
+   "rush_yds": 1.6,
+   "targets": 5.3,
+   "receptions": 3.6,
+   "rec_yds": 37.4,
+   "carries": 0.3,
    "tds": 0.1
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 14.7,
+   "pass_yds": 224.7,
+   "pass_att": 31.5,
+   "carries": 3.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 1.1,
+   "targets": 6.5,
+   "receptions": 3.8,
+   "rec_yds": 41.3,
+   "carries": 0.2,
+   "tds": 0.3
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 112.4,
+   "targets": 3.4,
+   "receptions": 2.7,
+   "rec_yds": 20.0,
+   "carries": 20.6,
+   "tds": 1.3
+  },
+  {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 2.3,
+   "targets": 2.4,
+   "receptions": 1.3,
+   "rec_yds": 22.0,
+   "carries": 0.4,
+   "tds": 0.0
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.2,
+   "receptions": 3.6,
+   "rec_yds": 39.9,
+   "carries": 0.0,
+   "tds": 0.2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_CLE_NYG",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T02:16-05:00",
+ "updated_at": "2026-12-16T17:29-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "CLE",
@@ -15,10 +15,10 @@
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
   "temp_f": 44,
-  "wind_mph": 8,
-  "gust_mph": 14,
+  "wind_mph": 12,
+  "gust_mph": 19,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 2
  },
  "teams": {
   "CLE": {
@@ -41,49 +41,6 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Shedeur Sanders",
-   "team": "CLE",
-   "position": "QB",
-   "rush_yds": 18.4,
-   "pass_yds": 243.3,
-   "pass_att": 33.7,
-   "carries": 3.4,
-   "tds": 0.1
-  },
-  {
-   "player": "KC Concepcion",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 1.7,
-   "targets": 6.3,
-   "receptions": 4.1,
-   "rec_yds": 50.0,
-   "carries": 0.4,
-   "tds": 0.2
-  },
-  {
-   "player": "Jerry Jeudy",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.8,
-   "receptions": 2.4,
-   "rec_yds": 30.4,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.9,
-   "receptions": 2.2,
-   "rec_yds": 31.5,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
    "player": "Harold Fannin Jr.",
    "team": "CLE",
    "position": "TE",
@@ -95,15 +52,14 @@
    "tds": 0.1
   },
   {
-   "player": "Raheim Sanders",
+   "player": "Shedeur Sanders",
    "team": "CLE",
-   "position": "RB",
-   "rush_yds": 17.8,
-   "targets": 0.5,
-   "receptions": 0.4,
-   "rec_yds": 2.4,
-   "carries": 4.0,
-   "tds": 0.3
+   "position": "QB",
+   "rush_yds": 18.4,
+   "pass_yds": 243.3,
+   "pass_att": 33.7,
+   "carries": 3.4,
+   "tds": 0.1
   },
   {
    "player": "Quinshon Judkins",
@@ -114,6 +70,17 @@
    "receptions": 2.4,
    "rec_yds": 17.0,
    "carries": 9.7,
+   "tds": 0.4
+  },
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.8,
+   "receptions": 2.4,
+   "rec_yds": 30.4,
+   "carries": 0.0,
    "tds": 0.4
   },
   {
@@ -128,58 +95,37 @@
    "tds": 0.2
   },
   {
-   "player": "J.J. McCarthy",
-   "team": "NYG",
-   "position": "QB",
-   "rush_yds": 7.4,
-   "pass_yds": 225.5,
-   "pass_att": 30.7,
-   "carries": 2.0,
-   "tds": 0.0
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 1.7,
+   "targets": 6.3,
+   "receptions": 4.1,
+   "rec_yds": 50.0,
+   "carries": 0.4,
+   "tds": 0.2
   },
   {
-   "player": "Malik Nabers",
-   "team": "NYG",
+   "player": "Denzel Boston",
+   "team": "CLE",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 8.1,
-   "receptions": 5.3,
-   "rec_yds": 63.0,
+   "targets": 3.9,
+   "receptions": 2.2,
+   "rec_yds": 31.5,
    "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Raheim Sanders",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 17.8,
+   "targets": 0.5,
+   "receptions": 0.4,
+   "rec_yds": 2.4,
+   "carries": 4.0,
    "tds": 0.3
-  },
-  {
-   "player": "Malachi Fields",
-   "team": "NYG",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.0,
-   "receptions": 2.6,
-   "rec_yds": 41.4,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Phil Mafah",
-   "team": "NYG",
-   "position": "RB",
-   "rush_yds": 11.4,
-   "targets": 0.0,
-   "receptions": 0.0,
-   "rec_yds": 0.0,
-   "carries": 2.7,
-   "tds": 0.2
-  },
-  {
-   "player": "Devin Singletary",
-   "team": "NYG",
-   "position": "RB",
-   "rush_yds": 12.3,
-   "targets": 1.1,
-   "receptions": 0.8,
-   "rec_yds": 5.3,
-   "carries": 3.5,
-   "tds": 0.2
   },
   {
    "player": "Cam Skattebo",
@@ -193,15 +139,37 @@
    "tds": 0.4
   },
   {
-   "player": "Darnell Mooney",
+   "player": "Malachi Fields",
    "team": "NYG",
    "position": "WR",
-   "rush_yds": 0.9,
-   "targets": 2.6,
-   "receptions": 1.3,
-   "rec_yds": 18.3,
-   "carries": 0.2,
-   "tds": 0.0
+   "rush_yds": 0.0,
+   "targets": 5.0,
+   "receptions": 2.6,
+   "rec_yds": 41.4,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "position": "RB",
+   "rush_yds": 12.3,
+   "targets": 1.1,
+   "receptions": 0.8,
+   "rec_yds": 5.3,
+   "carries": 3.5,
+   "tds": 0.2
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 8.1,
+   "receptions": 5.3,
+   "rec_yds": 63.0,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Isaiah Likely",
@@ -213,6 +181,38 @@
    "rec_yds": 55.1,
    "carries": 0.0,
    "tds": 0.6
+  },
+  {
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "position": "WR",
+   "rush_yds": 0.9,
+   "targets": 2.6,
+   "receptions": 1.3,
+   "rec_yds": 18.3,
+   "carries": 0.2,
+   "tds": 0.0
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "position": "QB",
+   "rush_yds": 7.4,
+   "pass_yds": 225.5,
+   "pass_att": 30.7,
+   "carries": 2.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Phil Mafah",
+   "team": "NYG",
+   "position": "RB",
+   "rush_yds": 11.4,
+   "targets": 0.0,
+   "receptions": 0.0,
+   "rec_yds": 0.0,
+   "carries": 2.7,
+   "tds": 0.2
   }
  ]
 }
