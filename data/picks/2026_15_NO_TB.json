@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_NO_TB",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T17:29-05:00",
+ "updated_at": "2026-12-17T14:30-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "NO",
@@ -14,9 +14,9 @@
   "stadium": "Raymond James Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 62,
-  "wind_mph": 7,
-  "gust_mph": 7,
+  "temp_f": 63,
+  "wind_mph": 8,
+  "gust_mph": 9,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -40,6 +40,61 @@
  "penny_stocks": [],
  "etfs": [],
  "projections": [
+  {
+   "player": "Audric Estime",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 18.2,
+   "targets": 0.2,
+   "receptions": 0.1,
+   "rec_yds": 0.7,
+   "carries": 4.9,
+   "tds": 0.1
+  },
+  {
+   "player": "Travis Etienne",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 30.1,
+   "targets": 2.7,
+   "receptions": 2.1,
+   "rec_yds": 12.4,
+   "carries": 7.9,
+   "tds": 0.4
+  },
+  {
+   "player": "Noah Fant",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 1.8,
+   "rec_yds": 18.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.6,
+   "receptions": 3.7,
+   "rec_yds": 41.6,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Chris Olave",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 10.4,
+   "receptions": 6.5,
+   "rec_yds": 90.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
   {
    "player": "Juwan Johnson",
    "team": "NO",
@@ -73,58 +128,14 @@
    "tds": 0.1
   },
   {
-   "player": "Devaughn Vele",
-   "team": "NO",
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.7,
-   "rec_yds": 41.6,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Travis Etienne",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 30.1,
-   "targets": 2.7,
-   "receptions": 2.1,
-   "rec_yds": 12.4,
-   "carries": 7.9,
-   "tds": 0.4
-  },
-  {
-   "player": "Noah Fant",
-   "team": "NO",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.8,
-   "receptions": 1.8,
-   "rec_yds": 18.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Chris Olave",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 10.4,
-   "receptions": 6.5,
-   "rec_yds": 90.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Audric Estime",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 18.2,
-   "targets": 0.2,
-   "receptions": 0.1,
-   "rec_yds": 0.7,
-   "carries": 4.9,
+   "rush_yds": 1.6,
+   "targets": 5.3,
+   "receptions": 3.6,
+   "rec_yds": 37.4,
+   "carries": 0.3,
    "tds": 0.1
   },
   {
@@ -139,39 +150,6 @@
    "tds": 0.1
   },
   {
-   "player": "Jalen McMillan",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.1,
-   "rec_yds": 13.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Ted Hurst III",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.5,
-   "receptions": 2.4,
-   "rec_yds": 34.9,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 1.6,
-   "targets": 5.3,
-   "receptions": 3.6,
-   "rec_yds": 37.4,
-   "carries": 0.3,
-   "tds": 0.1
-  },
-  {
    "player": "Baker Mayfield",
    "team": "TB",
    "position": "QB",
@@ -180,6 +158,17 @@
    "pass_att": 31.5,
    "carries": 3.4,
    "tds": 0.1
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.2,
+   "receptions": 3.6,
+   "rec_yds": 39.9,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Emeka Egbuka",
@@ -193,15 +182,15 @@
    "tds": 0.3
   },
   {
-   "player": "Bucky Irving",
+   "player": "Ted Hurst III",
    "team": "TB",
-   "position": "RB",
-   "rush_yds": 112.4,
-   "targets": 3.4,
-   "receptions": 2.7,
-   "rec_yds": 20.0,
-   "carries": 20.6,
-   "tds": 1.3
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.5,
+   "receptions": 2.4,
+   "rec_yds": 34.9,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Tez Johnson",
@@ -215,15 +204,26 @@
    "tds": 0.0
   },
   {
-   "player": "Cade Otton",
+   "player": "Jalen McMillan",
    "team": "TB",
-   "position": "TE",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.2,
-   "receptions": 3.6,
-   "rec_yds": 39.9,
+   "targets": 1.9,
+   "receptions": 1.1,
+   "rec_yds": 13.9,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.1
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 112.4,
+   "targets": 3.4,
+   "receptions": 2.7,
+   "rec_yds": 20.0,
+   "carries": 20.6,
+   "tds": 1.3
   }
  ]
 }

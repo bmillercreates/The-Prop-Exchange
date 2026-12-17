@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_ATL_WAS",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T17:29-05:00",
+ "updated_at": "2026-12-17T14:30-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "ATL",
@@ -14,11 +14,11 @@
   "stadium": "Northwest Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 48,
-  "wind_mph": 9,
-  "gust_mph": 22,
+  "temp_f": 46,
+  "wind_mph": 8,
+  "gust_mph": 15,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "teams": {
   "ATL": {
@@ -41,17 +41,6 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Jahan Dotson",
-   "team": "ATL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.0,
-   "receptions": 2.3,
-   "rec_yds": 37.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
    "player": "Chris Blair",
    "team": "ATL",
    "position": "WR",
@@ -61,17 +50,6 @@
    "rec_yds": 10.5,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Kyle Pitts",
-   "team": "ATL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.3,
-   "receptions": 3.8,
-   "rec_yds": 40.4,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Zachariah Branch",
@@ -96,15 +74,15 @@
    "tds": 0.0
   },
   {
-   "player": "Bijan Robinson",
+   "player": "Kyle Pitts",
    "team": "ATL",
-   "position": "RB",
-   "rush_yds": 75.3,
-   "targets": 4.7,
-   "receptions": 3.6,
-   "rec_yds": 30.1,
-   "carries": 17.3,
-   "tds": 0.5
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.3,
+   "receptions": 3.8,
+   "rec_yds": 40.4,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Drake London",
@@ -129,6 +107,17 @@
    "tds": 0.0
   },
   {
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "position": "RB",
+   "rush_yds": 75.3,
+   "targets": 4.7,
+   "receptions": 3.6,
+   "rec_yds": 30.1,
+   "carries": 17.3,
+   "tds": 0.5
+  },
+  {
    "player": "Olamide Zaccheaus",
    "team": "ATL",
    "position": "WR",
@@ -138,6 +127,17 @@
    "rec_yds": 12.8,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Jahan Dotson",
+   "team": "ATL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.0,
+   "receptions": 2.3,
+   "rec_yds": 37.6,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Andy Dalton",
@@ -150,35 +150,24 @@
    "tds": 0.0
   },
   {
-   "player": "Austin Ekeler",
+   "player": "Rachaad White",
    "team": "WAS",
    "position": "RB",
-   "rush_yds": 19.4,
-   "targets": 2.6,
-   "receptions": 2.1,
-   "rec_yds": 16.7,
-   "carries": 4.2,
+   "rush_yds": 15.4,
+   "targets": 1.4,
+   "receptions": 1.2,
+   "rec_yds": 9.2,
+   "carries": 3.3,
    "tds": 0.2
   },
   {
-   "player": "Jacory Croskey-Merritt",
-   "team": "WAS",
-   "position": "RB",
-   "rush_yds": 47.3,
-   "targets": 2.2,
-   "receptions": 1.7,
-   "rec_yds": 14.0,
-   "carries": 10.5,
-   "tds": 1.1
-  },
-  {
-   "player": "Antonio Williams",
+   "player": "Treylon Burks",
    "team": "WAS",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 4.7,
-   "receptions": 3.4,
-   "rec_yds": 40.4,
+   "targets": 2.5,
+   "receptions": 1.5,
+   "rec_yds": 25.0,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -194,38 +183,6 @@
    "tds": 0.1
   },
   {
-   "player": "Stefon Diggs",
-   "team": "WAS",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.0,
-   "receptions": 4.1,
-   "rec_yds": 45.0,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Rachaad White",
-   "team": "WAS",
-   "position": "RB",
-   "rush_yds": 15.4,
-   "targets": 1.4,
-   "receptions": 1.2,
-   "rec_yds": 9.2,
-   "carries": 3.3,
-   "tds": 0.2
-  },
-  {
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "position": "QB",
-   "rush_yds": 19.0,
-   "pass_yds": 213.9,
-   "pass_att": 29.8,
-   "carries": 4.0,
-   "tds": 0.1
-  },
-  {
    "player": "Ben Sinnott",
    "team": "WAS",
    "position": "TE",
@@ -235,6 +192,39 @@
    "rec_yds": 13.2,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Antonio Williams",
+   "team": "WAS",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.7,
+   "receptions": 3.4,
+   "rec_yds": 40.4,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "position": "RB",
+   "rush_yds": 19.4,
+   "targets": 2.6,
+   "receptions": 2.1,
+   "rec_yds": 16.7,
+   "carries": 4.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Stefon Diggs",
+   "team": "WAS",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.0,
+   "receptions": 4.1,
+   "rec_yds": 45.0,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Van Jefferson",
@@ -248,14 +238,24 @@
    "tds": 0.1
   },
   {
-   "player": "Treylon Burks",
+   "player": "Jacory Croskey-Merritt",
    "team": "WAS",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.5,
-   "receptions": 1.5,
-   "rec_yds": 25.0,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 47.3,
+   "targets": 2.2,
+   "receptions": 1.7,
+   "rec_yds": 14.0,
+   "carries": 10.5,
+   "tds": 1.1
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "position": "QB",
+   "rush_yds": 19.0,
+   "pass_yds": 213.9,
+   "pass_att": 29.8,
+   "carries": 4.0,
    "tds": 0.1
   }
  ]

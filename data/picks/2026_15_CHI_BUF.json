@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_CHI_BUF",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T17:29-05:00",
+ "updated_at": "2026-12-17T14:30-05:00",
  "kickoff": "2026-12-19T20:20",
  "weekday": "Saturday",
  "away": "CHI",
@@ -14,11 +14,11 @@
   "stadium": "Highmark Stadium",
   "kickoff_et": "2026-12-19T20:20:00-05:00",
   "covered": false,
-  "temp_f": 31,
-  "wind_mph": 11,
-  "gust_mph": 25,
+  "temp_f": 30,
+  "wind_mph": 13,
+  "gust_mph": 27,
   "precip_in": 0.0,
-  "precip_chance": 10
+  "precip_chance": 12
  },
  "teams": {
   "CHI": {
@@ -51,39 +51,6 @@
    "tds": 0.0
   },
   {
-   "player": "Salvon Ahmed",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 13.9,
-   "targets": 0.7,
-   "receptions": 0.6,
-   "rec_yds": 4.6,
-   "carries": 3.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Kalif Raymond",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 6.2,
-   "receptions": 4.1,
-   "rec_yds": 41.8,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 36.3,
-   "targets": 3.5,
-   "receptions": 3.0,
-   "rec_yds": 22.7,
-   "carries": 10.4,
-   "tds": 1.1
-  },
-  {
    "player": "Rome Odunze",
    "team": "CHI",
    "position": "WR",
@@ -106,6 +73,28 @@
    "tds": 0.2
   },
   {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 20.4,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 6.2,
+   "receptions": 4.1,
+   "rec_yds": 41.8,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
    "player": "Kyle Monangai",
    "team": "CHI",
    "position": "RB",
@@ -117,15 +106,26 @@
    "tds": 0.6
   },
   {
-   "player": "Zavion Thomas",
+   "player": "Salvon Ahmed",
    "team": "CHI",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 2.5,
-   "receptions": 1.6,
-   "rec_yds": 20.4,
-   "carries": 0.1,
-   "tds": 0.0
+   "position": "RB",
+   "rush_yds": 13.9,
+   "targets": 0.7,
+   "receptions": 0.6,
+   "rec_yds": 4.6,
+   "carries": 3.1,
+   "tds": 0.1
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 36.3,
+   "targets": 3.5,
+   "receptions": 3.0,
+   "rec_yds": 22.7,
+   "carries": 10.4,
+   "tds": 1.1
   },
   {
    "player": "Sam Roush",
@@ -139,50 +139,6 @@
    "tds": 0.0
   },
   {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.6,
-   "receptions": 3.2,
-   "rec_yds": 38.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Ty Johnson",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 3.4,
-   "targets": 2.4,
-   "receptions": 2.1,
-   "rec_yds": 20.8,
-   "carries": 1.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Khalil Shakir",
-   "team": "BUF",
-   "position": "WR",
-   "rush_yds": 3.1,
-   "targets": 6.6,
-   "receptions": 4.5,
-   "rec_yds": 63.3,
-   "carries": 0.7,
-   "tds": 0.2
-  },
-  {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.7,
-   "receptions": 2.2,
-   "rec_yds": 30.7,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Josh Allen",
    "team": "BUF",
    "position": "QB",
@@ -193,37 +149,81 @@
    "tds": 0.3
   },
   {
-   "player": "Dawson Knox",
-   "team": "BUF",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 2.5,
-   "receptions": 1.6,
-   "rec_yds": 13.8,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "DJ Moore",
-   "team": "BUF",
-   "position": "WR",
-   "rush_yds": 2.5,
-   "targets": 6.8,
-   "receptions": 4.3,
-   "rec_yds": 62.7,
-   "carries": 0.6,
-   "tds": 0.3
-  },
-  {
    "player": "James Cook",
    "team": "BUF",
    "position": "RB",
    "rush_yds": 90.5,
    "targets": 2.1,
    "receptions": 1.6,
-   "rec_yds": 13.2,
+   "rec_yds": 13.4,
    "carries": 19.7,
-   "tds": 1.2
+   "tds": 1.3
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 3.2,
+   "rec_yds": 39.0,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 3.1,
+   "targets": 6.7,
+   "receptions": 4.5,
+   "rec_yds": 63.9,
+   "carries": 0.7,
+   "tds": 0.2
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 13.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 3.4,
+   "targets": 2.5,
+   "receptions": 2.1,
+   "rec_yds": 21.1,
+   "carries": 1.0,
+   "tds": 0.2
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 2.5,
+   "targets": 6.9,
+   "receptions": 4.3,
+   "rec_yds": 63.4,
+   "carries": 0.6,
+   "tds": 0.3
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.8,
+   "receptions": 2.2,
+   "rec_yds": 31.0,
+   "carries": 0.0,
+   "tds": 0.1
   }
  ]
 }

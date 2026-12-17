@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_MIA_GB",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-16T17:29-05:00",
+ "updated_at": "2026-12-17T14:30-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "MIA",
@@ -14,11 +14,11 @@
   "stadium": "Lambeau Field",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 38,
-  "wind_mph": 7,
-  "gust_mph": 12,
+  "temp_f": 40,
+  "wind_mph": 10,
+  "gust_mph": 22,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 2
  },
  "teams": {
   "MIA": {
@@ -41,24 +41,14 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Kyle McCord",
+   "player": "Kevin Coleman Jr.",
    "team": "MIA",
-   "position": "QB",
-   "rush_yds": 4.5,
-   "pass_yds": 233.7,
-   "pass_att": 39.1,
-   "carries": 1.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Jaylen Wright",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 9.6,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 11.6,
-   "carries": 2.9,
+   "position": "WR",
+   "rush_yds": 2.1,
+   "targets": 3.9,
+   "receptions": 2.0,
+   "rec_yds": 23.8,
+   "carries": 0.4,
    "tds": 0.1
   },
   {
@@ -73,15 +63,25 @@
    "tds": 0.1
   },
   {
-   "player": "Caleb Douglas",
+   "player": "Chris Bell",
    "team": "MIA",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 9.1,
-   "receptions": 5.4,
-   "rec_yds": 76.0,
-   "carries": 0.0,
-   "tds": 0.3
+   "rush_yds": 2.8,
+   "targets": 5.4,
+   "receptions": 3.0,
+   "rec_yds": 35.4,
+   "carries": 0.6,
+   "tds": 0.1
+  },
+  {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "position": "QB",
+   "rush_yds": 4.5,
+   "pass_yds": 233.7,
+   "pass_att": 39.1,
+   "carries": 1.1,
+   "tds": 0.0
   },
   {
    "player": "Ollie Gordon II",
@@ -95,28 +95,6 @@
    "tds": 0.3
   },
   {
-   "player": "Kevin Coleman Jr.",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 2.1,
-   "targets": 3.9,
-   "receptions": 2.0,
-   "rec_yds": 23.8,
-   "carries": 0.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Chris Bell",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 2.8,
-   "targets": 5.4,
-   "receptions": 3.0,
-   "rec_yds": 35.4,
-   "carries": 0.6,
-   "tds": 0.1
-  },
-  {
    "player": "Greg Dulcich",
    "team": "MIA",
    "position": "TE",
@@ -126,6 +104,50 @@
    "rec_yds": 34.9,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 9.1,
+   "receptions": 5.4,
+   "rec_yds": 76.0,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 9.6,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 11.6,
+   "carries": 2.9,
+   "tds": 0.1
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.0,
+   "receptions": 3.8,
+   "rec_yds": 60.9,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 7.2,
+   "receptions": 4.0,
+   "rec_yds": 62.9,
+   "carries": 0.0,
+   "tds": 0.4
   },
   {
    "player": "Kaleb Johnson",
@@ -161,6 +183,16 @@
    "tds": 0.8
   },
   {
+   "player": "Jordan Love",
+   "team": "GB",
+   "position": "QB",
+   "rush_yds": 2.9,
+   "pass_yds": 208.3,
+   "pass_att": 27.6,
+   "carries": 1.0,
+   "tds": 0.1
+  },
+  {
    "player": "MarShawn Lloyd",
    "team": "GB",
    "position": "RB",
@@ -181,38 +213,6 @@
    "rec_yds": 17.5,
    "carries": 1.4,
    "tds": 0.0
-  },
-  {
-   "player": "Christian Watson",
-   "team": "GB",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.0,
-   "receptions": 3.8,
-   "rec_yds": 60.9,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Jordan Love",
-   "team": "GB",
-   "position": "QB",
-   "rush_yds": 2.9,
-   "pass_yds": 208.3,
-   "pass_att": 27.6,
-   "carries": 1.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 7.2,
-   "receptions": 4.0,
-   "rec_yds": 62.9,
-   "carries": 0.0,
-   "tds": 0.4
   }
  ]
 }

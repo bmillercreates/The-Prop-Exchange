@@ -948,8 +948,8 @@
   "kickoff_et": "2026-12-19T17:00:00-05:00",
   "covered": false,
   "temp_f": 40,
-  "wind_mph": 4,
-  "gust_mph": 8,
+  "wind_mph": 6,
+  "gust_mph": 14,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -958,20 +958,20 @@
   "stadium": "Highmark Stadium",
   "kickoff_et": "2026-12-19T20:20:00-05:00",
   "covered": false,
-  "temp_f": 31,
-  "wind_mph": 11,
-  "gust_mph": 25,
+  "temp_f": 30,
+  "wind_mph": 13,
+  "gust_mph": 27,
   "precip_in": 0.0,
-  "precip_chance": 10
+  "precip_chance": 12
  },
  "2026_15_CIN_CAR": {
   "game_id": "2026_15_CIN_CAR",
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 53,
-  "wind_mph": 6,
-  "gust_mph": 9,
+  "temp_f": 52,
+  "wind_mph": 7,
+  "gust_mph": 10,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -980,11 +980,11 @@
   "stadium": "Lambeau Field",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 38,
-  "wind_mph": 7,
-  "gust_mph": 12,
+  "temp_f": 40,
+  "wind_mph": 10,
+  "gust_mph": 22,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 2
  },
  "2026_15_JAX_HOU": {
   "game_id": "2026_15_JAX_HOU",
@@ -997,9 +997,9 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 44,
-  "wind_mph": 12,
-  "gust_mph": 19,
+  "temp_f": 46,
+  "wind_mph": 11,
+  "gust_mph": 18,
   "precip_in": 0.0,
   "precip_chance": 2
  },
@@ -1008,20 +1008,20 @@
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 11,
-  "gust_mph": 26,
+  "temp_f": 43,
+  "wind_mph": 9,
+  "gust_mph": 20,
   "precip_in": 0.0,
-  "precip_chance": 8
+  "precip_chance": 4
  },
  "2026_15_NO_TB": {
   "game_id": "2026_15_NO_TB",
   "stadium": "Raymond James Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 62,
-  "wind_mph": 7,
-  "gust_mph": 7,
+  "temp_f": 63,
+  "wind_mph": 8,
+  "gust_mph": 9,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1031,8 +1031,8 @@
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
   "temp_f": 54,
-  "wind_mph": 6,
-  "gust_mph": 11,
+  "wind_mph": 9,
+  "gust_mph": 17,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1041,11 +1041,11 @@
   "stadium": "Northwest Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 48,
-  "wind_mph": 9,
-  "gust_mph": 22,
+  "temp_f": 46,
+  "wind_mph": 8,
+  "gust_mph": 15,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "2026_15_NYJ_ARI": {
   "game_id": "2026_15_NYJ_ARI",
@@ -1076,33 +1076,33 @@
   "stadium": "GEHA Field at Arrowhead Stadium",
   "kickoff_et": "2026-12-21T20:15:00-05:00",
   "covered": false,
-  "temp_f": 58,
-  "wind_mph": 23,
-  "gust_mph": 42,
+  "temp_f": 59,
+  "wind_mph": 24,
+  "gust_mph": 43,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "2026_16_HOU_PHI": {
   "game_id": "2026_16_HOU_PHI",
   "stadium": "Lincoln Financial Field",
   "kickoff_et": "2026-12-24T20:15:00-05:00",
   "covered": false,
-  "temp_f": 52,
-  "wind_mph": 18,
-  "gust_mph": 32,
-  "precip_in": 0.0,
-  "precip_chance": 39
+  "temp_f": 67,
+  "wind_mph": 24,
+  "gust_mph": 59,
+  "precip_in": 0.04,
+  "precip_chance": 45
  },
  "2026_16_GB_CHI": {
   "game_id": "2026_16_GB_CHI",
   "stadium": "Soldier Field",
   "kickoff_et": "2026-12-25T13:00:00-05:00",
   "covered": false,
-  "temp_f": 24,
-  "wind_mph": 16,
-  "gust_mph": 35,
+  "temp_f": 31,
+  "wind_mph": 18,
+  "gust_mph": 39,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "2026_16_BUF_DEN": {
   "game_id": "2026_16_BUF_DEN",
@@ -1110,8 +1110,8 @@
   "kickoff_et": "2026-12-25T16:30:00-05:00",
   "covered": false,
   "temp_f": 38,
-  "wind_mph": 4,
-  "gust_mph": 5,
+  "wind_mph": 10,
+  "gust_mph": 27,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1120,11 +1120,11 @@
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-25T20:15:00-05:00",
   "covered": false,
-  "temp_f": 40,
-  "wind_mph": 5,
-  "gust_mph": 11,
-  "precip_in": 0.05,
-  "precip_chance": 48
+  "temp_f": 37,
+  "wind_mph": 1,
+  "gust_mph": 10,
+  "precip_in": 0.18,
+  "precip_chance": 41
  },
  "2026_16_TB_ATL": {
   "game_id": "2026_16_TB_ATL",
@@ -1137,11 +1137,11 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 43,
-  "wind_mph": 12,
-  "gust_mph": 20,
+  "temp_f": 42,
+  "wind_mph": 7,
+  "gust_mph": 12,
   "precip_in": 0.0,
-  "precip_chance": 6
+  "precip_chance": 10
  },
  "2026_16_CIN_IND": {
   "game_id": "2026_16_CIN_IND",
@@ -1154,11 +1154,11 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 73,
-  "wind_mph": 11,
-  "gust_mph": 15,
+  "temp_f": 80,
+  "wind_mph": 20,
+  "gust_mph": 28,
   "precip_in": 0.01,
-  "precip_chance": 37
+  "precip_chance": 23
  },
  "2026_16_WAS_MIN": {
   "game_id": "2026_16_WAS_MIN",
@@ -1177,22 +1177,22 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 41,
-  "wind_mph": 10,
-  "gust_mph": 14,
+  "temp_f": 42,
+  "wind_mph": 8,
+  "gust_mph": 13,
   "precip_in": 0.0,
-  "precip_chance": 6
+  "precip_chance": 7
  },
  "2026_16_CAR_PIT": {
   "game_id": "2026_16_CAR_PIT",
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 34,
-  "wind_mph": 6,
-  "gust_mph": 10,
+  "temp_f": 37,
+  "wind_mph": 5,
+  "gust_mph": 9,
   "precip_in": 0.0,
-  "precip_chance": 3
+  "precip_chance": 4
  },
  "2026_16_TEN_LV": {
   "game_id": "2026_16_TEN_LV",
@@ -1205,11 +1205,11 @@
   "stadium": "GEHA Field at Arrowhead Stadium",
   "kickoff_et": "2026-12-27T16:25:00-05:00",
   "covered": false,
-  "temp_f": 31,
-  "wind_mph": 12,
-  "gust_mph": 27,
-  "precip_in": 0.01,
-  "precip_chance": 5
+  "temp_f": 43,
+  "wind_mph": 4,
+  "gust_mph": 6,
+  "precip_in": 0.0,
+  "precip_chance": 1
  },
  "2026_16_JAX_DAL": {
   "game_id": "2026_16_JAX_DAL",
