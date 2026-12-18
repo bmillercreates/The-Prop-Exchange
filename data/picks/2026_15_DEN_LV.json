@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_DEN_LV",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-17T14:30-05:00",
+ "updated_at": "2026-12-18T14:28-05:00",
  "kickoff": "2026-12-20T16:25",
  "weekday": "Sunday",
  "away": "DEN",
@@ -36,6 +36,93 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.4,
+   "receptions": 2.2,
+   "rec_yds": 28.0,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Troy Franklin",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 1.5,
+   "receptions": 0.9,
+   "rec_yds": 12.5,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "position": "QB",
+   "rush_yds": 12.7,
+   "pass_yds": 198.6,
+   "pass_att": 29.0,
+   "carries": 3.3,
+   "tds": 0.1
+  },
+  {
+   "player": "Marvin Mims Jr.",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 1.9,
+   "targets": 1.2,
+   "receptions": 0.7,
+   "rec_yds": 10.4,
+   "carries": 0.5,
+   "tds": 0.1
+  },
+  {
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.1,
+   "targets": 4.4,
+   "receptions": 3.0,
+   "rec_yds": 46.6,
+   "carries": 0.0,
+   "tds": 0.7
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 4.3,
+   "receptions": 2.6,
+   "rec_yds": 35.7,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Adam Trautman",
+   "team": "DEN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.2,
+   "rec_yds": 11.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "position": "RB",
+   "rush_yds": 11.6,
+   "targets": 4.5,
+   "receptions": 3.5,
+   "rec_yds": 29.6,
+   "carries": 2.4,
+   "tds": 0.1
+  },
+  {
    "player": "Evan Engram",
    "team": "DEN",
    "position": "TE",
@@ -53,96 +140,31 @@
    "rush_yds": 50.8,
    "targets": 2.2,
    "receptions": 1.7,
-   "rec_yds": 12.3,
+   "rec_yds": 12.2,
    "carries": 10.7,
    "tds": 0.7
   },
   {
-   "player": "Bo Nix",
-   "team": "DEN",
-   "position": "QB",
-   "rush_yds": 12.6,
-   "pass_yds": 198.8,
-   "pass_att": 29.0,
-   "carries": 3.3,
-   "tds": 0.1
-  },
-  {
-   "player": "Adam Trautman",
-   "team": "DEN",
+   "player": "Michael Mayer",
+   "team": "LV",
    "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.6,
-   "receptions": 1.2,
-   "rec_yds": 11.2,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.4,
-   "receptions": 2.2,
-   "rec_yds": 28.0,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Pat Bryant",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.1,
-   "targets": 4.4,
-   "receptions": 3.0,
-   "rec_yds": 46.6,
-   "carries": 0.0,
-   "tds": 0.7
-  },
-  {
-   "player": "RJ Harvey",
-   "team": "DEN",
-   "position": "RB",
-   "rush_yds": 11.6,
-   "targets": 4.5,
-   "receptions": 3.5,
-   "rec_yds": 29.6,
-   "carries": 2.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Troy Franklin",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 1.5,
-   "receptions": 0.9,
-   "rec_yds": 12.5,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Jaylen Waddle",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 4.3,
-   "receptions": 2.6,
-   "rec_yds": 35.7,
+   "rush_yds": 0.2,
+   "targets": 4.7,
+   "receptions": 3.8,
+   "rec_yds": 40.8,
    "carries": 0.2,
-   "tds": 0.2
+   "tds": 0.1
   },
   {
-   "player": "Marvin Mims Jr.",
-   "team": "DEN",
+   "player": "Jalen Nailor",
+   "team": "LV",
    "position": "WR",
-   "rush_yds": 1.9,
-   "targets": 1.2,
-   "receptions": 0.7,
-   "rec_yds": 10.4,
-   "carries": 0.5,
-   "tds": 0.1
+   "rush_yds": 0.0,
+   "targets": 3.8,
+   "receptions": 1.8,
+   "rec_yds": 18.7,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Mike Washington Jr.",
@@ -156,13 +178,14 @@
    "tds": 0.2
   },
   {
-   "player": "Fernando Mendoza",
+   "player": "Jack Bech",
    "team": "LV",
-   "position": "QB",
-   "rush_yds": 11.2,
-   "pass_yds": 257.4,
-   "pass_att": 37.0,
-   "carries": 2.6,
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.0,
+   "receptions": 2.5,
+   "rec_yds": 28.8,
+   "carries": 0.0,
    "tds": 0.1
   },
   {
@@ -177,36 +200,13 @@
    "tds": 0.1
   },
   {
-   "player": "Ashton Jeanty",
+   "player": "Fernando Mendoza",
    "team": "LV",
-   "position": "RB",
-   "rush_yds": 33.4,
-   "targets": 6.2,
-   "receptions": 4.8,
-   "rec_yds": 51.2,
-   "carries": 9.1,
-   "tds": 0.5
-  },
-  {
-   "player": "Brock Bowers",
-   "team": "LV",
-   "position": "TE",
-   "rush_yds": 0.2,
-   "targets": 5.6,
-   "receptions": 4.1,
-   "rec_yds": 55.7,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Jack Bech",
-   "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.0,
-   "receptions": 2.5,
-   "rec_yds": 28.8,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 11.2,
+   "pass_yds": 257.2,
+   "pass_att": 37.0,
+   "carries": 2.6,
    "tds": 0.1
   },
   {
@@ -221,26 +221,26 @@
    "tds": 0.2
   },
   {
-   "player": "Michael Mayer",
+   "player": "Brock Bowers",
    "team": "LV",
    "position": "TE",
    "rush_yds": 0.2,
-   "targets": 4.7,
-   "receptions": 3.8,
-   "rec_yds": 40.9,
-   "carries": 0.2,
+   "targets": 5.6,
+   "receptions": 4.1,
+   "rec_yds": 55.6,
+   "carries": 0.1,
    "tds": 0.1
   },
   {
-   "player": "Jalen Nailor",
+   "player": "Ashton Jeanty",
    "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.8,
-   "receptions": 1.8,
-   "rec_yds": 18.7,
-   "carries": 0.0,
-   "tds": 0.2
+   "position": "RB",
+   "rush_yds": 33.4,
+   "targets": 6.2,
+   "receptions": 4.8,
+   "rec_yds": 51.0,
+   "carries": 9.1,
+   "tds": 0.5
   }
  ]
 }

@@ -1,24 +1,4 @@
 {
- "2026_15_SF_LAC": [
-  {
-   "type": "Revenge",
-   "player": "Keenan Allen",
-   "team": "SF",
-   "text": "Keenan Allen (SF WR) faces the Chargers, the team he played for from 2016 to 2025."
-  },
-  {
-   "type": "Milestone",
-   "player": "Brock Purdy",
-   "team": "SF",
-   "text": "Brock Purdy needs 1 more passing TD to reach 30 for the season (has 29)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Quentin Johnston",
-   "team": "LAC",
-   "text": "Quentin Johnston needs 48 more receiving yards to reach 500 for the season (has 452)."
-  }
- ],
  "2026_15_SEA_PHI": [
   {
    "type": "Milestone",
@@ -189,6 +169,12 @@
    "player": "Emeka Egbuka",
    "team": "TB",
    "text": "Emeka Egbuka needs 34 more receiving yards to reach 500 for the season (has 466)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "text": "Emeka Egbuka needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_15_IND_TEN": [
@@ -244,15 +230,15 @@
   },
   {
    "type": "Milestone",
-   "player": "Drake London",
-   "team": "ATL",
-   "text": "Drake London needs 3 more catches to reach 75 for the season (has 72)."
-  },
-  {
-   "type": "Milestone",
    "player": "Antonio Williams",
    "team": "WAS",
    "text": "Antonio Williams needs 20 more receiving yards to reach 500 for the season (has 480)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Drake London",
+   "team": "ATL",
+   "text": "Drake London needs 3 more catches to reach 75 for the season (has 72)."
   }
  ],
  "2026_15_NYJ_ARI": [
