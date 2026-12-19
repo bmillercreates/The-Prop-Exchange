@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_CIN_CAR",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-18T14:28-05:00",
+ "updated_at": "2026-12-19T13:59-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "CIN",
@@ -15,8 +15,8 @@
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
   "temp_f": 51,
-  "wind_mph": 7,
-  "gust_mph": 11,
+  "wind_mph": 10,
+  "gust_mph": 18,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -41,26 +41,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Tee Higgins",
+   "player": "Mike Gesicki",
    "team": "CIN",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 6.1,
-   "receptions": 4.5,
-   "rec_yds": 68.8,
+   "targets": 3.0,
+   "receptions": 2.1,
+   "rec_yds": 26.3,
    "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Mitchell Tinsley",
-   "team": "CIN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.4,
-   "receptions": 0.9,
-   "rec_yds": 11.4,
-   "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.2
   },
   {
    "player": "Samaje Perine",
@@ -74,36 +63,13 @@
    "tds": 0.5
   },
   {
-   "player": "Chase Brown",
+   "player": "Joe Burrow",
    "team": "CIN",
-   "position": "RB",
-   "rush_yds": 50.6,
-   "targets": 4.9,
-   "receptions": 4.3,
-   "rec_yds": 25.5,
-   "carries": 11.9,
-   "tds": 0.5
-  },
-  {
-   "player": "Drew Sample",
-   "team": "CIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.3,
-   "rec_yds": 11.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Mike Gesicki",
-   "team": "CIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.0,
-   "receptions": 2.1,
-   "rec_yds": 26.3,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 13.4,
+   "pass_yds": 300.7,
+   "pass_att": 36.7,
+   "carries": 3.4,
    "tds": 0.2
   },
   {
@@ -116,6 +82,28 @@
    "rec_yds": 29.7,
    "carries": 0.0,
    "tds": 0.2
+  },
+  {
+   "player": "Colbie Young",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 11.0,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.1,
+   "receptions": 4.5,
+   "rec_yds": 68.8,
+   "carries": 0.0,
+   "tds": 0.4
   },
   {
    "player": "Ja'Marr Chase",
@@ -140,17 +128,6 @@
    "tds": 0.2
   },
   {
-   "player": "Colbie Young",
-   "team": "CIN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.4,
-   "receptions": 0.9,
-   "rec_yds": 11.0,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
    "player": "Dohnte Meyers",
    "team": "CIN",
    "position": "WR",
@@ -162,36 +139,48 @@
    "tds": 0.0
   },
   {
-   "player": "Joe Burrow",
+   "player": "Mitchell Tinsley",
    "team": "CIN",
-   "position": "QB",
-   "rush_yds": 13.4,
-   "pass_yds": 300.7,
-   "pass_att": 36.7,
-   "carries": 3.4,
-   "tds": 0.2
-  },
-  {
-   "player": "Chuba Hubbard",
-   "team": "CAR",
-   "position": "RB",
-   "rush_yds": 83.9,
-   "targets": 4.3,
-   "receptions": 3.5,
-   "rec_yds": 26.6,
-   "carries": 18.6,
-   "tds": 1.3
-  },
-  {
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 8.9,
-   "receptions": 5.5,
-   "rec_yds": 72.2,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 11.4,
    "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Drew Sample",
+   "team": "CIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.3,
+   "rec_yds": 11.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "position": "RB",
+   "rush_yds": 50.6,
+   "targets": 4.9,
+   "receptions": 4.3,
+   "rec_yds": 25.5,
+   "carries": 11.9,
    "tds": 0.5
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 7.9,
+   "receptions": 4.7,
+   "rec_yds": 62.5,
+   "carries": 0.1,
+   "tds": 0.2
   },
   {
    "player": "Mitchell Evans",
@@ -216,15 +205,26 @@
    "tds": 0.1
   },
   {
-   "player": "Jalen Coker",
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "position": "RB",
+   "rush_yds": 83.9,
+   "targets": 4.3,
+   "receptions": 3.5,
+   "rec_yds": 26.6,
+   "carries": 18.6,
+   "tds": 1.3
+  },
+  {
+   "player": "Tetairoa McMillan",
    "team": "CAR",
    "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 7.9,
-   "receptions": 4.7,
-   "rec_yds": 62.5,
-   "carries": 0.1,
-   "tds": 0.2
+   "rush_yds": 0.0,
+   "targets": 8.9,
+   "receptions": 5.5,
+   "rec_yds": 72.2,
+   "carries": 0.0,
+   "tds": 0.5
   },
   {
    "player": "Bryce Young",

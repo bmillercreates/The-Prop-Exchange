@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_DAL_LA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-18T14:28-05:00",
+ "updated_at": "2026-12-19T13:59-05:00",
  "kickoff": "2026-12-20T16:25",
  "weekday": "Sunday",
  "away": "DAL",
@@ -38,6 +38,17 @@
  "etfs": [],
  "projections": [
   {
+   "player": "KaVontae Turpin",
+   "team": "DAL",
+   "position": "WR",
+   "rush_yds": 5.1,
+   "targets": 1.6,
+   "receptions": 0.8,
+   "rec_yds": 10.5,
+   "carries": 0.7,
+   "tds": 0.1
+  },
+  {
    "player": "George Pickens",
    "team": "DAL",
    "position": "WR",
@@ -47,17 +58,6 @@
    "rec_yds": 60.4,
    "carries": 0.1,
    "tds": 0.3
-  },
-  {
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "position": "TE",
-   "rush_yds": 0.3,
-   "targets": 2.6,
-   "receptions": 1.8,
-   "rec_yds": 15.5,
-   "carries": 0.2,
-   "tds": 0.1
   },
   {
    "player": "Ryan Flournoy",
@@ -82,25 +82,14 @@
    "tds": 0.5
   },
   {
-   "player": "Javonte Williams",
+   "player": "Brevyn Spann-Ford",
    "team": "DAL",
-   "position": "RB",
-   "rush_yds": 43.3,
-   "targets": 3.0,
-   "receptions": 2.6,
-   "rec_yds": 19.2,
-   "carries": 13.2,
-   "tds": 0.9
-  },
-  {
-   "player": "KaVontae Turpin",
-   "team": "DAL",
-   "position": "WR",
-   "rush_yds": 5.1,
-   "targets": 1.6,
-   "receptions": 0.8,
-   "rec_yds": 10.5,
-   "carries": 0.7,
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 2.6,
+   "receptions": 1.8,
+   "rec_yds": 15.5,
+   "carries": 0.2,
    "tds": 0.1
   },
   {
@@ -114,48 +103,15 @@
    "tds": 0.1
   },
   {
-   "player": "Tyler Higbee",
-   "team": "LA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.8,
-   "receptions": 3.0,
-   "rec_yds": 29.2,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "CJ Daniels",
-   "team": "LA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.2,
-   "rec_yds": 17.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Konata Mumpfield",
-   "team": "LA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.5,
-   "receptions": 2.8,
-   "rec_yds": 43.5,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Tutu Atwell",
-   "team": "LA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 1.8,
-   "rec_yds": 27.6,
-   "carries": 0.0,
-   "tds": 0.0
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "position": "RB",
+   "rush_yds": 43.3,
+   "targets": 3.0,
+   "receptions": 2.6,
+   "rec_yds": 19.2,
+   "carries": 13.2,
+   "tds": 0.9
   },
   {
    "player": "Blake Corum",
@@ -169,25 +125,14 @@
    "tds": 0.8
   },
   {
-   "player": "Kyren Williams",
-   "team": "LA",
-   "position": "RB",
-   "rush_yds": 61.7,
-   "targets": 3.5,
-   "receptions": 2.5,
-   "rec_yds": 19.6,
-   "carries": 12.0,
-   "tds": 0.7
-  },
-  {
-   "player": "Xavier Smith",
+   "player": "CJ Daniels",
    "team": "LA",
    "position": "WR",
-   "rush_yds": 3.1,
-   "targets": 1.4,
-   "receptions": 0.9,
-   "rec_yds": 13.0,
-   "carries": 0.5,
+   "rush_yds": 0.0,
+   "targets": 2.0,
+   "receptions": 1.2,
+   "rec_yds": 17.6,
+   "carries": 0.0,
    "tds": 0.2
   },
   {
@@ -213,6 +158,17 @@
    "tds": 0.2
   },
   {
+   "player": "Tutu Atwell",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 1.8,
+   "rec_yds": 27.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
    "player": "Matthew Stafford",
    "team": "LA",
    "position": "QB",
@@ -221,6 +177,50 @@
    "pass_att": 27.4,
    "carries": 1.7,
    "tds": 0.1
+  },
+  {
+   "player": "Xavier Smith",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 3.1,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 13.0,
+   "carries": 0.5,
+   "tds": 0.2
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.8,
+   "receptions": 3.0,
+   "rec_yds": 29.2,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 61.7,
+   "targets": 3.5,
+   "receptions": 2.5,
+   "rec_yds": 19.6,
+   "carries": 12.0,
+   "tds": 0.7
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.5,
+   "receptions": 2.8,
+   "rec_yds": 43.5,
+   "carries": 0.0,
+   "tds": 0.0
   }
  ]
 }

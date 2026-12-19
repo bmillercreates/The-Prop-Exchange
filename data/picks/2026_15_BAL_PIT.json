@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_BAL_PIT",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-18T14:28-05:00",
+ "updated_at": "2026-12-19T13:59-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "BAL",
@@ -14,11 +14,11 @@
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 43,
-  "wind_mph": 11,
-  "gust_mph": 25,
+  "temp_f": 42,
+  "wind_mph": 9,
+  "gust_mph": 22,
   "precip_in": 0.0,
-  "precip_chance": 0
+  "precip_chance": 4
  },
  "teams": {
   "BAL": {
@@ -41,46 +41,24 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Zay Flowers",
+   "player": "Derrick Henry",
    "team": "BAL",
-   "position": "WR",
-   "rush_yds": 3.1,
-   "targets": 7.7,
-   "receptions": 5.3,
-   "rec_yds": 75.5,
-   "carries": 0.7,
-   "tds": 0.2
-  },
-  {
-   "player": "Devontez Walker",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 1.2,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 16.4,
-   "carries": 0.3,
-   "tds": 0.0
+   "position": "RB",
+   "rush_yds": 47.3,
+   "targets": 2.4,
+   "receptions": 2.0,
+   "rec_yds": 13.6,
+   "carries": 14.4,
+   "tds": 0.8
   },
   {
    "player": "Rashod Bateman",
    "team": "BAL",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 3.0,
-   "receptions": 1.9,
-   "rec_yds": 26.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Josh Cuevas",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.5,
-   "rec_yds": 15.4,
+   "targets": 3.1,
+   "receptions": 2.0,
+   "rec_yds": 28.0,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -88,12 +66,67 @@
    "player": "Justice Hill",
    "team": "BAL",
    "position": "RB",
-   "rush_yds": 22.5,
-   "targets": 3.9,
-   "receptions": 3.2,
-   "rec_yds": 23.8,
+   "rush_yds": 22.8,
+   "targets": 4.1,
+   "receptions": 3.4,
+   "rec_yds": 25.2,
    "carries": 4.2,
    "tds": 0.3
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.8,
+   "receptions": 2.3,
+   "rec_yds": 31.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Josh Cuevas",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.3,
+   "receptions": 1.6,
+   "rec_yds": 16.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.2,
+   "targets": 3.9,
+   "receptions": 2.7,
+   "rec_yds": 22.7,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Matthew Hibner",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.6,
+   "rec_yds": 18.0,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 3.1,
+   "targets": 8.1,
+   "receptions": 5.7,
+   "rec_yds": 79.9,
+   "carries": 0.7,
+   "tds": 0.2
   },
   {
    "player": "Jacoby Brissett",
@@ -102,60 +135,6 @@
    "rush_yds": 5.9,
    "pass_yds": 243.5,
    "pass_att": 31.1,
-   "carries": 2.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Ja'Kobi Lane",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.6,
-   "receptions": 2.2,
-   "rec_yds": 29.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Matthew Hibner",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.5,
-   "rec_yds": 17.0,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.2,
-   "targets": 3.7,
-   "receptions": 2.5,
-   "rec_yds": 21.5,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "position": "RB",
-   "rush_yds": 46.7,
-   "targets": 2.2,
-   "receptions": 1.9,
-   "rec_yds": 12.9,
-   "carries": 14.2,
-   "tds": 0.8
-  },
-  {
-   "player": "Mason Rudolph",
-   "team": "PIT",
-   "position": "QB",
-   "rush_yds": 8.1,
-   "pass_yds": 241.5,
-   "pass_att": 30.1,
    "carries": 2.1,
    "tds": 0.0
   },
@@ -171,24 +150,13 @@
    "tds": 0.6
   },
   {
-   "player": "Jaylen Warren",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 64.8,
-   "targets": 4.1,
-   "receptions": 2.9,
-   "rec_yds": 20.9,
-   "carries": 14.7,
-   "tds": 0.2
-  },
-  {
-   "player": "Roman Wilson",
+   "player": "Michael Pittman",
    "team": "PIT",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.2,
-   "rec_yds": 19.4,
+   "targets": 2.3,
+   "receptions": 1.5,
+   "rec_yds": 20.0,
    "carries": 0.0,
    "tds": 0.0
   },
@@ -204,15 +172,36 @@
    "tds": 0.1
   },
   {
-   "player": "Max Hurleman",
+   "player": "Jaylen Warren",
    "team": "PIT",
-   "position": "WR",
+   "position": "RB",
+   "rush_yds": 64.8,
+   "targets": 4.1,
+   "receptions": 2.9,
+   "rec_yds": 20.9,
+   "carries": 14.7,
+   "tds": 0.2
+  },
+  {
+   "player": "Darnell Washington",
+   "team": "PIT",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 1.2,
-   "receptions": 0.8,
-   "rec_yds": 12.3,
+   "targets": 2.4,
+   "receptions": 1.7,
+   "rec_yds": 21.2,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Mason Rudolph",
+   "team": "PIT",
+   "position": "QB",
+   "rush_yds": 8.1,
+   "pass_yds": 241.5,
+   "pass_att": 30.1,
+   "carries": 2.1,
+   "tds": 0.0
   },
   {
    "player": "Germie Bernard",
@@ -226,26 +215,26 @@
    "tds": 0.2
   },
   {
-   "player": "Michael Pittman",
+   "player": "Max Hurleman",
    "team": "PIT",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.5,
-   "rec_yds": 20.0,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Darnell Washington",
-   "team": "PIT",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.4,
-   "receptions": 1.7,
-   "rec_yds": 21.2,
+   "targets": 1.2,
+   "receptions": 0.8,
+   "rec_yds": 12.3,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Roman Wilson",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.0,
+   "receptions": 1.2,
+   "rec_yds": 19.4,
+   "carries": 0.0,
+   "tds": 0.0
   },
   {
    "player": "Rico Dowdle",

@@ -1,24 +1,24 @@
 {
  "game_id": "2026_15_CHI_BUF",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-18T14:28-05:00",
+ "updated_at": "2026-12-19T13:59-05:00",
  "kickoff": "2026-12-19T20:20",
  "weekday": "Saturday",
  "away": "CHI",
  "home": "BUF",
  "stadium": "Highmark Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-19T13:59-05:00",
  "weather": {
   "game_id": "2026_15_CHI_BUF",
   "stadium": "Highmark Stadium",
   "kickoff_et": "2026-12-19T20:20:00-05:00",
   "covered": false,
-  "temp_f": 28,
-  "wind_mph": 12,
-  "gust_mph": 29,
+  "temp_f": 30,
+  "wind_mph": 11,
+  "gust_mph": 26,
   "precip_in": 0.0,
-  "precip_chance": 15
+  "precip_chance": 10
  },
  "teams": {
   "CHI": {
@@ -36,8 +36,105 @@
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Over",
+   "line": 1.5,
+   "title": "Ty Johnson Over 1.5 rushing yards",
+   "price": 109,
+   "book": "draftkings",
+   "model_prob": 0.5691,
+   "fair_prob": 0.4529,
+   "prob_edge": 0.1162,
+   "edge": 0.1894,
+   "projection": 3.42,
+   "flags": [],
+   "why": [
+    "Model projects 3 yards vs. a line of 1.5 (78% chance to go over on its own).",
+    "Handles 3% of the Bills' carries (about 1 expected).",
+    "The Bills are 3-point favorites, so expect a lot of running late."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 47.5,
+   "title": "D'Andre Swift Under 47.5 rushing yards",
+   "price": -115,
+   "book": "draftkings",
+   "model_prob": 0.5867,
+   "fair_prob": 0.5063,
+   "prob_edge": 0.0803,
+   "edge": 0.0968,
+   "projection": 36.34,
+   "flags": [],
+   "why": [
+    "Model projects 36 yards vs. a line of 47.5 (74% chance to go under on its own).",
+    "Handles 40% of the Bears' carries (about 10 expected).",
+    "The Bills defense allows 10% fewer rushing yards to RBs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 1.5,
+   "title": "Keon Coleman Over 1.5 receptions",
+   "price": -104,
+   "book": "draftkings",
+   "model_prob": 0.5207,
+   "fair_prob": 0.4812,
+   "prob_edge": 0.0394,
+   "edge": 0.0214,
+   "projection": 2.24,
+   "flags": [],
+   "why": [
+    "Model projects 2 catches vs. a line of 1.5 (59% chance to go over on its own).",
+    "Earns 12% of the Bills' targets and 24% of their air yards, on 66% of snaps."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 3.5,
+   "title": "Kalif Raymond Over 3.5 receptions",
+   "price": 134,
+   "book": "fanduel",
+   "model_prob": 0.4492,
+   "fair_prob": 0.3993,
+   "prob_edge": 0.0499,
+   "edge": 0.0511,
+   "projection": 4.09,
+   "flags": [],
+   "why": [
+    "Model projects 4 catches vs. a line of 3.5 (54% chance to go over on its own).",
+    "Earns 18% of the Bears' targets and 12% of their air yards, on 58% of snaps.",
+    "With Colston Loveland out, there's more work to go around."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
   {
@@ -62,61 +159,6 @@
    "tds": 0.2
   },
   {
-   "player": "Zavion Thomas",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 2.5,
-   "receptions": 1.6,
-   "rec_yds": 20.4,
-   "carries": 0.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Salvon Ahmed",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 13.9,
-   "targets": 0.7,
-   "receptions": 0.6,
-   "rec_yds": 4.6,
-   "carries": 3.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Sam Roush",
-   "team": "CHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.7,
-   "rec_yds": 19.9,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Kyle Monangai",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 34.3,
-   "targets": 1.8,
-   "receptions": 1.5,
-   "rec_yds": 11.5,
-   "carries": 8.6,
-   "tds": 0.6
-  },
-  {
-   "player": "Rome Odunze",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.7,
-   "receptions": 4.9,
-   "rec_yds": 76.4,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
    "player": "Kalif Raymond",
    "team": "CHI",
    "position": "WR",
@@ -139,26 +181,59 @@
    "tds": 1.1
   },
   {
-   "player": "Khalil Shakir",
-   "team": "BUF",
-   "position": "WR",
-   "rush_yds": 3.1,
-   "targets": 6.7,
-   "receptions": 4.5,
-   "rec_yds": 63.9,
-   "carries": 0.7,
-   "tds": 0.2
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 34.3,
+   "targets": 1.8,
+   "receptions": 1.5,
+   "rec_yds": 11.5,
+   "carries": 8.6,
+   "tds": 0.6
   },
   {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 20.4,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Salvon Ahmed",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 13.9,
+   "targets": 0.7,
+   "receptions": 0.6,
+   "rec_yds": 4.6,
+   "carries": 3.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.7,
+   "receptions": 4.9,
+   "rec_yds": 76.4,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.6,
-   "receptions": 3.2,
-   "rec_yds": 38.9,
+   "targets": 2.3,
+   "receptions": 1.7,
+   "rec_yds": 19.9,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.0
   },
   {
    "player": "James Cook",
@@ -183,25 +258,14 @@
    "tds": 0.1
   },
   {
-   "player": "Dawson Knox",
+   "player": "Khalil Shakir",
    "team": "BUF",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 2.5,
-   "receptions": 1.6,
-   "rec_yds": 13.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Ty Johnson",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 3.4,
-   "targets": 2.5,
-   "receptions": 2.1,
-   "rec_yds": 21.0,
-   "carries": 1.0,
+   "position": "WR",
+   "rush_yds": 3.1,
+   "targets": 6.7,
+   "receptions": 4.5,
+   "rec_yds": 63.9,
+   "carries": 0.7,
    "tds": 0.2
   },
   {
@@ -215,6 +279,17 @@
    "tds": 0.3
   },
   {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "position": "RB",
+   "rush_yds": 3.4,
+   "targets": 2.5,
+   "receptions": 2.1,
+   "rec_yds": 21.0,
+   "carries": 1.0,
+   "tds": 0.2
+  },
+  {
    "player": "DJ Moore",
    "team": "BUF",
    "position": "WR",
@@ -224,6 +299,28 @@
    "rec_yds": 63.3,
    "carries": 0.6,
    "tds": 0.3
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.5,
+   "receptions": 1.6,
+   "rec_yds": 13.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 3.2,
+   "rec_yds": 38.9,
+   "carries": 0.0,
+   "tds": 0.2
   }
  ]
 }
