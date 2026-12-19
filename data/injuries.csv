@@ -24,6 +24,7 @@ ARI,Josh Johnson,QB,Active,Cardinals head coach Mike LaFleur said Monday that Ke
 ARI,Zachary Carter,DT,Active,"The Cardinals activated Carter (knee) from injured reserve Wednesday, Tyler Drak",espn
 ARI,Budda Baker,S,Active,Baker logged 11 tackles (five solo) during the Cardinals' 27-17 loss to the Comm,espn
 ARI,Ke'Shawn Williams,WR,Active,The Cardinals signed Williams on Tuesday.,espn
+ATL,Brian Robinson Jr.,RB,Injured Reserve,Hamstring,espn
 ATL,Billy Bowman Jr.,CB,Out,Hamstring,espn
 ATL,LaCale London,DE,Questionable,Hip,espn
 ATL,DeMarcco Hellams,S,Questionable,Foot,espn
@@ -35,7 +36,6 @@ ATL,Zach Harrison,DE,Active,"",espn
 ATL,Sydney Brown,S,Active,"",espn
 ATL,Brandon Dorlus,DT,Active,"",espn
 ATL,Gervon Dexter Sr.,DT,Active,"",espn
-ATL,Brian Robinson Jr.,RB,Injured Reserve,Hamstring,espn
 ATL,Kyle Pitts Sr.,TE,Active,"Pitts (foot) doesn't have a designation for Sunday's game at Washington, Marc Ra",espn
 ATL,Josh Woods,LB,Questionable,Back,espn
 ATL,Cameron Williams,OT,Active,Williams (illness) was not listed on the Falcons' official injury report Wednesd,espn
@@ -174,6 +174,7 @@ CIN,Tahj Brooks,RB,Active,Brooks finished with 18 yards from five carries in Sun
 CIN,Dalton Risner,G,Active,"Risner (knee) was a full participant at the Bengals' practice Wednesday, Zac Jac",espn
 CIN,Boye Mafe,DE,Active,Mafe registered a pair of sacks among his three tackles in Sunday's 19-9 win ove,espn
 CIN,Bryan Cook,S,Active,Cook finished Sunday's 19-9 win over New Orleans with five tackles (three solo) ,espn
+CLE,Denzel Boston,WR,Questionable,Quadriceps,espn
 CLE,Mike Hall Jr.,DT,Out,Concussion,espn
 CLE,Harold Fannin Jr.,TE,Active,Fannin (groin) was a full participant in Friday's practice and doesn't have an i,espn
 CLE,Elgton Jenkins,C,Active,"",espn
@@ -181,7 +182,6 @@ CLE,Tytus Howard,OT,Active,"",espn
 CLE,Maliek Collins,DT,Active,"",espn
 CLE,Dylan Sampson,RB,Active,With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giant,espn
 CLE,Raheim Sanders,RB,Active,With Quinshon Judkins (concussion) ruled out for Sunday's game against the Giant,espn
-CLE,Denzel Boston,WR,Questionable,Concussion,espn
 CLE,Quinshon Judkins,RB,Out,Concussion,espn
 CLE,Jared Verse,DE,Active,"",espn
 CLE,Isaiah McGuire,DE,Active,"",espn
@@ -254,7 +254,7 @@ DET,Giovanni Manu,OT,Out,Knee,espn
 DET,Ennis Rakestraw Jr.,CB,Questionable,Shoulder,espn
 DET,Tyler Lacy,DT,Out,Shoulder,espn
 DET,Thomas Harper,S,Injured Reserve,Ankle,espn
-DET,DeAndre Carter,WR,Questionable,Abdomen,espn
+DET,DeAndre Carter,WR,Out,Abdomen,espn
 DET,Jabari Small,RB,Active,The Lions are expected to elevate Small from the practice squad to the active ro,espn
 DET,Jacob Saylors,RB,Active,With Sione Vaki (concussion) and Isiah Pacheco (ankle) ruled out for Sunday nigh,espn
 DET,Sione Vaki,RB,Out,Concussion,espn
@@ -374,10 +374,11 @@ JAX,Albert Regis,DT,Active,"",espn
 JAX,Josh Cameron,WR,Active,Cameron brought in five of six targets for 49 yards in the Jaguars' 27-9 win ove,espn
 JAX,J.K. Dobbins,RB,Active,Dobbins rushed nine times for 47 yards and a touchdown in the Jaguars' 27-9 win ,espn
 JAX,Caleb Ransaw,S,Active,Ransaw (concussion) wasn't listed on Saturday's injury report and has no designa,espn
+KC,Patrick Mahomes,QB,Active,"Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) ""will be able t",espn
+KC,Bryson Eason,DT,Questionable,Illness,espn
 KC,Jaylon Moore,OT,Questionable,Ankle,espn
-KC,Jaydn Ott,RB,Questionable,Illness,espn
+KC,Jaydn Ott,RB,Active,"Ott (illness) did not participate in Friday's practice, Matt Derrick of ChiefsDi",espn
 KC,Jeffrey Bassa,LB,Questionable,Ankle,espn
-KC,Patrick Mahomes,QB,Active,Mahomes (knee/hamstring) was listed as a full participant in Thursday's practice,espn
 KC,Melvin Smith Jr.,CB,Injured Reserve,Hand,espn
 KC,Harrison Butker,PK,Active,"Butker, a healthy scratch the past two weeks, is now joined by Justin Tucker on ",espn
 KC,Justin Tucker,PK,Active,"Tucker signed with Kansas City's active roster Wednesday, Mike Garafolo of NFL N",espn
@@ -386,7 +387,6 @@ KC,Omarr Norman-Lott,DT,Questionable,Knee,espn
 KC,Noah Gray,TE,Active,Gray caught both of his targets for 34 yards during Sunday's 30-20 loss to the B,espn
 KC,Tyreke Smith,DE,Active,"",espn
 KC,Diego Pounds,OT,Active,"",espn
-KC,Bryson Eason,DT,Active,"",espn
 KC,Emmett Johnson,RB,Active,Johnson turned his lone carry into four yards and returned seven kickoffs for 18,espn
 KC,Xavier Worthy,WR,Active,Worthy failed to catch either of his targets during Sunday's 30-20 loss to the B,espn
 KC,Cyrus Allen,WR,Active,Allen caught one of three passes for a 38-yard touchdown during the Chiefs' 30-2,espn
@@ -524,18 +524,18 @@ MIN,Aaron Jones Sr.,RB,Active,Jones rushed 10 times for 34 yards and brought in 
 MIN,Jordan Mason,RB,Active,Mason rushed 12 times for 38 yards and a touchdown and brought in his only targe,espn
 MIN,Justin Jefferson,WR,Active,Jefferson brought in seven of 14 targets for 83 yards in the Vikings' 10-9 win o,espn
 MIN,Joe Huber,G,Active,"",espn
+NE,Darius Muasau,LB,Active,"",espn
+NE,Reggie Gilliam,FB,Active,"",espn
+NE,Matt Pryor,OT,Active,"",espn
+NE,Morgan Moses,OT,Active,"",espn
+NE,Will Campbell,OT,Active,"",espn
+NE,TreVeyon Henderson,RB,Injured Reserve,Illness,espn
+NE,Rhamondre Stevenson,RB,Active,Stevenson (knee) was a full participant in Saturday's practice and does not have,espn
 NE,Tommy DeVito,QB,Questionable,Chest,espn
 NE,Caleb Lomu,OT,Out,Knee,espn
 NE,Marcus Jones,CB,Active,Jones (chest) was not listed on the Patriots' injury report Friday.,espn
 NE,DeMario Douglas,WR,Questionable,Ankle,espn
 NE,Cory Durden,DT,Active,"",espn
-NE,Rhamondre Stevenson,RB,Questionable,Knee,espn
-NE,TreVeyon Henderson,RB,Injured Reserve,Illness,espn
-NE,Matt Pryor,OT,Questionable,Thumb,espn
-NE,Darius Muasau,LB,Questionable,Shoulder,espn
-NE,Morgan Moses,OT,Questionable,Knee,espn
-NE,Reggie Gilliam,FB,Questionable,Knee,espn
-NE,Will Campbell,OT,Questionable,Ankle,espn
 NE,A.J. Brown,WR,Injured Reserve,Hamstring,espn
 NE,Harold Landry III,LB,Out,Knee,espn
 NE,Eric Gregory,DT,Active,"",espn
@@ -549,7 +549,7 @@ NE,Kevin Byard,S,Active,"Byard logged eight tackles (four solo), one pass defens
 NE,Christian Elliss,LB,Active,"Elliss recorded nine tackles (five solo), including one tackle for loss, in the ",espn
 NE,Robert Spillane,LB,Active,"Spillane logged 10 tackles (four solo), including one tackle for loss, and one p",espn
 NE,Christian Gonzalez,CB,Active,Gonzalez recorded six tackles (four solo) and one pass defensed for an intercept,espn
-NO,Jalen Moreno-Cropper,WR,Questionable,Concussion,espn
+NO,Jalen Moreno-Cropper,WR,Active,"",espn
 NO,Kelvin Banks Jr.,OT,Active,Banks (toe) does not carry an official injury designation ahead of Sunday's game,espn
 NO,Martin Emerson Jr.,CB,Out,Shin,espn
 NO,Pete Werner,LB,Out,Hamstring,espn
@@ -599,10 +599,10 @@ NYG,Tyler Nubin,S,Active,"",espn
 NYG,Jaxson Dart,QB,Injured Reserve,Knee - Meniscus,espn
 NYG,Micah McFadden,LB,Active,McFadden recorded nine total tackles (four solo) during Sunday's 33-23 loss to S,espn
 NYG,Arvell Reese,LB,Active,Reese recorded eight total tackles (five solo) and two passes defensed during Su,espn
+NYJ,Max Mitchell,OT,Questionable,Concussion,espn
 NYJ,Tyler Baron,DE,Out,Knee,espn
 NYJ,Harrison Phillips,DT,Active,"",espn
 NYJ,Adonai Mitchell,WR,Active,Mitchell (hip) was a full participant in Thursday's practice.,espn
-NYJ,Max Mitchell,OT,Injured Reserve,Concussion,espn
 NYJ,Malik McClain,WR,Active,McClain played all 29 of his snaps on special teams in Sunday's 24-22 loss to th,espn
 NYJ,Isaiah Davis,RB,Active,Davis didn't play any offensive snaps in Sunday's 24-22 loss to the Broncos.,espn
 NYJ,Isaiah Williams,WR,Active,Williams wasn't targeted in Sunday's 24-22 loss to the Broncos.,espn
@@ -632,7 +632,7 @@ PHI,Jalen Carter,DT,Active,"Carter (neck) doesn't have an injury designation for
 PHI,Jihaad Campbell,LB,Active,Campbell (knee) doesn't have an injury designation for Saturday's game against t,espn
 PHI,Jeremiah Trotter Jr.,LB,Active,Trotter (concussion) doesn't have an injury designation for Saturday's game agai,espn
 PHI,Darius Cooper,WR,Out,Knee,espn
-PHI,Mac McWilliams,CB,Questionable,Ankle,espn
+PHI,Mac McWilliams,CB,Questionable,questionable,espn
 PHI,Dallas Goedert,TE,Out,Shoulder,espn
 PHI,Michael Carter II,CB,Active,Carter (ribs) was a full participant at the Eagles' practice Wednesday.,espn
 PHI,Elijah Moore,WR,Active,Moore rushed one time for 16 yards in Sunday's 27-0 loss to the Colts.,espn
@@ -646,7 +646,7 @@ PHI,Joe Milton III,QB,Active,Head coach Nick Sirianni said Tuesday that Milton r
 PHI,Eli Stowers,TE,Active,Stowers failed to bring either of his two targets in the Eagles' 27-0 loss to th,espn
 PHI,Will Shipley,RB,Active,Shipley returned two kicks for 40 yards and logged one tackle in the Eagles' 27-,espn
 PHI,Jake Elliott,PK,Active,Elliott did not attempt a kick during Sunday's 27-0 loss to the Colts.,espn
-PHI,Ajani Cornelius,OT,Active,"",espn
+PHI,Ajani Cornelius,OT,Active,Coach's Decision,espn
 PHI,Tank Bigsby,RB,Active,Bigsby rushed twice for five yards during Sunday's 27-0 loss to the Colts.,espn
 PHI,Makai Lemon,WR,Active,Lemon caught four of five targets for 47 yards in Sunday's 27-0 loss to the Colt,espn
 PIT,Jack Sawyer,LB,Out,Knee,espn
@@ -699,13 +699,13 @@ SF,Dominick Puni,G,Active,"Puni (knee) is active for Thursday night's matchup ag
 SF,Brandin Cooks,WR,Out,Coach's Decision,espn
 SF,Kurtis Rourke,QB,Out,Coach's Decision,espn
 SF,Khalid Kareem,DE,Out,Coach's Decision,espn
+SEA,Zach Charbonnet,RB,Active,Charbonnet (knee) is listed as active Saturday at Philadelphia.,espn
 SEA,Quenton Nelson,G,Active,Nelson (knee) does not carry an official injury designation ahead of Saturday's ,espn
 SEA,Nehemiah Pritchett,CB,Out,Hamstring,espn
 SEA,Jarran Reed,DT,Questionable,Toe,espn
 SEA,DeMarcus Lawrence,LB,Out,Shoulder,espn
 SEA,Ty Okada,S,Out,Knee,espn
 SEA,Irv Charles,WR,Active,Charles (concussion/knee) does not carry an official injury designation ahead of,espn
-SEA,Zach Charbonnet,RB,Questionable,Knee,espn
 SEA,Abraham Lucas,OT,Active,"Lucas (ankle) was a full participant in Wednesday's practice, John Boyle of the ",espn
 SEA,Rashid Shaheed,WR,Active,"",espn
 SEA,Jalen Milroe,QB,Active,Milroe played the Seahawks' final 10 offensive snaps of Sunday's 38-10 win over ,espn
