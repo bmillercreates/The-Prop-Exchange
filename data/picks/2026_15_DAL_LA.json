@@ -1,7 +1,7 @@
 {
  "game_id": "2026_15_DAL_LA",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-20T14:01-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-20T15:05-05:00",
  "kickoff": "2026-12-20T16:25",
  "weekday": "Sunday",
  "away": "DAL",
@@ -38,15 +38,47 @@
  "etfs": [],
  "projections": [
   {
-   "player": "CeeDee Lamb",
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "position": "QB",
+   "rush_yds": 12.6,
+   "pass_yds": 241.1,
+   "pass_att": 34.8,
+   "carries": 2.5,
+   "tds": 0.1
+  },
+  {
+   "player": "George Pickens",
    "team": "DAL",
    "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 11.4,
-   "receptions": 7.0,
-   "rec_yds": 87.8,
+   "rush_yds": 0.8,
+   "targets": 8.2,
+   "receptions": 4.8,
+   "rec_yds": 60.2,
    "carries": 0.1,
-   "tds": 0.5
+   "tds": 0.3
+  },
+  {
+   "player": "Ryan Flournoy",
+   "team": "DAL",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 4.4,
+   "receptions": 2.8,
+   "rec_yds": 32.2,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Brevyn Spann-Ford",
+   "team": "DAL",
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 2.6,
+   "receptions": 1.8,
+   "rec_yds": 15.5,
+   "carries": 0.2,
+   "tds": 0.1
   },
   {
    "player": "Javonte Williams",
@@ -71,58 +103,25 @@
    "tds": 0.1
   },
   {
-   "player": "Ryan Flournoy",
+   "player": "CeeDee Lamb",
    "team": "DAL",
    "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 4.4,
-   "receptions": 2.8,
-   "rec_yds": 32.2,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "position": "QB",
-   "rush_yds": 12.6,
-   "pass_yds": 241.1,
-   "pass_att": 34.8,
-   "carries": 2.5,
-   "tds": 0.1
-  },
-  {
-   "player": "Brevyn Spann-Ford",
-   "team": "DAL",
-   "position": "TE",
    "rush_yds": 0.3,
-   "targets": 2.6,
-   "receptions": 1.8,
-   "rec_yds": 15.5,
-   "carries": 0.2,
-   "tds": 0.1
-  },
-  {
-   "player": "George Pickens",
-   "team": "DAL",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 8.2,
-   "receptions": 4.8,
-   "rec_yds": 60.2,
+   "targets": 11.4,
+   "receptions": 7.0,
+   "rec_yds": 87.8,
    "carries": 0.1,
-   "tds": 0.3
+   "tds": 0.5
   },
   {
-   "player": "Tutu Atwell",
+   "player": "Matthew Stafford",
    "team": "LA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 1.8,
-   "rec_yds": 27.5,
-   "carries": 0.0,
-   "tds": 0.0
+   "position": "QB",
+   "rush_yds": 6.4,
+   "pass_yds": 199.8,
+   "pass_att": 27.3,
+   "carries": 1.7,
+   "tds": 0.1
   },
   {
    "player": "Tyler Higbee",
@@ -136,17 +135,6 @@
    "tds": 0.2
   },
   {
-   "player": "Ronnie Rivers",
-   "team": "LA",
-   "position": "RB",
-   "rush_yds": 12.4,
-   "targets": 0.1,
-   "receptions": 0.0,
-   "rec_yds": 0.4,
-   "carries": 2.4,
-   "tds": 0.0
-  },
-  {
    "player": "Konata Mumpfield",
    "team": "LA",
    "position": "WR",
@@ -158,13 +146,24 @@
    "tds": 0.0
   },
   {
-   "player": "CJ Daniels",
+   "player": "Tutu Atwell",
    "team": "LA",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.0,
-   "receptions": 1.2,
-   "rec_yds": 17.6,
+   "targets": 2.9,
+   "receptions": 1.8,
+   "rec_yds": 27.5,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.7,
+   "rec_yds": 20.3,
    "carries": 0.0,
    "tds": 0.2
   },
@@ -180,13 +179,24 @@
    "tds": 0.7
   },
   {
-   "player": "Colby Parkinson",
+   "player": "Ronnie Rivers",
    "team": "LA",
-   "position": "TE",
+   "position": "RB",
+   "rush_yds": 12.4,
+   "targets": 0.1,
+   "receptions": 0.0,
+   "rec_yds": 0.4,
+   "carries": 2.4,
+   "tds": 0.0
+  },
+  {
+   "player": "CJ Daniels",
+   "team": "LA",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 3.7,
-   "receptions": 2.7,
-   "rec_yds": 20.3,
+   "targets": 2.0,
+   "receptions": 1.2,
+   "rec_yds": 17.6,
    "carries": 0.0,
    "tds": 0.2
   },
@@ -200,16 +210,6 @@
    "rec_yds": 14.6,
    "carries": 17.1,
    "tds": 0.8
-  },
-  {
-   "player": "Matthew Stafford",
-   "team": "LA",
-   "position": "QB",
-   "rush_yds": 6.4,
-   "pass_yds": 199.8,
-   "pass_att": 27.3,
-   "carries": 1.7,
-   "tds": 0.1
   },
   {
    "player": "Xavier Smith",
