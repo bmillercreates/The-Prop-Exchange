@@ -1,14 +1,14 @@
 [
  {
   "event_id": "171aba127aaad3dcbe32a02fc194eb32",
-  "game_id": "2026_15_SEA_PHI",
+  "game_id": null,
   "away": "Seattle Seahawks",
   "home": "Philadelphia Eagles",
-  "kickoff_et": "2026-12-19T17:00:00-05:00"
+  "kickoff_et": "2026-12-19T17:02:41-05:00"
  },
  {
   "event_id": "784568b1df055bf7eb8780c110d5e910",
-  "game_id": null,
+  "game_id": "2026_15_CHI_BUF",
   "away": "Chicago Bears",
   "home": "Buffalo Bills",
   "kickoff_et": "2026-12-19T20:20:00-05:00"
@@ -105,13 +105,6 @@
   "kickoff_et": "2026-12-21T20:15:00-05:00"
  },
  {
-  "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-  "game_id": null,
-  "away": "Houston Texans",
-  "home": "Philadelphia Eagles",
-  "kickoff_et": "2026-12-24T20:15:00-05:00"
- },
- {
   "event_id": "2828c07018dfafbe96aba205809cc7ac",
   "game_id": null,
   "away": "Green Bay Packers",
@@ -124,13 +117,6 @@
   "away": "Buffalo Bills",
   "home": "Denver Broncos",
   "kickoff_et": "2026-12-25T16:30:00-05:00"
- },
- {
-  "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-  "game_id": null,
-  "away": "Los Angeles Rams",
-  "home": "Seattle Seahawks",
-  "kickoff_et": "2026-12-25T20:15:00-05:00"
  },
  {
   "event_id": "ca8982dccb6c3ae01525800317287f02",
