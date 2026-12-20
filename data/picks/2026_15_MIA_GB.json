@@ -1,24 +1,20 @@
 {
  "game_id": "2026_15_MIA_GB",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-19T13:59-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-20T11:40-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "MIA",
  "home": "GB",
  "stadium": "Lambeau Field",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-20T11:40-05:00",
  "weather": {
   "game_id": "2026_15_MIA_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 37,
-  "wind_mph": 8,
-  "gust_mph": 17,
-  "precip_in": 0.02,
-  "precip_chance": 16
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=44.5013&longitude=-88.0622&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "teams": {
   "MIA": {
@@ -36,107 +32,189 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Jordan Love",
+   "team": "GB",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 281.5,
+   "title": "Jordan Love Under 281.5 passing yards",
+   "price": -112,
+   "book": "draftkings",
+   "model_prob": 0.6233,
+   "fair_prob": 0.5,
+   "prob_edge": 0.1233,
+   "edge": 0.1799,
+   "projection": 208.07,
+   "flags": [],
+   "why": [
+    "Model projects 208 yards vs. a line of 281.5 (85% chance to go under on its own).",
+    "Expected to throw about 28 times; completion % over expected is +0.1 lately."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Greg Dulcich",
+   "team": "MIA",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 2.5,
+   "title": "Greg Dulcich Over 2.5 receptions",
+   "price": -113,
+   "book": "draftkings",
+   "model_prob": 0.5892,
+   "fair_prob": 0.5,
+   "prob_edge": 0.0892,
+   "edge": 0.1106,
+   "projection": 4.41,
+   "flags": [],
+   "why": [
+    "Model projects 4 catches vs. a line of 2.5 (75% chance to go over on its own).",
+    "Earns 17% of the Dolphins' targets and 9% of their air yards, on 62% of snaps.",
+    "The Packers defense allows 12% fewer receptions to TEs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 3.5,
+   "title": "Caleb Douglas Over 3.5 receptions",
+   "price": -130,
+   "book": "fanduel",
+   "model_prob": 0.6047,
+   "fair_prob": 0.5282,
+   "prob_edge": 0.0766,
+   "edge": 0.0699,
+   "projection": 5.57,
+   "flags": [],
+   "why": [
+    "Model projects 6 catches vs. a line of 3.5 (75% chance to go over on its own).",
+    "Earns 24% of the Dolphins' targets and 27% of their air yards, on 71% of snaps.",
+    "The Packers defense allows 12% more receptions to WRs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
+  {
+   "player": "Kyle McCord",
+   "team": "MIA",
+   "position": "QB",
+   "rush_yds": 10.4,
+   "pass_yds": 233.5,
+   "pass_att": 39.1,
+   "carries": 2.6,
+   "tds": 0.0
+  },
   {
    "player": "Jalen Tolbert",
    "team": "MIA",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.5,
-   "receptions": 1.6,
-   "rec_yds": 22.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Ollie Gordon II",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 50.1,
-   "targets": 4.0,
-   "receptions": 3.2,
-   "rec_yds": 19.4,
-   "carries": 9.8,
-   "tds": 0.3
-  },
-  {
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 9.1,
-   "receptions": 5.4,
-   "rec_yds": 76.0,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Kyle McCord",
-   "team": "MIA",
-   "position": "QB",
-   "rush_yds": 4.5,
-   "pass_yds": 233.5,
-   "pass_att": 39.1,
-   "carries": 1.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Kevin Coleman Jr.",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 2.1,
-   "targets": 3.9,
+   "targets": 3.2,
    "receptions": 2.0,
-   "rec_yds": 23.8,
-   "carries": 0.4,
+   "rec_yds": 28.7,
+   "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Greg Dulcich",
-   "team": "MIA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 6.2,
-   "receptions": 4.1,
-   "rec_yds": 34.9,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Jaylen Wright",
+   "player": "Kaytron Allen",
    "team": "MIA",
    "position": "RB",
-   "rush_yds": 9.6,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 11.6,
-   "carries": 2.9,
+   "rush_yds": 25.7,
+   "targets": 1.1,
+   "receptions": 0.8,
+   "rec_yds": 6.8,
+   "carries": 5.5,
    "tds": 0.1
   },
   {
    "player": "Chris Bell",
    "team": "MIA",
    "position": "WR",
-   "rush_yds": 2.8,
-   "targets": 5.4,
-   "receptions": 3.0,
-   "rec_yds": 35.4,
-   "carries": 0.6,
+   "rush_yds": 5.9,
+   "targets": 6.3,
+   "receptions": 3.4,
+   "rec_yds": 40.9,
+   "carries": 1.1,
    "tds": 0.1
   },
   {
-   "player": "Chris Brooks",
-   "team": "GB",
+   "player": "Kevin Coleman Jr.",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 4.6,
+   "targets": 4.3,
+   "receptions": 2.2,
+   "rec_yds": 26.2,
+   "carries": 0.8,
+   "tds": 0.1
+  },
+  {
+   "player": "Jaylen Wright",
+   "team": "MIA",
    "position": "RB",
-   "rush_yds": 8.0,
-   "targets": 2.0,
-   "receptions": 1.6,
-   "rec_yds": 11.8,
-   "carries": 1.7,
-   "tds": 0.3
+   "rush_yds": 21.7,
+   "targets": 2.4,
+   "receptions": 1.8,
+   "rec_yds": 13.2,
+   "carries": 6.6,
+   "tds": 0.2
+  },
+  {
+   "player": "Will Kacmarek",
+   "team": "MIA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.3,
+   "rec_yds": 11.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 9.4,
+   "receptions": 5.6,
+   "rec_yds": 78.7,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Greg Dulcich",
+   "team": "MIA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 6.7,
+   "receptions": 4.4,
+   "rec_yds": 37.5,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "position": "QB",
+   "rush_yds": 2.7,
+   "pass_yds": 208.1,
+   "pass_att": 27.6,
+   "carries": 1.0,
+   "tds": 0.1
   },
   {
    "player": "Matthew Golden",
@@ -150,15 +228,26 @@
    "tds": 0.4
   },
   {
-   "player": "Savion Williams",
+   "player": "Christian Watson",
    "team": "GB",
    "position": "WR",
-   "rush_yds": 5.9,
-   "targets": 2.2,
-   "receptions": 1.4,
-   "rec_yds": 17.0,
-   "carries": 1.3,
-   "tds": 0.0
+   "rush_yds": 0.0,
+   "targets": 5.9,
+   "receptions": 3.6,
+   "rec_yds": 59.3,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Chris Brooks",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 8.0,
+   "targets": 2.0,
+   "receptions": 1.6,
+   "rec_yds": 11.8,
+   "carries": 1.7,
+   "tds": 0.3
   },
   {
    "player": "MarShawn Lloyd",
@@ -172,27 +261,6 @@
    "tds": 0.2
   },
   {
-   "player": "Kaleb Johnson",
-   "team": "GB",
-   "position": "RB",
-   "rush_yds": 28.3,
-   "targets": 0.5,
-   "receptions": 0.3,
-   "rec_yds": 2.7,
-   "carries": 6.6,
-   "tds": 0.3
-  },
-  {
-   "player": "Jordan Love",
-   "team": "GB",
-   "position": "QB",
-   "rush_yds": 2.7,
-   "pass_yds": 208.1,
-   "pass_att": 27.6,
-   "carries": 1.0,
-   "tds": 0.1
-  },
-  {
    "player": "Josh Jacobs",
    "team": "GB",
    "position": "RB",
@@ -204,15 +272,26 @@
    "tds": 0.8
   },
   {
-   "player": "Christian Watson",
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 28.3,
+   "targets": 0.5,
+   "receptions": 0.3,
+   "rec_yds": 2.7,
+   "carries": 6.6,
+   "tds": 0.3
+  },
+  {
+   "player": "Savion Williams",
    "team": "GB",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.9,
-   "receptions": 3.6,
-   "rec_yds": 59.3,
-   "carries": 0.0,
-   "tds": 0.4
+   "rush_yds": 5.9,
+   "targets": 2.2,
+   "receptions": 1.4,
+   "rec_yds": 17.0,
+   "carries": 1.3,
+   "tds": 0.0
   }
  ]
 }

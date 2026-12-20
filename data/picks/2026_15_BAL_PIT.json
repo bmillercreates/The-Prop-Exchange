@@ -1,24 +1,20 @@
 {
  "game_id": "2026_15_BAL_PIT",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-19T13:59-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-20T11:40-05:00",
  "kickoff": "2026-12-20T13:00",
  "weekday": "Sunday",
  "away": "BAL",
  "home": "PIT",
  "stadium": "Acrisure Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-20T11:40-05:00",
  "weather": {
   "game_id": "2026_15_BAL_PIT",
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 9,
-  "gust_mph": 22,
-  "precip_in": 0.0,
-  "precip_chance": 4
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=40.4468&longitude=-80.0158&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "teams": {
   "BAL": {
@@ -36,31 +32,92 @@
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 28.5,
+   "title": "Rico Dowdle Under 28.5 rushing yards",
+   "price": -114,
+   "book": "draftkings",
+   "model_prob": 0.5825,
+   "fair_prob": 0.5042,
+   "prob_edge": 0.0783,
+   "edge": 0.0935,
+   "projection": 22.15,
+   "flags": [],
+   "why": [
+    "Model projects 22 yards vs. a line of 28.5 (73% chance to go under on its own).",
+    "Handles 24% of the Steelers' carries (about 6 expected).",
+    "The Ravens defense allows 6% fewer rushing yards to RBs than average."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "position": "TE",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Pat Freiermuth Yes anytime TD",
+   "price": 320,
+   "book": "fanduel",
+   "model_prob": 0.3007,
+   "fair_prob": 0.2225,
+   "prob_edge": 0.0781,
+   "edge": 0.2628,
+   "projection": 0.59,
+   "flags": [],
+   "why": [
+    "Model gives him a 45% chance to score; the odds imply about 22%.",
+    "Gets 26% of the Steelers' red-zone touches."
+   ]
+  },
+  {
+   "tier": "Penny Stock",
+   "player": "Justice Hill",
+   "team": "BAL",
+   "position": "RB",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Justice Hill Yes anytime TD",
+   "price": 440,
+   "book": "fanduel",
+   "model_prob": 0.1948,
+   "fair_prob": 0.1731,
+   "prob_edge": 0.0218,
+   "edge": 0.0522,
+   "projection": 0.27,
+   "flags": [],
+   "why": [
+    "Model gives him a 24% chance to score; the odds imply about 17%.",
+    "Gets 12% of the Ravens' red-zone touches."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
   {
-   "player": "Derrick Henry",
+   "player": "Josh Cuevas",
    "team": "BAL",
-   "position": "RB",
-   "rush_yds": 47.3,
-   "targets": 2.4,
-   "receptions": 2.0,
-   "rec_yds": 13.6,
-   "carries": 14.4,
-   "tds": 0.8
-  },
-  {
-   "player": "Rashod Bateman",
-   "team": "BAL",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 3.1,
-   "receptions": 2.0,
-   "rec_yds": 28.0,
+   "targets": 2.3,
+   "receptions": 1.6,
+   "rec_yds": 16.3,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.2
   },
   {
    "player": "Justice Hill",
@@ -74,50 +131,6 @@
    "tds": 0.3
   },
   {
-   "player": "Ja'Kobi Lane",
-   "team": "BAL",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.8,
-   "receptions": 2.3,
-   "rec_yds": 31.3,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Josh Cuevas",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.6,
-   "rec_yds": 16.3,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.2,
-   "targets": 3.9,
-   "receptions": 2.7,
-   "rec_yds": 22.7,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Matthew Hibner",
-   "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.4,
-   "receptions": 1.6,
-   "rec_yds": 18.0,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
    "player": "Zay Flowers",
    "team": "BAL",
    "position": "WR",
@@ -126,6 +139,28 @@
    "receptions": 5.7,
    "rec_yds": 79.9,
    "carries": 0.7,
+   "tds": 0.2
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 47.3,
+   "targets": 2.4,
+   "receptions": 2.0,
+   "rec_yds": 13.6,
+   "carries": 14.4,
+   "tds": 0.8
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.8,
+   "receptions": 2.3,
+   "rec_yds": 31.3,
+   "carries": 0.0,
    "tds": 0.2
   },
   {
@@ -139,6 +174,39 @@
    "tds": 0.0
   },
   {
+   "player": "Matthew Hibner",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.6,
+   "rec_yds": 18.0,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.2,
+   "targets": 3.9,
+   "receptions": 2.7,
+   "rec_yds": 22.7,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.1,
+   "receptions": 2.0,
+   "rec_yds": 28.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Pat Freiermuth",
    "team": "PIT",
    "position": "TE",
@@ -148,6 +216,17 @@
    "rec_yds": 31.2,
    "carries": 0.2,
    "tds": 0.6
+  },
+  {
+   "player": "Darnell Washington",
+   "team": "PIT",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.7,
+   "rec_yds": 21.2,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Michael Pittman",
@@ -161,15 +240,26 @@
    "tds": 0.0
   },
   {
-   "player": "DK Metcalf",
+   "player": "Max Hurleman",
    "team": "PIT",
    "position": "WR",
-   "rush_yds": 0.1,
-   "targets": 6.8,
-   "receptions": 3.7,
-   "rec_yds": 53.1,
+   "rush_yds": 0.0,
+   "targets": 1.2,
+   "receptions": 0.8,
+   "rec_yds": 12.3,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 22.1,
+   "targets": 2.3,
+   "receptions": 1.8,
+   "rec_yds": 9.1,
+   "carries": 5.9,
+   "tds": 0.6
   },
   {
    "player": "Jaylen Warren",
@@ -183,13 +273,24 @@
    "tds": 0.2
   },
   {
-   "player": "Darnell Washington",
+   "player": "Germie Bernard",
    "team": "PIT",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.4,
-   "receptions": 1.7,
-   "rec_yds": 21.2,
+   "position": "WR",
+   "rush_yds": 1.2,
+   "targets": 4.1,
+   "receptions": 2.8,
+   "rec_yds": 31.8,
+   "carries": 0.3,
+   "tds": 0.2
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.1,
+   "targets": 6.8,
+   "receptions": 3.7,
+   "rec_yds": 53.1,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -204,28 +305,6 @@
    "tds": 0.0
   },
   {
-   "player": "Germie Bernard",
-   "team": "PIT",
-   "position": "WR",
-   "rush_yds": 1.2,
-   "targets": 4.1,
-   "receptions": 2.8,
-   "rec_yds": 31.8,
-   "carries": 0.3,
-   "tds": 0.2
-  },
-  {
-   "player": "Max Hurleman",
-   "team": "PIT",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.2,
-   "receptions": 0.8,
-   "rec_yds": 12.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Roman Wilson",
    "team": "PIT",
    "position": "WR",
@@ -235,17 +314,6 @@
    "rec_yds": 19.4,
    "carries": 0.0,
    "tds": 0.0
-  },
-  {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 22.1,
-   "targets": 2.3,
-   "receptions": 1.8,
-   "rec_yds": 9.1,
-   "carries": 5.9,
-   "tds": 0.6
   }
  ]
 }

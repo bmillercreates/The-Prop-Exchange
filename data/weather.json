@@ -969,22 +969,14 @@
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 51,
-  "wind_mph": 10,
-  "gust_mph": 18,
-  "precip_in": 0.0,
-  "precip_chance": 0
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=35.2258&longitude=-80.8528&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_MIA_GB": {
   "game_id": "2026_15_MIA_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 37,
-  "wind_mph": 8,
-  "gust_mph": 17,
-  "precip_in": 0.02,
-  "precip_chance": 16
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=44.5013&longitude=-88.0622&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_JAX_HOU": {
   "game_id": "2026_15_JAX_HOU",
@@ -997,55 +989,35 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 10,
-  "gust_mph": 18,
-  "precip_in": 0.0,
-  "precip_chance": 2
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=40.8135&longitude=-74.0745&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_BAL_PIT": {
   "game_id": "2026_15_BAL_PIT",
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 9,
-  "gust_mph": 22,
-  "precip_in": 0.0,
-  "precip_chance": 4
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=40.4468&longitude=-80.0158&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_NO_TB": {
   "game_id": "2026_15_NO_TB",
   "stadium": "Raymond James Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 63,
-  "wind_mph": 6,
-  "gust_mph": 9,
-  "precip_in": 0.0,
-  "precip_chance": 0
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=27.9759&longitude=-82.5033&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_IND_TEN": {
   "game_id": "2026_15_IND_TEN",
   "stadium": "Nissan Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 56,
-  "wind_mph": 12,
-  "gust_mph": 20,
-  "precip_in": 0.0,
-  "precip_chance": 1
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=36.1665&longitude=-86.7713&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_ATL_WAS": {
   "game_id": "2026_15_ATL_WAS",
   "stadium": "Northwest Stadium",
   "kickoff_et": "2026-12-20T13:00:00-05:00",
   "covered": false,
-  "temp_f": 48,
-  "wind_mph": 8,
-  "gust_mph": 17,
-  "precip_in": 0.0,
-  "precip_chance": 3
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=38.9076&longitude=-76.8645&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-20&end_date=2026-12-20"
  },
  "2026_15_NYJ_ARI": {
   "game_id": "2026_15_NYJ_ARI",
