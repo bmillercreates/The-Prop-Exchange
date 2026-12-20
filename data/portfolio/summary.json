@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-17T23:35-05:00",
+ "updated_at": "2026-12-19T20:20-05:00",
  "overall": {
-  "wins": 132,
-  "losses": 174,
+  "wins": 134,
+  "losses": 175,
   "pushes": 0,
-  "units": -11.99,
-  "roi": -0.0392,
-  "hit_rate": 0.4314,
-  "bets": 306
+  "units": -11.16,
+  "roi": -0.0361,
+  "hit_rate": 0.4337,
+  "bets": 309
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 94,
+   "wins": 96,
    "losses": 111,
    "pushes": 0,
-   "units": -28.73,
-   "roi": -0.1401,
-   "hit_rate": 0.4585,
-   "bets": 205
+   "units": -26.9,
+   "roi": -0.13,
+   "hit_rate": 0.4638,
+   "bets": 207
   },
   "Penny Stock": {
    "wins": 24,
-   "losses": 48,
+   "losses": 49,
    "pushes": 0,
-   "units": 7.39,
-   "roi": 0.1026,
-   "hit_rate": 0.3333,
-   "bets": 72
+   "units": 6.39,
+   "roi": 0.0875,
+   "hit_rate": 0.3288,
+   "bets": 73
   },
   "ETF": {
    "wins": 14,
@@ -126,9 +126,70 @@
   {
    "date": "2026-12-17",
    "units": -11.99
+  },
+  {
+   "date": "2026-12-19",
+   "units": -11.16
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_15_SEA_PHI",
+   "matchup": "SEA @ PHI",
+   "kickoff": "2026-12-19T17:00",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-19T20:20-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Emanuel Wilson Yes anytime TD",
+   "player": "Emanuel Wilson",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 440,
+   "edge": 0.0951,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_15_SEA_PHI",
+   "matchup": "SEA @ PHI",
+   "kickoff": "2026-12-19T17:00",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-19T20:20-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Zach Charbonnet Under 11.5 receiving yards",
+   "player": "Zach Charbonnet",
+   "market": "player_reception_yds",
+   "side": "Under",
+   "line": 11.5,
+   "price": -106,
+   "edge": 0.1017,
+   "actual": 7.0,
+   "result": "win",
+   "units": 0.943
+  },
+  {
+   "game_id": "2026_15_SEA_PHI",
+   "matchup": "SEA @ PHI",
+   "kickoff": "2026-12-19T17:00",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-19T20:20-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Joe Milton Over 163.5 passing yards",
+   "player": "Joe Milton",
+   "market": "player_pass_yds",
+   "side": "Over",
+   "line": 163.5,
+   "price": -113,
+   "edge": 0.0287,
+   "actual": 235.0,
+   "result": "win",
+   "units": 0.885
+  },
   {
    "game_id": "2026_15_SF_LAC",
    "matchup": "SF @ LAC",
@@ -669,63 +730,6 @@
    "actual": 222.0,
    "result": "win",
    "units": 0.885
-  },
-  {
-   "game_id": "2026_14_CHI_MIA",
-   "matchup": "CHI @ MIA",
-   "kickoff": "2026-12-13T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-13T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Caleb Douglas Over 3.5 receptions",
-   "player": "Caleb Douglas",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 3.5,
-   "price": -138,
-   "edge": 0.0724,
-   "actual": 3.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_14_CHI_MIA",
-   "matchup": "CHI @ MIA",
-   "kickoff": "2026-12-13T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-13T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Greg Dulcich Over 2.5 receptions",
-   "player": "Greg Dulcich",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 2.5,
-   "price": -156,
-   "edge": 0.0695,
-   "actual": 4.0,
-   "result": "win",
-   "units": 0.641
-  },
-  {
-   "game_id": "2026_14_HOU_WAS",
-   "matchup": "HOU @ WAS",
-   "kickoff": "2026-12-13T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-13T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Jacory Croskey-Merritt Yes anytime TD",
-   "player": "Jacory Croskey-Merritt",
-   "market": "player_anytime_td",
-   "side": "Yes",
-   "line": null,
-   "price": -115,
-   "edge": 0.0633,
-   "actual": 0.0,
-   "result": "loss",
-   "units": -1.0
   }
  ]
 }
