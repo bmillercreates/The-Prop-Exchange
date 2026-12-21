@@ -1,35 +1,7 @@
 [
  {
-  "event_id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
-  "game_id": null,
-  "away": "New York Jets",
-  "home": "Arizona Cardinals",
-  "kickoff_et": "2026-12-20T16:05:23-05:00"
- },
- {
-  "event_id": "9f507007b9c0a7082c1471a5fa841336",
-  "game_id": null,
-  "away": "Denver Broncos",
-  "home": "Las Vegas Raiders",
-  "kickoff_et": "2026-12-20T16:25:23-05:00"
- },
- {
-  "event_id": "77396e9d565860fbfd05779028223a8a",
-  "game_id": null,
-  "away": "Dallas Cowboys",
-  "home": "Los Angeles Rams",
-  "kickoff_et": "2026-12-20T16:25:36-05:00"
- },
- {
-  "event_id": "b34897a0368d570291d44e176c0c2331",
-  "game_id": "2026_15_DET_MIN",
-  "away": "Detroit Lions",
-  "home": "Minnesota Vikings",
-  "kickoff_et": "2026-12-20T20:20:00-05:00"
- },
- {
   "event_id": "b2759105c27a25289ea1938f290c50fd",
-  "game_id": null,
+  "game_id": "2026_15_NE_KC",
   "away": "New England Patriots",
   "home": "Kansas City Chiefs",
   "kickoff_et": "2026-12-21T20:15:00-05:00"
@@ -105,13 +77,6 @@
   "kickoff_et": "2026-12-27T13:00:00-05:00"
  },
  {
-  "event_id": "29425f5c68826d615277cf9be2b82e00",
-  "game_id": null,
-  "away": "Tennessee Titans",
-  "home": "Las Vegas Raiders",
-  "kickoff_et": "2026-12-27T13:00:00-05:00"
- },
- {
   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
   "game_id": null,
   "away": "Los Angeles Chargers",
@@ -124,6 +89,13 @@
   "away": "New England Patriots",
   "home": "New York Jets",
   "kickoff_et": "2026-12-27T13:00:00-05:00"
+ },
+ {
+  "event_id": "29425f5c68826d615277cf9be2b82e00",
+  "game_id": null,
+  "away": "Tennessee Titans",
+  "home": "Las Vegas Raiders",
+  "kickoff_et": "2026-12-27T16:05:00-05:00"
  },
  {
   "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
