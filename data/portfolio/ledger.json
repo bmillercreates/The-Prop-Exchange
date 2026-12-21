@@ -6770,5 +6770,24 @@
   ],
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_15_NYJ_ARI",
+  "matchup": "NYJ @ ARI",
+  "kickoff": "2026-12-20T16:05",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-20T19:25-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Geno Smith Under 229.5 passing yards",
+  "player": "Geno Smith",
+  "market": "player_pass_yds",
+  "side": "Under",
+  "line": 229.5,
+  "price": -113,
+  "edge": 0.0588,
+  "actual": 261.0,
+  "result": "loss",
+  "units": -1.0
  }
 ]

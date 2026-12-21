@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-20T16:40-05:00",
+ "updated_at": "2026-12-20T19:25-05:00",
  "overall": {
   "wins": 142,
-  "losses": 195,
+  "losses": 196,
   "pushes": 0,
-  "units": -24.34,
-  "roi": -0.0722,
-  "hit_rate": 0.4214,
-  "bets": 337
+  "units": -25.34,
+  "roi": -0.075,
+  "hit_rate": 0.4201,
+  "bets": 338
  },
  "tiers": {
   "Blue Chip": {
    "wins": 104,
-   "losses": 120,
+   "losses": 121,
    "pushes": 0,
-   "units": -29.08,
-   "roi": -0.1298,
-   "hit_rate": 0.4643,
-   "bets": 224
+   "units": -30.08,
+   "roi": -0.1337,
+   "hit_rate": 0.4622,
+   "bets": 225
   },
   "Penny Stock": {
    "wins": 24,
@@ -133,10 +133,29 @@
   },
   {
    "date": "2026-12-20",
-   "units": -24.34
+   "units": -25.34
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_15_NYJ_ARI",
+   "matchup": "NYJ @ ARI",
+   "kickoff": "2026-12-20T16:05",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-20T19:25-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Geno Smith Under 229.5 passing yards",
+   "player": "Geno Smith",
+   "market": "player_pass_yds",
+   "side": "Under",
+   "line": 229.5,
+   "price": -113,
+   "edge": 0.0588,
+   "actual": 261.0,
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_15_CIN_CAR",
    "matchup": "CIN @ CAR",
@@ -701,25 +720,6 @@
    "actual": 0.0,
    "result": "loss",
    "units": -1.0
-  },
-  {
-   "game_id": "2026_15_SEA_PHI",
-   "matchup": "SEA @ PHI",
-   "kickoff": "2026-12-19T17:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-19T20:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Zach Charbonnet Under 11.5 receiving yards",
-   "player": "Zach Charbonnet",
-   "market": "player_reception_yds",
-   "side": "Under",
-   "line": 11.5,
-   "price": -106,
-   "edge": 0.1017,
-   "actual": 7.0,
-   "result": "win",
-   "units": 0.943
   }
  ]
 }
