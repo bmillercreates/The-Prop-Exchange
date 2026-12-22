@@ -1,0 +1,218 @@
+{
+ "game_id": "2026_16_CLE_BAL",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-22T15:40-05:00",
+ "kickoff": "2026-12-27T13:00",
+ "weekday": "Sunday",
+ "away": "CLE",
+ "home": "BAL",
+ "stadium": "M&T Bank Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_16_CLE_BAL",
+  "stadium": "M&T Bank Stadium",
+  "kickoff_et": "2026-12-27T13:00:00-05:00",
+  "covered": false,
+  "temp_f": 49,
+  "wind_mph": 8,
+  "gust_mph": 13,
+  "precip_in": 0.0,
+  "precip_chance": 25
+ },
+ "teams": {
+  "CLE": {
+   "implied_pts": 18.8,
+   "margin": -3.0,
+   "plays": 61.4,
+   "pass_att": 33.8,
+   "notes": []
+  },
+  "BAL": {
+   "implied_pts": 21.8,
+   "margin": 3.0,
+   "plays": 56.8,
+   "pass_att": 28.4,
+   "notes": []
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Shedeur Sanders",
+   "team": "CLE",
+   "position": "QB",
+   "rush_yds": 17.8,
+   "pass_yds": 271.3,
+   "pass_att": 33.8,
+   "carries": 3.9,
+   "tds": 0.1
+  },
+  {
+   "player": "Raheim Sanders",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 18.0,
+   "targets": 1.0,
+   "receptions": 0.8,
+   "rec_yds": 4.7,
+   "carries": 4.8,
+   "tds": 0.4
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 8.7,
+   "receptions": 6.5,
+   "rec_yds": 78.4,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.4,
+   "receptions": 2.3,
+   "rec_yds": 30.6,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 32.7,
+   "targets": 3.1,
+   "receptions": 2.5,
+   "rec_yds": 15.2,
+   "carries": 9.9,
+   "tds": 0.4
+  },
+  {
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 1.4,
+   "targets": 6.0,
+   "receptions": 4.1,
+   "rec_yds": 53.5,
+   "carries": 0.3,
+   "tds": 0.1
+  },
+  {
+   "player": "Dylan Sampson",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 14.9,
+   "targets": 4.2,
+   "receptions": 3.1,
+   "rec_yds": 20.8,
+   "carries": 3.7,
+   "tds": 0.2
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.5,
+   "receptions": 2.6,
+   "rec_yds": 39.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 63.7,
+   "targets": 2.5,
+   "receptions": 1.8,
+   "rec_yds": 9.6,
+   "carries": 15.2,
+   "tds": 1.3
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 3.7,
+   "receptions": 2.6,
+   "rec_yds": 23.1,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 2.8,
+   "targets": 8.4,
+   "receptions": 5.5,
+   "rec_yds": 76.5,
+   "carries": 0.6,
+   "tds": 0.2
+  },
+  {
+   "player": "Justice Hill",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 37.5,
+   "targets": 4.5,
+   "receptions": 3.2,
+   "rec_yds": 19.4,
+   "carries": 5.6,
+   "tds": 0.2
+  },
+  {
+   "player": "Matthew Hibner",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.3,
+   "receptions": 1.6,
+   "rec_yds": 18.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.4,
+   "receptions": 2.5,
+   "rec_yds": 35.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "BAL",
+   "position": "QB",
+   "rush_yds": 8.5,
+   "pass_yds": 201.1,
+   "pass_att": 28.4,
+   "carries": 3.3,
+   "tds": 0.0
+  },
+  {
+   "player": "Josh Cuevas",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.4,
+   "rec_yds": 14.7,
+   "carries": 0.0,
+   "tds": 0.2
+  }
+ ]
+}

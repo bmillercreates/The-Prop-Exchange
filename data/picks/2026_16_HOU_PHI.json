@@ -1,0 +1,237 @@
+{
+ "game_id": "2026_16_HOU_PHI",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-22T15:40-05:00",
+ "kickoff": "2026-12-24T20:15",
+ "weekday": "Thursday",
+ "away": "HOU",
+ "home": "PHI",
+ "stadium": "Lincoln Financial Field",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_16_HOU_PHI",
+  "stadium": "Lincoln Financial Field",
+  "kickoff_et": "2026-12-24T20:15:00-05:00",
+  "covered": false,
+  "temp_f": 49,
+  "wind_mph": 15,
+  "gust_mph": 32,
+  "precip_in": 0.41,
+  "precip_chance": 98
+ },
+ "teams": {
+  "HOU": {
+   "implied_pts": 21.8,
+   "margin": 7.0,
+   "plays": 60.4,
+   "pass_att": 33.4,
+   "notes": [
+    "wind 15 mph",
+    "rain/snow expected",
+    "short week"
+   ]
+  },
+  "PHI": {
+   "implied_pts": 14.8,
+   "margin": -7.0,
+   "plays": 54.5,
+   "pass_att": 32.5,
+   "notes": [
+    "wind 15 mph",
+    "rain/snow expected",
+    "short week"
+   ]
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 4.0,
+   "receptions": 2.8,
+   "rec_yds": 38.2,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.7,
+   "receptions": 3.0,
+   "rec_yds": 25.7,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Jawhar Jordan",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 34.7,
+   "targets": 1.1,
+   "receptions": 0.8,
+   "rec_yds": 4.2,
+   "carries": 8.0,
+   "tds": 0.1
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "position": "QB",
+   "rush_yds": 18.2,
+   "pass_yds": 222.7,
+   "pass_att": 33.4,
+   "carries": 3.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 44.4,
+   "targets": 3.4,
+   "receptions": 2.2,
+   "rec_yds": 12.3,
+   "carries": 10.9,
+   "tds": 0.6
+  },
+  {
+   "player": "Nico Collins",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 6.1,
+   "receptions": 4.2,
+   "rec_yds": 53.5,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.1,
+   "receptions": 2.8,
+   "rec_yds": 34.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 5.3,
+   "receptions": 3.2,
+   "rec_yds": 37.8,
+   "carries": 0.1,
+   "tds": 0.3
+  },
+  {
+   "player": "Elijah Moore",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 2.2,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 10.3,
+   "carries": 0.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Zach Ertz",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.3,
+   "receptions": 2.1,
+   "rec_yds": 16.8,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Will Shipley",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 10.2,
+   "targets": 0.9,
+   "receptions": 0.6,
+   "rec_yds": 3.2,
+   "carries": 2.7,
+   "tds": 0.1
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 36.7,
+   "targets": 1.2,
+   "receptions": 0.9,
+   "rec_yds": 4.8,
+   "carries": 8.4,
+   "tds": 0.2
+  },
+  {
+   "player": "Tanner McKee",
+   "team": "PHI",
+   "position": "QB",
+   "rush_yds": 1.9,
+   "pass_yds": 182.6,
+   "pass_att": 32.5,
+   "carries": 0.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Eli Stowers",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.0,
+   "receptions": 1.9,
+   "rec_yds": 17.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.1,
+   "targets": 5.0,
+   "receptions": 3.3,
+   "rec_yds": 32.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Darius Cooper",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 1.6,
+   "rec_yds": 21.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.5,
+   "receptions": 4.3,
+   "rec_yds": 57.6,
+   "carries": 0.0,
+   "tds": 0.1
+  }
+ ]
+}
