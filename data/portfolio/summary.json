@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-20T23:40-05:00",
+ "updated_at": "2026-12-21T23:35-05:00",
  "overall": {
   "wins": 146,
-  "losses": 199,
+  "losses": 200,
   "pushes": 0,
-  "units": -23.57,
-  "roi": -0.0683,
-  "hit_rate": 0.4232,
-  "bets": 345
+  "units": -24.57,
+  "roi": -0.071,
+  "hit_rate": 0.422,
+  "bets": 346
  },
  "tiers": {
   "Blue Chip": {
    "wins": 107,
-   "losses": 122,
+   "losses": 123,
    "pushes": 0,
-   "units": -28.71,
-   "roi": -0.1254,
-   "hit_rate": 0.4672,
-   "bets": 229
+   "units": -29.71,
+   "roi": -0.1292,
+   "hit_rate": 0.4652,
+   "bets": 230
   },
   "Penny Stock": {
    "wins": 25,
@@ -134,9 +134,32 @@
   {
    "date": "2026-12-20",
    "units": -23.57
+  },
+  {
+   "date": "2026-12-21",
+   "units": -24.57
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_15_NE_KC",
+   "matchup": "NE @ KC",
+   "kickoff": "2026-12-21T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-21T23:35-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Rhamondre Stevenson Under 52.5 rushing yards",
+   "player": "Rhamondre Stevenson",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 52.5,
+   "price": -109,
+   "edge": 0.1299,
+   "actual": 81.0,
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_15_DET_MIN",
    "matchup": "DET @ MIN",
@@ -699,25 +722,6 @@
    "price": -114,
    "edge": 0.0935,
    "actual": 38.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_15_NO_TB",
-   "matchup": "NO @ TB",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:40-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Audric Estime Under 0.5 receptions",
-   "player": "Audric Estime",
-   "market": "player_receptions",
-   "side": "Under",
-   "line": 0.5,
-   "price": -119,
-   "edge": 0.1988,
-   "actual": 2.0,
    "result": "loss",
    "units": -1.0
   }
