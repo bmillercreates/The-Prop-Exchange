@@ -138,15 +138,15 @@
   },
   {
    "type": "Milestone",
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "text": "Mark Andrews needs 2 more catches to reach 50 for the season (has 48)."
-  },
-  {
-   "type": "Milestone",
    "player": "Zay Flowers",
    "team": "BAL",
    "text": "Zay Flowers needs 3 more catches to reach 75 for the season (has 72)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "text": "Mark Andrews needs 2 more catches to reach 50 for the season (has 48)."
   },
   {
    "type": "Milestone",
@@ -239,6 +239,12 @@
    "player": "Travis Etienne",
    "team": "NO",
    "text": "Travis Etienne needs 49 more rushing yards to reach 500 for the season (has 451)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "text": "Juwan Johnson needs 55 more receiving yards to reach 500 for the season (has 445)."
   }
  ],
  "2026_16_NE_NYJ": [

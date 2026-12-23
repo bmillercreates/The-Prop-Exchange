@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_WAS_MIN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-22T15:40-05:00",
+ "updated_at": "2026-12-23T15:26-05:00",
  "kickoff": "2026-12-26T20:00",
  "weekday": "Saturday",
  "away": "WAS",
@@ -47,15 +47,15 @@
    "tds": 0.0
   },
   {
-   "player": "Stefon Diggs",
+   "player": "Van Jefferson",
    "team": "WAS",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 7.7,
-   "receptions": 4.8,
-   "rec_yds": 51.9,
+   "targets": 2.1,
+   "receptions": 1.2,
+   "rec_yds": 14.1,
    "carries": 0.0,
-   "tds": 0.3
+   "tds": 0.1
   },
   {
    "player": "Austin Ekeler",
@@ -67,38 +67,6 @@
    "rec_yds": 9.6,
    "carries": 3.6,
    "tds": 0.1
-  },
-  {
-   "player": "Jaden Bradley",
-   "team": "WAS",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 1.5,
-   "rec_yds": 17.8,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "position": "QB",
-   "rush_yds": 17.0,
-   "pass_yds": 202.9,
-   "pass_att": 33.3,
-   "carries": 3.7,
-   "tds": 0.1
-  },
-  {
-   "player": "Ben Sinnott",
-   "team": "WAS",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.1,
-   "rec_yds": 11.1,
-   "carries": 0.0,
-   "tds": 0.0
   },
   {
    "player": "Jacory Croskey-Merritt",
@@ -123,37 +91,47 @@
    "tds": 0.1
   },
   {
-   "player": "Van Jefferson",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "position": "QB",
+   "rush_yds": 17.0,
+   "pass_yds": 202.9,
+   "pass_att": 33.3,
+   "carries": 3.7,
+   "tds": 0.1
+  },
+  {
+   "player": "Ben Sinnott",
+   "team": "WAS",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.7,
+   "receptions": 1.1,
+   "rec_yds": 11.1,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Jaden Bradley",
    "team": "WAS",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.2,
-   "rec_yds": 14.1,
+   "targets": 2.6,
+   "receptions": 1.5,
+   "rec_yds": 17.8,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.0
   },
   {
-   "player": "Jordan Addison",
-   "team": "MIN",
+   "player": "Stefon Diggs",
+   "team": "WAS",
    "position": "WR",
-   "rush_yds": 3.4,
-   "targets": 4.9,
-   "receptions": 3.1,
-   "rec_yds": 40.9,
-   "carries": 0.8,
-   "tds": 0.2
-  },
-  {
-   "player": "Tai Felton",
-   "team": "MIN",
-   "position": "WR",
-   "rush_yds": 1.4,
-   "targets": 1.7,
-   "receptions": 1.0,
-   "rec_yds": 11.7,
-   "carries": 0.3,
-   "tds": 0.1
+   "rush_yds": 0.0,
+   "targets": 7.7,
+   "receptions": 4.8,
+   "rec_yds": 51.9,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Aaron Jones",
@@ -189,6 +167,28 @@
    "tds": 0.0
   },
   {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.4,
+   "receptions": 4.5,
+   "rec_yds": 49.9,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Tai Felton",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 1.4,
+   "targets": 1.7,
+   "receptions": 1.0,
+   "rec_yds": 11.7,
+   "carries": 0.3,
+   "tds": 0.1
+  },
+  {
    "player": "Kirk Cousins",
    "team": "MIN",
    "position": "QB",
@@ -197,17 +197,6 @@
    "pass_att": 32.1,
    "carries": 2.7,
    "tds": 0.0
-  },
-  {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "position": "RB",
-   "rush_yds": 45.6,
-   "targets": 1.0,
-   "receptions": 0.7,
-   "rec_yds": 5.2,
-   "carries": 12.5,
-   "tds": 0.6
   },
   {
    "player": "Ben Yurosek",
@@ -221,15 +210,26 @@
    "tds": 0.0
   },
   {
-   "player": "T.J. Hockenson",
+   "player": "Jordan Addison",
    "team": "MIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.4,
-   "receptions": 4.5,
-   "rec_yds": 49.9,
-   "carries": 0.0,
-   "tds": 0.4
+   "position": "WR",
+   "rush_yds": 3.4,
+   "targets": 4.9,
+   "receptions": 3.1,
+   "rec_yds": 40.9,
+   "carries": 0.8,
+   "tds": 0.2
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "position": "RB",
+   "rush_yds": 45.6,
+   "targets": 1.0,
+   "receptions": 0.7,
+   "rec_yds": 5.2,
+   "carries": 12.5,
+   "tds": 0.6
   }
  ]
 }

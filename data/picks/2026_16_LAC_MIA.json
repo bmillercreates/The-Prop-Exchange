@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_LAC_MIA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-22T15:40-05:00",
+ "updated_at": "2026-12-23T15:26-05:00",
  "kickoff": "2026-12-27T13:00",
  "weekday": "Sunday",
  "away": "LAC",
@@ -14,11 +14,11 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 79,
-  "wind_mph": 7,
-  "gust_mph": 6,
-  "precip_in": 0.03,
-  "precip_chance": 17
+  "temp_f": 81,
+  "wind_mph": 8,
+  "gust_mph": 8,
+  "precip_in": 0.06,
+  "precip_chance": 56
  },
  "teams": {
   "LAC": {
@@ -27,6 +27,7 @@
    "plays": 58.5,
    "pass_att": 31.3,
    "notes": [
+    "rain/snow expected",
     "West Coast team in an early East kickoff"
    ]
   },
@@ -35,7 +36,9 @@
    "margin": -4.5,
    "plays": 59.0,
    "pass_att": 34.1,
-   "notes": []
+   "notes": [
+    "rain/snow expected"
+   ]
   }
  },
  "blue_chips": [],
@@ -43,36 +46,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Quentin Johnston",
+   "player": "Omarion Hampton",
    "team": "LAC",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 4.8,
-   "receptions": 2.6,
-   "rec_yds": 39.9,
-   "carries": 0.2,
-   "tds": 0.1
-  },
-  {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.0,
-   "receptions": 4.5,
-   "rec_yds": 61.1,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "position": "QB",
-   "rush_yds": 18.6,
-   "pass_yds": 207.6,
-   "pass_att": 31.3,
-   "carries": 4.8,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 61.5,
+   "targets": 1.5,
+   "receptions": 1.3,
+   "rec_yds": 8.3,
+   "carries": 14.3,
+   "tds": 0.8
   },
   {
    "player": "Tre Harris",
@@ -81,31 +63,19 @@
    "rush_yds": 0.0,
    "targets": 4.2,
    "receptions": 2.7,
-   "rec_yds": 32.6,
+   "rec_yds": 31.6,
    "carries": 0.0,
    "tds": 0.0
   },
   {
-   "player": "Oronde Gadsden II",
+   "player": "Justin Herbert",
    "team": "LAC",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.4,
-   "rec_yds": 12.5,
-   "carries": 0.0,
+   "position": "QB",
+   "rush_yds": 18.6,
+   "pass_yds": 201.4,
+   "pass_att": 31.3,
+   "carries": 4.8,
    "tds": 0.1
-  },
-  {
-   "player": "Keaton Mitchell",
-   "team": "LAC",
-   "position": "RB",
-   "rush_yds": 9.5,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 10.7,
-   "carries": 2.3,
-   "tds": 0.2
   },
   {
    "player": "Charlie Kolar",
@@ -114,20 +84,9 @@
    "rush_yds": 0.1,
    "targets": 2.4,
    "receptions": 1.6,
-   "rec_yds": 14.6,
+   "rec_yds": 14.2,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Omarion Hampton",
-   "team": "LAC",
-   "position": "RB",
-   "rush_yds": 61.5,
-   "targets": 1.5,
-   "receptions": 1.3,
-   "rec_yds": 8.6,
-   "carries": 14.3,
-   "tds": 0.8
   },
   {
    "player": "David Njoku",
@@ -136,9 +95,86 @@
    "rush_yds": 0.0,
    "targets": 4.2,
    "receptions": 2.8,
-   "rec_yds": 27.5,
+   "rec_yds": 26.7,
    "carries": 0.0,
    "tds": 0.3
+  },
+  {
+   "player": "Keaton Mitchell",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 9.5,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 10.3,
+   "carries": 2.3,
+   "tds": 0.2
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.0,
+   "receptions": 4.5,
+   "rec_yds": 59.2,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Quentin Johnston",
+   "team": "LAC",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 4.8,
+   "receptions": 2.6,
+   "rec_yds": 38.7,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Oronde Gadsden II",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.4,
+   "rec_yds": 12.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.7,
+   "receptions": 3.7,
+   "rec_yds": 55.6,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Greg Dulcich",
+   "team": "MIA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 6.0,
+   "receptions": 4.3,
+   "rec_yds": 46.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "position": "RB",
+   "rush_yds": 12.0,
+   "targets": 1.3,
+   "receptions": 1.0,
+   "rec_yds": 7.2,
+   "carries": 3.9,
+   "tds": 0.1
   },
   {
    "player": "Ollie Gordon II",
@@ -147,16 +183,49 @@
    "rush_yds": 46.9,
    "targets": 3.0,
    "receptions": 2.4,
-   "rec_yds": 15.3,
+   "rec_yds": 14.8,
    "carries": 10.0,
    "tds": 0.4
+  },
+  {
+   "player": "Kevin Coleman Jr.",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 1.8,
+   "targets": 3.6,
+   "receptions": 1.8,
+   "rec_yds": 23.0,
+   "carries": 0.3,
+   "tds": 0.2
+  },
+  {
+   "player": "Chris Bell",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 2.4,
+   "targets": 5.8,
+   "receptions": 3.0,
+   "rec_yds": 36.1,
+   "carries": 0.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Jalen Tolbert",
+   "team": "MIA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.2,
+   "rec_yds": 18.6,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Malik Willis",
    "team": "MIA",
    "position": "QB",
    "rush_yds": 10.7,
-   "pass_yds": 243.5,
+   "pass_yds": 236.2,
    "pass_att": 34.1,
    "carries": 2.6,
    "tds": 0.0
@@ -168,73 +237,7 @@
    "rush_yds": 0.0,
    "targets": 1.6,
    "receptions": 1.0,
-   "rec_yds": 11.8,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jaylen Wright",
-   "team": "MIA",
-   "position": "RB",
-   "rush_yds": 12.0,
-   "targets": 1.3,
-   "receptions": 1.0,
-   "rec_yds": 7.4,
-   "carries": 3.9,
-   "tds": 0.1
-  },
-  {
-   "player": "Chris Bell",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 2.4,
-   "targets": 5.8,
-   "receptions": 3.0,
-   "rec_yds": 37.3,
-   "carries": 0.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Jalen Tolbert",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.2,
-   "rec_yds": 19.2,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.7,
-   "receptions": 3.7,
-   "rec_yds": 57.3,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Kevin Coleman Jr.",
-   "team": "MIA",
-   "position": "WR",
-   "rush_yds": 1.8,
-   "targets": 3.6,
-   "receptions": 1.8,
-   "rec_yds": 23.7,
-   "carries": 0.3,
-   "tds": 0.2
-  },
-  {
-   "player": "Greg Dulcich",
-   "team": "MIA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 6.0,
-   "receptions": 4.3,
-   "rec_yds": 48.3,
+   "rec_yds": 11.4,
    "carries": 0.0,
    "tds": 0.1
   }

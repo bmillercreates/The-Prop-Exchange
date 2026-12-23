@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_CLE_BAL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-22T15:40-05:00",
+ "updated_at": "2026-12-23T15:26-05:00",
  "kickoff": "2026-12-27T13:00",
  "weekday": "Sunday",
  "away": "CLE",
@@ -14,11 +14,11 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 49,
+  "temp_f": 46,
   "wind_mph": 8,
-  "gust_mph": 13,
+  "gust_mph": 20,
   "precip_in": 0.0,
-  "precip_chance": 25
+  "precip_chance": 12
  },
  "teams": {
   "CLE": {
@@ -40,16 +40,6 @@
  "penny_stocks": [],
  "etfs": [],
  "projections": [
-  {
-   "player": "Shedeur Sanders",
-   "team": "CLE",
-   "position": "QB",
-   "rush_yds": 17.8,
-   "pass_yds": 271.3,
-   "pass_att": 33.8,
-   "carries": 3.9,
-   "tds": 0.1
-  },
   {
    "player": "Raheim Sanders",
    "team": "CLE",
@@ -106,6 +96,17 @@
    "tds": 0.1
   },
   {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.5,
+   "receptions": 2.6,
+   "rec_yds": 39.9,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
    "player": "Dylan Sampson",
    "team": "CLE",
    "position": "RB",
@@ -117,15 +118,14 @@
    "tds": 0.2
   },
   {
-   "player": "Denzel Boston",
+   "player": "Shedeur Sanders",
    "team": "CLE",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.5,
-   "receptions": 2.6,
-   "rec_yds": 39.9,
-   "carries": 0.0,
-   "tds": 0.2
+   "position": "QB",
+   "rush_yds": 17.8,
+   "pass_yds": 271.3,
+   "pass_att": 33.8,
+   "carries": 3.9,
+   "tds": 0.1
   },
   {
    "player": "Derrick Henry",
@@ -139,15 +139,15 @@
    "tds": 1.3
   },
   {
-   "player": "Mark Andrews",
+   "player": "Justice Hill",
    "team": "BAL",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 3.7,
-   "receptions": 2.6,
-   "rec_yds": 23.1,
-   "carries": 0.1,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 37.5,
+   "targets": 4.5,
+   "receptions": 3.2,
+   "rec_yds": 19.4,
+   "carries": 5.6,
+   "tds": 0.2
   },
   {
    "player": "Zay Flowers",
@@ -158,17 +158,6 @@
    "receptions": 5.5,
    "rec_yds": 76.5,
    "carries": 0.6,
-   "tds": 0.2
-  },
-  {
-   "player": "Justice Hill",
-   "team": "BAL",
-   "position": "RB",
-   "rush_yds": 37.5,
-   "targets": 4.5,
-   "receptions": 3.2,
-   "rec_yds": 19.4,
-   "carries": 5.6,
    "tds": 0.2
   },
   {
@@ -183,14 +172,25 @@
    "tds": 0.1
   },
   {
-   "player": "Ja'Kobi Lane",
+   "player": "Josh Cuevas",
    "team": "BAL",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.4,
-   "receptions": 2.5,
-   "rec_yds": 35.3,
+   "targets": 1.9,
+   "receptions": 1.4,
+   "rec_yds": 14.7,
    "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 3.7,
+   "receptions": 2.6,
+   "rec_yds": 23.1,
+   "carries": 0.1,
    "tds": 0.1
   },
   {
@@ -204,15 +204,15 @@
    "tds": 0.0
   },
   {
-   "player": "Josh Cuevas",
+   "player": "Ja'Kobi Lane",
    "team": "BAL",
-   "position": "TE",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.4,
-   "rec_yds": 14.7,
+   "targets": 4.4,
+   "receptions": 2.5,
+   "rec_yds": 35.3,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.1
   }
  ]
 }

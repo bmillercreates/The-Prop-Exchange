@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_BUF_DEN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-22T15:40-05:00",
+ "updated_at": "2026-12-23T15:26-05:00",
  "kickoff": "2026-12-25T16:30",
  "weekday": "Friday",
  "away": "BUF",
@@ -14,9 +14,9 @@
   "stadium": "Empower Field at Mile High",
   "kickoff_et": "2026-12-25T16:30:00-05:00",
   "covered": false,
-  "temp_f": 47,
-  "wind_mph": 6,
-  "gust_mph": 9,
+  "temp_f": 46,
+  "wind_mph": 4,
+  "gust_mph": 3,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -43,6 +43,17 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.0,
+   "receptions": 2.2,
+   "rec_yds": 25.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Ty Johnson",
    "team": "BUF",
    "position": "RB",
@@ -54,48 +65,14 @@
    "tds": 0.1
   },
   {
-   "player": "Khalil Shakir",
+   "player": "Josh Allen",
    "team": "BUF",
-   "position": "WR",
-   "rush_yds": 4.5,
-   "targets": 5.9,
-   "receptions": 3.9,
-   "rec_yds": 49.8,
-   "carries": 0.7,
-   "tds": 0.2
-  },
-  {
-   "player": "James Cook",
-   "team": "BUF",
-   "position": "RB",
-   "rush_yds": 97.4,
-   "targets": 1.5,
-   "receptions": 1.2,
-   "rec_yds": 10.6,
-   "carries": 19.2,
-   "tds": 1.1
-  },
-  {
-   "player": "DJ Moore",
-   "team": "BUF",
-   "position": "WR",
-   "rush_yds": 2.7,
-   "targets": 6.6,
-   "receptions": 4.1,
-   "rec_yds": 52.1,
-   "carries": 0.5,
+   "position": "QB",
+   "rush_yds": 39.4,
+   "pass_yds": 233.0,
+   "pass_att": 29.9,
+   "carries": 6.8,
    "tds": 0.3
-  },
-  {
-   "player": "Dawson Knox",
-   "team": "BUF",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.5,
-   "rec_yds": 14.8,
-   "carries": 0.0,
-   "tds": 0.1
   },
   {
    "player": "Dalton Kincaid",
@@ -109,47 +86,48 @@
    "tds": 0.2
   },
   {
-   "player": "Josh Allen",
+   "player": "Dawson Knox",
    "team": "BUF",
-   "position": "QB",
-   "rush_yds": 39.4,
-   "pass_yds": 233.0,
-   "pass_att": 29.9,
-   "carries": 6.8,
-   "tds": 0.3
-  },
-  {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 4.0,
-   "receptions": 2.2,
-   "rec_yds": 25.7,
+   "targets": 2.1,
+   "receptions": 1.5,
+   "rec_yds": 14.8,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Jonah Coleman",
-   "team": "DEN",
+   "player": "James Cook",
+   "team": "BUF",
    "position": "RB",
-   "rush_yds": 32.5,
-   "targets": 2.9,
-   "receptions": 2.6,
-   "rec_yds": 19.2,
-   "carries": 9.4,
-   "tds": 0.7
+   "rush_yds": 97.4,
+   "targets": 1.5,
+   "receptions": 1.2,
+   "rec_yds": 10.6,
+   "carries": 19.2,
+   "tds": 1.1
   },
   {
-   "player": "RJ Harvey",
-   "team": "DEN",
-   "position": "RB",
-   "rush_yds": 11.0,
-   "targets": 5.4,
-   "receptions": 5.0,
-   "rec_yds": 40.8,
-   "carries": 3.2,
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 4.5,
+   "targets": 5.9,
+   "receptions": 3.9,
+   "rec_yds": 49.8,
+   "carries": 0.7,
    "tds": 0.2
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "position": "WR",
+   "rush_yds": 2.7,
+   "targets": 6.6,
+   "receptions": 4.1,
+   "rec_yds": 52.1,
+   "carries": 0.5,
+   "tds": 0.3
   },
   {
    "player": "Jaylen Waddle",
@@ -174,6 +152,38 @@
    "tds": 0.2
   },
   {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "position": "QB",
+   "rush_yds": 9.3,
+   "pass_yds": 242.3,
+   "pass_att": 35.3,
+   "carries": 3.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Troy Franklin",
+   "team": "DEN",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 2.4,
+   "receptions": 1.5,
+   "rec_yds": 19.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "position": "RB",
+   "rush_yds": 32.5,
+   "targets": 2.9,
+   "receptions": 2.6,
+   "rec_yds": 19.2,
+   "carries": 9.4,
+   "tds": 0.7
+  },
+  {
    "player": "Adam Trautman",
    "team": "DEN",
    "position": "TE",
@@ -182,27 +192,6 @@
    "receptions": 1.5,
    "rec_yds": 17.1,
    "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.2,
-   "receptions": 2.2,
-   "rec_yds": 25.2,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Bo Nix",
-   "team": "DEN",
-   "position": "QB",
-   "rush_yds": 9.3,
-   "pass_yds": 242.3,
-   "pass_att": 35.3,
-   "carries": 3.1,
    "tds": 0.1
   },
   {
@@ -217,15 +206,26 @@
    "tds": 0.5
   },
   {
-   "player": "Troy Franklin",
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "position": "RB",
+   "rush_yds": 11.0,
+   "targets": 5.4,
+   "receptions": 5.0,
+   "rec_yds": 40.8,
+   "carries": 3.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Courtland Sutton",
    "team": "DEN",
    "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 2.4,
-   "receptions": 1.5,
-   "rec_yds": 19.0,
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.2,
+   "rec_yds": 25.2,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.3
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_JAX_DAL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-22T15:40-05:00",
+ "updated_at": "2026-12-23T15:26-05:00",
  "kickoff": "2026-12-27T20:20",
  "weekday": "Sunday",
  "away": "JAX",
@@ -36,17 +36,6 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 66.8,
-   "targets": 1.9,
-   "receptions": 1.5,
-   "rec_yds": 14.0,
-   "carries": 13.9,
-   "tds": 0.9
-  },
-  {
    "player": "Chris Rodriguez Jr.",
    "team": "JAX",
    "position": "RB",
@@ -58,17 +47,6 @@
    "tds": 0.3
   },
   {
-   "player": "Ameer Abdullah",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 11.5,
-   "targets": 0.3,
-   "receptions": 0.2,
-   "rec_yds": 1.8,
-   "carries": 2.3,
-   "tds": 0.1
-  },
-  {
    "player": "Parker Washington",
    "team": "JAX",
    "position": "WR",
@@ -78,6 +56,49 @@
    "rec_yds": 62.2,
    "carries": 0.1,
    "tds": 0.3
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": "JAX",
+   "position": "WR",
+   "rush_yds": 0.5,
+   "targets": 5.8,
+   "receptions": 3.6,
+   "rec_yds": 48.5,
+   "carries": 0.1,
+   "tds": 0.3
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 66.8,
+   "targets": 1.9,
+   "receptions": 1.5,
+   "rec_yds": 14.0,
+   "carries": 13.9,
+   "tds": 0.9
+  },
+  {
+   "player": "Nate Boerkircher",
+   "team": "JAX",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.4,
+   "receptions": 1.0,
+   "rec_yds": 10.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "position": "QB",
+   "rush_yds": 15.3,
+   "pass_yds": 230.4,
+   "pass_att": 28.9,
+   "carries": 3.2,
+   "tds": 0.0
   },
   {
    "player": "J.K. Dobbins",
@@ -102,14 +123,26 @@
    "tds": 0.1
   },
   {
-   "player": "Trevor Lawrence",
+   "player": "Brenton Strange",
    "team": "JAX",
-   "position": "QB",
-   "rush_yds": 15.3,
-   "pass_yds": 230.4,
-   "pass_att": 28.9,
-   "carries": 3.2,
-   "tds": 0.0
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.0,
+   "receptions": 2.3,
+   "rec_yds": 23.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Ameer Abdullah",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 11.5,
+   "targets": 0.3,
+   "receptions": 0.2,
+   "rec_yds": 1.8,
+   "carries": 2.3,
+   "tds": 0.1
   },
   {
    "player": "Brian Thomas Jr.",
@@ -123,37 +156,15 @@
    "tds": 0.3
   },
   {
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.0,
-   "receptions": 2.3,
-   "rec_yds": 23.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jakobi Meyers",
-   "team": "JAX",
+   "player": "George Pickens",
+   "team": "DAL",
    "position": "WR",
-   "rush_yds": 0.5,
-   "targets": 5.8,
-   "receptions": 3.6,
-   "rec_yds": 48.5,
+   "rush_yds": 0.8,
+   "targets": 9.9,
+   "receptions": 6.4,
+   "rec_yds": 92.0,
    "carries": 0.1,
    "tds": 0.3
-  },
-  {
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.4,
-   "receptions": 1.0,
-   "rec_yds": 10.3,
-   "carries": 0.0,
-   "tds": 0.1
   },
   {
    "player": "Dak Prescott",
@@ -164,17 +175,6 @@
    "pass_att": 34.6,
    "carries": 3.6,
    "tds": 0.2
-  },
-  {
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 10.2,
-   "receptions": 7.0,
-   "rec_yds": 98.3,
-   "carries": 0.0,
-   "tds": 0.5
   },
   {
    "player": "Brevyn Spann-Ford",
@@ -188,17 +188,6 @@
    "tds": 0.1
   },
   {
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 5.4,
-   "receptions": 4.0,
-   "rec_yds": 49.2,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
    "player": "Javonte Williams",
    "team": "DAL",
    "position": "RB",
@@ -210,15 +199,26 @@
    "tds": 0.9
   },
   {
-   "player": "George Pickens",
+   "player": "Ryan Flournoy",
    "team": "DAL",
    "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 9.9,
-   "receptions": 6.4,
-   "rec_yds": 92.0,
-   "carries": 0.1,
-   "tds": 0.3
+   "rush_yds": 0.2,
+   "targets": 5.4,
+   "receptions": 4.0,
+   "rec_yds": 49.2,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 10.2,
+   "receptions": 7.0,
+   "rec_yds": 98.3,
+   "carries": 0.0,
+   "tds": 0.5
   }
  ]
 }
