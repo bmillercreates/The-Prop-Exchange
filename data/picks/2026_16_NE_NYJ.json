@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_NE_NYJ",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-23T15:26-05:00",
+ "updated_at": "2026-12-24T15:27-05:00",
  "kickoff": "2026-12-27T13:00",
  "weekday": "Sunday",
  "away": "NE",
@@ -14,24 +14,24 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 46,
-  "wind_mph": 5,
-  "gust_mph": 11,
+  "temp_f": 47,
+  "wind_mph": 8,
+  "gust_mph": 18,
   "precip_in": 0.0,
-  "precip_chance": 7
+  "precip_chance": 9
  },
  "teams": {
   "NE": {
-   "implied_pts": 19.0,
-   "margin": -2.5,
-   "plays": 58.9,
-   "pass_att": 30.9,
+   "implied_pts": 19.2,
+   "margin": -3.0,
+   "plays": 59.4,
+   "pass_att": 31.3,
    "notes": []
   },
   "NYJ": {
-   "implied_pts": 21.5,
-   "margin": 2.5,
-   "plays": 59.1,
+   "implied_pts": 22.2,
+   "margin": 3.0,
+   "plays": 59.5,
    "pass_att": 25.6,
    "notes": []
   }
@@ -45,10 +45,21 @@
    "team": "NE",
    "position": "WR",
    "rush_yds": 0.4,
-   "targets": 4.4,
+   "targets": 4.5,
    "receptions": 2.8,
-   "rec_yds": 35.0,
+   "rec_yds": 35.5,
    "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Kyle Williams",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 1.4,
+   "targets": 1.8,
+   "receptions": 0.9,
+   "rec_yds": 13.7,
+   "carries": 0.2,
    "tds": 0.0
   },
   {
@@ -58,7 +69,18 @@
    "rush_yds": 0.0,
    "targets": 3.3,
    "receptions": 1.9,
-   "rec_yds": 26.9,
+   "rec_yds": 27.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Efton Chism III",
+   "team": "NE",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 2.2,
+   "receptions": 1.4,
+   "rec_yds": 14.8,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -67,44 +89,11 @@
    "team": "NE",
    "position": "WR",
    "rush_yds": 1.2,
-   "targets": 5.7,
+   "targets": 5.8,
    "receptions": 3.6,
-   "rec_yds": 38.5,
+   "rec_yds": 39.0,
    "carries": 0.2,
    "tds": 0.3
-  },
-  {
-   "player": "Kyle Williams",
-   "team": "NE",
-   "position": "WR",
-   "rush_yds": 1.4,
-   "targets": 1.7,
-   "receptions": 0.9,
-   "rec_yds": 13.5,
-   "carries": 0.2,
-   "tds": 0.0
-  },
-  {
-   "player": "Efton Chism III",
-   "team": "NE",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 2.1,
-   "receptions": 1.4,
-   "rec_yds": 14.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "team": "NE",
-   "position": "RB",
-   "rush_yds": 59.8,
-   "targets": 4.8,
-   "receptions": 3.7,
-   "rec_yds": 29.8,
-   "carries": 13.5,
-   "tds": 0.6
   },
   {
    "player": "Eli Raridon",
@@ -112,31 +101,10 @@
    "position": "TE",
    "rush_yds": 0.0,
    "targets": 4.1,
-   "receptions": 2.7,
-   "rec_yds": 43.1,
+   "receptions": 2.8,
+   "rec_yds": 43.6,
    "carries": 0.0,
    "tds": 0.2
-  },
-  {
-   "player": "Tommy DeVito",
-   "team": "NE",
-   "position": "QB",
-   "rush_yds": 9.7,
-   "pass_yds": 203.1,
-   "pass_att": 30.9,
-   "carries": 2.6,
-   "tds": 0.0
-  },
-  {
-   "player": "Hunter Henry",
-   "team": "NE",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.3,
-   "receptions": 3.5,
-   "rec_yds": 41.5,
-   "carries": 0.0,
-   "tds": 0.4
   },
   {
    "player": "Corey Kiner",
@@ -150,59 +118,36 @@
    "tds": 0.1
   },
   {
-   "player": "Braelon Allen",
-   "team": "NYJ",
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
    "position": "RB",
-   "rush_yds": 69.9,
-   "targets": 2.2,
-   "receptions": 1.6,
-   "rec_yds": 12.2,
-   "carries": 15.2,
+   "rush_yds": 59.7,
+   "targets": 4.9,
+   "receptions": 3.8,
+   "rec_yds": 30.2,
+   "carries": 13.5,
    "tds": 0.6
   },
   {
-   "player": "Kenyon Sadiq",
-   "team": "NYJ",
-   "position": "TE",
-   "rush_yds": 0.1,
-   "targets": 2.6,
-   "receptions": 1.8,
-   "rec_yds": 18.0,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Breece Hall",
-   "team": "NYJ",
-   "position": "RB",
-   "rush_yds": 42.8,
-   "targets": 2.9,
-   "receptions": 2.1,
-   "rec_yds": 20.1,
-   "carries": 11.7,
-   "tds": 0.4
-  },
-  {
-   "player": "Mason Taylor",
-   "team": "NYJ",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.0,
-   "receptions": 2.2,
-   "rec_yds": 21.2,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Omar Cooper Jr.",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 1.9,
-   "rec_yds": 27.2,
-   "carries": 0.0,
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "position": "QB",
+   "rush_yds": 9.7,
+   "pass_yds": 205.8,
+   "pass_att": 31.3,
+   "carries": 2.6,
    "tds": 0.0
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.4,
+   "receptions": 3.5,
+   "rec_yds": 42.0,
+   "carries": 0.0,
+   "tds": 0.4
   },
   {
    "player": "Adonai Mitchell",
@@ -216,14 +161,37 @@
    "tds": 0.3
   },
   {
-   "player": "Geno Smith",
+   "player": "Omar Cooper Jr.",
    "team": "NYJ",
-   "position": "QB",
-   "rush_yds": 6.2,
-   "pass_yds": 198.2,
-   "pass_att": 25.6,
-   "carries": 2.0,
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.7,
+   "receptions": 1.9,
+   "rec_yds": 27.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Mason Taylor",
+   "team": "NYJ",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.0,
+   "receptions": 2.2,
+   "rec_yds": 21.2,
+   "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "position": "RB",
+   "rush_yds": 43.4,
+   "targets": 2.9,
+   "receptions": 2.1,
+   "rec_yds": 20.1,
+   "carries": 11.9,
+   "tds": 0.4
   },
   {
    "player": "Garrett Wilson",
@@ -235,6 +203,38 @@
    "rec_yds": 57.7,
    "carries": 0.0,
    "tds": 0.3
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "position": "QB",
+   "rush_yds": 6.3,
+   "pass_yds": 198.2,
+   "pass_att": 25.6,
+   "carries": 2.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Kenyon Sadiq",
+   "team": "NYJ",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 2.6,
+   "receptions": 1.8,
+   "rec_yds": 18.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Braelon Allen",
+   "team": "NYJ",
+   "position": "RB",
+   "rush_yds": 70.8,
+   "targets": 2.2,
+   "receptions": 1.6,
+   "rec_yds": 12.2,
+   "carries": 15.4,
+   "tds": 0.6
   }
  ]
 }

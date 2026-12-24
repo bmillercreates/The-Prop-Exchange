@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_LA_SEA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-23T15:26-05:00",
+ "updated_at": "2026-12-24T15:27-05:00",
  "kickoff": "2026-12-25T20:15",
  "weekday": "Friday",
  "away": "LA",
@@ -14,27 +14,27 @@
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-25T20:15:00-05:00",
   "covered": false,
-  "temp_f": 43,
-  "wind_mph": 12,
+  "temp_f": 41,
+  "wind_mph": 9,
   "gust_mph": 23,
-  "precip_in": 0.02,
-  "precip_chance": 19
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "teams": {
   "LA": {
-   "implied_pts": 18.5,
+   "implied_pts": 17.5,
    "margin": -3.5,
-   "plays": 58.4,
-   "pass_att": 28.0,
+   "plays": 57.5,
+   "pass_att": 27.5,
    "notes": [
     "short week"
    ]
   },
   "SEA": {
-   "implied_pts": 22.0,
+   "implied_pts": 21.0,
    "margin": 3.5,
-   "plays": 56.1,
-   "pass_att": 23.4,
+   "plays": 55.2,
+   "pass_att": 23.0,
    "notes": []
   }
  },
@@ -43,34 +43,56 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Tyler Higbee",
-   "team": "LA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.8,
-   "receptions": 2.5,
-   "rec_yds": 22.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Tutu Atwell",
    "team": "LA",
    "position": "WR",
    "rush_yds": 0.0,
    "targets": 2.2,
    "receptions": 1.2,
-   "rec_yds": 14.4,
+   "rec_yds": 14.2,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 62.1,
+   "targets": 2.1,
+   "receptions": 1.5,
+   "rec_yds": 10.1,
+   "carries": 14.7,
+   "tds": 0.5
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 30.7,
+   "targets": 3.3,
+   "receptions": 2.5,
+   "rec_yds": 14.6,
+   "carries": 8.9,
+   "tds": 0.4
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.5,
+   "rec_yds": 22.3,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Matthew Stafford",
    "team": "LA",
    "position": "QB",
-   "rush_yds": 5.3,
-   "pass_yds": 156.5,
-   "pass_att": 28.0,
+   "rush_yds": 5.2,
+   "pass_yds": 154.2,
+   "pass_att": 27.5,
    "carries": 1.5,
    "tds": 0.0
   },
@@ -81,7 +103,18 @@
    "rush_yds": 0.0,
    "targets": 1.7,
    "receptions": 0.9,
-   "rec_yds": 10.6,
+   "rec_yds": 10.4,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.7,
+   "receptions": 3.7,
+   "rec_yds": 26.3,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -90,55 +123,54 @@
    "team": "LA",
    "position": "WR",
    "rush_yds": 0.9,
-   "targets": 4.5,
-   "receptions": 2.7,
-   "rec_yds": 30.3,
+   "targets": 4.4,
+   "receptions": 2.6,
+   "rec_yds": 29.9,
    "carries": 0.1,
    "tds": 0.1
   },
   {
-   "player": "Blake Corum",
-   "team": "LA",
+   "player": "Emanuel Wilson",
+   "team": "SEA",
    "position": "RB",
-   "rush_yds": 63.0,
-   "targets": 2.1,
-   "receptions": 1.5,
-   "rec_yds": 10.2,
-   "carries": 15.0,
-   "tds": 0.5
+   "rush_yds": 38.3,
+   "targets": 1.8,
+   "receptions": 1.4,
+   "rec_yds": 14.3,
+   "carries": 11.1,
+   "tds": 0.3
   },
   {
-   "player": "Colby Parkinson",
-   "team": "LA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.8,
-   "receptions": 3.7,
-   "rec_yds": 26.7,
-   "carries": 0.0,
-   "tds": 0.2
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "position": "QB",
+   "rush_yds": 6.1,
+   "pass_yds": 157.5,
+   "pass_att": 23.0,
+   "carries": 1.0,
+   "tds": 0.0
   },
   {
-   "player": "Kyren Williams",
-   "team": "LA",
-   "position": "RB",
-   "rush_yds": 31.2,
-   "targets": 3.4,
-   "receptions": 2.6,
-   "rec_yds": 14.8,
-   "carries": 9.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Cooper Kupp",
+   "player": "Rashid Shaheed",
    "team": "SEA",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.0,
-   "receptions": 1.9,
-   "rec_yds": 20.4,
-   "carries": 0.0,
-   "tds": 0.3
+   "rush_yds": 2.5,
+   "targets": 2.3,
+   "receptions": 1.3,
+   "rec_yds": 13.6,
+   "carries": 0.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 8.0,
+   "receptions": 5.3,
+   "rec_yds": 77.3,
+   "carries": 0.1,
+   "tds": 0.4
   },
   {
    "player": "AJ Barner",
@@ -147,63 +179,31 @@
    "rush_yds": 1.0,
    "targets": 3.1,
    "receptions": 2.0,
-   "rec_yds": 17.0,
+   "rec_yds": 16.7,
    "carries": 0.8,
    "tds": 0.3
   },
   {
-   "player": "Jaxon Smith-Njigba",
+   "player": "Cooper Kupp",
    "team": "SEA",
    "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 8.1,
-   "receptions": 5.4,
-   "rec_yds": 78.5,
-   "carries": 0.1,
-   "tds": 0.5
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 1.9,
+   "rec_yds": 20.1,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Zach Charbonnet",
    "team": "SEA",
    "position": "RB",
-   "rush_yds": 55.1,
+   "rush_yds": 54.3,
    "targets": 2.1,
    "receptions": 1.7,
-   "rec_yds": 13.7,
-   "carries": 15.8,
+   "rec_yds": 13.5,
+   "carries": 15.6,
    "tds": 0.7
-  },
-  {
-   "player": "Rashid Shaheed",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 2.5,
-   "targets": 2.4,
-   "receptions": 1.3,
-   "rec_yds": 13.9,
-   "carries": 0.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Emanuel Wilson",
-   "team": "SEA",
-   "position": "RB",
-   "rush_yds": 38.9,
-   "targets": 1.9,
-   "receptions": 1.4,
-   "rec_yds": 14.5,
-   "carries": 11.3,
-   "tds": 0.3
-  },
-  {
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "rush_yds": 6.2,
-   "pass_yds": 159.9,
-   "pass_att": 23.4,
-   "carries": 1.0,
-   "tds": 0.0
   }
  ]
 }
