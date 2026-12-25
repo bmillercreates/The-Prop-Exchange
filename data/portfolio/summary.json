@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-21T23:35-05:00",
+ "updated_at": "2026-12-24T23:35-05:00",
  "overall": {
-  "wins": 146,
-  "losses": 200,
+  "wins": 147,
+  "losses": 202,
   "pushes": 0,
-  "units": -24.57,
-  "roi": -0.071,
-  "hit_rate": 0.422,
-  "bets": 346
+  "units": -25.49,
+  "roi": -0.073,
+  "hit_rate": 0.4212,
+  "bets": 349
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 107,
-   "losses": 123,
+   "wins": 108,
+   "losses": 124,
    "pushes": 0,
-   "units": -29.71,
-   "roi": -0.1292,
-   "hit_rate": 0.4652,
-   "bets": 230
+   "units": -29.63,
+   "roi": -0.1277,
+   "hit_rate": 0.4655,
+   "bets": 232
   },
   "Penny Stock": {
    "wins": 25,
-   "losses": 60,
+   "losses": 61,
    "pushes": 0,
-   "units": -2.21,
-   "roi": -0.026,
-   "hit_rate": 0.2941,
-   "bets": 85
+   "units": -3.21,
+   "roi": -0.0373,
+   "hit_rate": 0.2907,
+   "bets": 86
   },
   "ETF": {
    "wins": 14,
@@ -138,9 +138,70 @@
   {
    "date": "2026-12-21",
    "units": -24.57
+  },
+  {
+   "date": "2026-12-24",
+   "units": -25.49
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_HOU_PHI",
+   "matchup": "HOU @ PHI",
+   "kickoff": "2026-12-24T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-24T23:35-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Xavier Hutchinson Yes anytime TD",
+   "player": "Xavier Hutchinson",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 360,
+   "edge": 0.0663,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_16_HOU_PHI",
+   "matchup": "HOU @ PHI",
+   "kickoff": "2026-12-24T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-24T23:35-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Makai Lemon Over 3.5 receptions",
+   "player": "Makai Lemon",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 3.5,
+   "price": 108,
+   "edge": 0.0246,
+   "actual": 4.0,
+   "result": "win",
+   "units": 1.08
+  },
+  {
+   "game_id": "2026_16_HOU_PHI",
+   "matchup": "HOU @ PHI",
+   "kickoff": "2026-12-24T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-24T23:35-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "C.J. Stroud Over 213.5 passing yards",
+   "player": "C.J. Stroud",
+   "market": "player_pass_yds",
+   "side": "Over",
+   "line": 213.5,
+   "price": -113,
+   "edge": 0.0042,
+   "actual": 114.0,
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_15_NE_KC",
    "matchup": "NE @ KC",
@@ -667,63 +728,6 @@
    "actual": 215.0,
    "result": "win",
    "units": 0.893
-  },
-  {
-   "game_id": "2026_15_MIA_GB",
-   "matchup": "MIA @ GB",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Greg Dulcich Over 2.5 receptions",
-   "player": "Greg Dulcich",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 2.5,
-   "price": -113,
-   "edge": 0.1106,
-   "actual": 3.0,
-   "result": "win",
-   "units": 0.885
-  },
-  {
-   "game_id": "2026_15_MIA_GB",
-   "matchup": "MIA @ GB",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Caleb Douglas Over 3.5 receptions",
-   "player": "Caleb Douglas",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 3.5,
-   "price": -130,
-   "edge": 0.0699,
-   "actual": 1.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_15_BAL_PIT",
-   "matchup": "BAL @ PIT",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:40-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Rico Dowdle Under 28.5 rushing yards",
-   "player": "Rico Dowdle",
-   "market": "player_rush_yds",
-   "side": "Under",
-   "line": 28.5,
-   "price": -114,
-   "edge": 0.0935,
-   "actual": 38.0,
-   "result": "loss",
-   "units": -1.0
   }
  ]
 }
