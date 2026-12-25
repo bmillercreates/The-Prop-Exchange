@@ -6998,5 +6998,43 @@
   "actual": 0.0,
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_16_GB_CHI",
+  "matchup": "GB @ CHI",
+  "kickoff": "2026-12-25T13:00",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-25T16:20-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Caleb Williams Under 21.5 rushing yards",
+  "player": "Caleb Williams",
+  "market": "player_rush_yds",
+  "side": "Under",
+  "line": 21.5,
+  "price": -113,
+  "edge": 0.0882,
+  "actual": 6.0,
+  "result": "win",
+  "units": 0.885
+ },
+ {
+  "game_id": "2026_16_GB_CHI",
+  "matchup": "GB @ CHI",
+  "kickoff": "2026-12-25T13:00",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-25T16:20-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Kalif Raymond Over 2.5 receptions",
+  "player": "Kalif Raymond",
+  "market": "player_receptions",
+  "side": "Over",
+  "line": 2.5,
+  "price": -126,
+  "edge": 0.0451,
+  "actual": 2.0,
+  "result": "loss",
+  "units": -1.0
  }
 ]

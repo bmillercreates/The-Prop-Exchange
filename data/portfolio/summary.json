@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-24T23:35-05:00",
+ "updated_at": "2026-12-25T16:20-05:00",
  "overall": {
-  "wins": 147,
-  "losses": 202,
+  "wins": 148,
+  "losses": 203,
   "pushes": 0,
-  "units": -25.49,
-  "roi": -0.073,
-  "hit_rate": 0.4212,
-  "bets": 349
+  "units": -25.6,
+  "roi": -0.0729,
+  "hit_rate": 0.4217,
+  "bets": 351
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 108,
-   "losses": 124,
+   "wins": 109,
+   "losses": 125,
    "pushes": 0,
-   "units": -29.63,
-   "roi": -0.1277,
-   "hit_rate": 0.4655,
-   "bets": 232
+   "units": -29.74,
+   "roi": -0.1271,
+   "hit_rate": 0.4658,
+   "bets": 234
   },
   "Penny Stock": {
    "wins": 25,
@@ -142,9 +142,51 @@
   {
    "date": "2026-12-24",
    "units": -25.49
+  },
+  {
+   "date": "2026-12-25",
+   "units": -25.6
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_GB_CHI",
+   "matchup": "GB @ CHI",
+   "kickoff": "2026-12-25T13:00",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-25T16:20-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Caleb Williams Under 21.5 rushing yards",
+   "player": "Caleb Williams",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 21.5,
+   "price": -113,
+   "edge": 0.0882,
+   "actual": 6.0,
+   "result": "win",
+   "units": 0.885
+  },
+  {
+   "game_id": "2026_16_GB_CHI",
+   "matchup": "GB @ CHI",
+   "kickoff": "2026-12-25T13:00",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-25T16:20-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Kalif Raymond Over 2.5 receptions",
+   "player": "Kalif Raymond",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 2.5,
+   "price": -126,
+   "edge": 0.0451,
+   "actual": 2.0,
+   "result": "loss",
+   "units": -1.0
+  },
   {
    "game_id": "2026_16_HOU_PHI",
    "matchup": "HOU @ PHI",
@@ -690,44 +732,6 @@
    "actual": 0,
    "result": "loss",
    "units": -1.0
-  },
-  {
-   "game_id": "2026_15_IND_TEN",
-   "matchup": "IND @ TEN",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Laquon Treadwell Under 30.5 receiving yards",
-   "player": "Laquon Treadwell",
-   "market": "player_reception_yds",
-   "side": "Under",
-   "line": 30.5,
-   "price": -113,
-   "edge": 0.0684,
-   "actual": 12.0,
-   "result": "win",
-   "units": 0.885
-  },
-  {
-   "game_id": "2026_15_MIA_GB",
-   "matchup": "MIA @ GB",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Jordan Love Under 281.5 passing yards",
-   "player": "Jordan Love",
-   "market": "player_pass_yds",
-   "side": "Under",
-   "line": 281.5,
-   "price": -112,
-   "edge": 0.1799,
-   "actual": 215.0,
-   "result": "win",
-   "units": 0.893
   }
  ]
 }
