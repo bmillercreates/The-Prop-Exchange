@@ -1,24 +1,24 @@
 {
  "game_id": "2026_16_LA_SEA",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-24T15:27-05:00",
+ "updated_at": "2026-12-25T15:24-05:00",
  "kickoff": "2026-12-25T20:15",
  "weekday": "Friday",
  "away": "LA",
  "home": "SEA",
  "stadium": "Lumen Field",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-25T15:24-05:00",
  "weather": {
   "game_id": "2026_16_LA_SEA",
   "stadium": "Lumen Field",
   "kickoff_et": "2026-12-25T20:15:00-05:00",
   "covered": false,
-  "temp_f": 41,
-  "wind_mph": 9,
-  "gust_mph": 23,
+  "temp_f": 42,
+  "wind_mph": 6,
+  "gust_mph": 17,
   "precip_in": 0.0,
-  "precip_chance": 0
+  "precip_chance": 1
  },
  "teams": {
   "LA": {
@@ -33,15 +33,86 @@
   "SEA": {
    "implied_pts": 21.0,
    "margin": 3.5,
-   "plays": 55.2,
-   "pass_att": 23.0,
+   "plays": 55.3,
+   "pass_att": 23.1,
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Matthew Stafford",
+   "team": "LA",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 197.5,
+   "title": "Matthew Stafford Under 197.5 passing yards",
+   "price": -113,
+   "book": "fanduel",
+   "model_prob": 0.6073,
+   "fair_prob": 0.5,
+   "prob_edge": 0.1073,
+   "edge": 0.1448,
+   "projection": 154.42,
+   "flags": [],
+   "why": [
+    "Model projects 154 yards vs. a line of 197.5 (81% chance to go under on its own).",
+    "Expected to throw about 28 times; completion % over expected is +2.6 lately.",
+    "The Seahawks defense allows 18% fewer passing yards to QBs than average."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Kyren Williams",
+   "team": "LA",
+   "position": "RB",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Kyren Williams Yes anytime TD",
+   "price": 300,
+   "book": "draftkings",
+   "model_prob": 0.2658,
+   "fair_prob": 0.2336,
+   "prob_edge": 0.0321,
+   "edge": 0.063,
+   "projection": 0.39,
+   "flags": [],
+   "why": [
+    "Model gives him a 33% chance to score; the odds imply about 23%.",
+    "Gets 22% of the Rams' red-zone touches.",
+    "Also factored in: short week."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
+  {
+   "player": "Kyren Williams",
+   "team": "LA",
+   "position": "RB",
+   "rush_yds": 30.7,
+   "targets": 3.3,
+   "receptions": 2.5,
+   "rec_yds": 14.6,
+   "carries": 8.9,
+   "tds": 0.4
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LA",
+   "position": "QB",
+   "rush_yds": 5.2,
+   "pass_yds": 154.4,
+   "pass_att": 27.5,
+   "carries": 1.5,
+   "tds": 0.0
+  },
   {
    "player": "Tutu Atwell",
    "team": "LA",
@@ -52,6 +123,17 @@
    "rec_yds": 14.2,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.5,
+   "rec_yds": 22.4,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Blake Corum",
@@ -65,38 +147,6 @@
    "tds": 0.5
   },
   {
-   "player": "Kyren Williams",
-   "team": "LA",
-   "position": "RB",
-   "rush_yds": 30.7,
-   "targets": 3.3,
-   "receptions": 2.5,
-   "rec_yds": 14.6,
-   "carries": 8.9,
-   "tds": 0.4
-  },
-  {
-   "player": "Tyler Higbee",
-   "team": "LA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.7,
-   "receptions": 2.5,
-   "rec_yds": 22.3,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Matthew Stafford",
-   "team": "LA",
-   "position": "QB",
-   "rush_yds": 5.2,
-   "pass_yds": 154.2,
-   "pass_att": 27.5,
-   "carries": 1.5,
-   "tds": 0.0
-  },
-  {
    "player": "CJ Daniels",
    "team": "LA",
    "position": "WR",
@@ -105,6 +155,17 @@
    "receptions": 0.9,
    "rec_yds": 10.4,
    "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LA",
+   "position": "WR",
+   "rush_yds": 0.9,
+   "targets": 4.4,
+   "receptions": 2.6,
+   "rec_yds": 29.8,
+   "carries": 0.1,
    "tds": 0.1
   },
   {
@@ -119,91 +180,69 @@
    "tds": 0.1
   },
   {
-   "player": "Konata Mumpfield",
-   "team": "LA",
-   "position": "WR",
-   "rush_yds": 0.9,
-   "targets": 4.4,
-   "receptions": 2.6,
-   "rec_yds": 29.9,
-   "carries": 0.1,
-   "tds": 0.1
-  },
-  {
-   "player": "Emanuel Wilson",
-   "team": "SEA",
-   "position": "RB",
-   "rush_yds": 38.3,
-   "targets": 1.8,
-   "receptions": 1.4,
-   "rec_yds": 14.3,
-   "carries": 11.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "rush_yds": 6.1,
-   "pass_yds": 157.5,
-   "pass_att": 23.0,
-   "carries": 1.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Rashid Shaheed",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 2.5,
-   "targets": 2.3,
-   "receptions": 1.3,
-   "rec_yds": 13.6,
-   "carries": 0.4,
-   "tds": 0.1
-  },
-  {
    "player": "Jaxon Smith-Njigba",
    "team": "SEA",
    "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 8.0,
-   "receptions": 5.3,
-   "rec_yds": 77.3,
-   "carries": 0.1,
-   "tds": 0.4
+   "rush_yds": 1.8,
+   "targets": 8.8,
+   "receptions": 5.9,
+   "rec_yds": 85.4,
+   "carries": 0.3,
+   "tds": 0.6
   },
   {
    "player": "AJ Barner",
    "team": "SEA",
    "position": "TE",
-   "rush_yds": 1.0,
-   "targets": 3.1,
-   "receptions": 2.0,
-   "rec_yds": 16.7,
-   "carries": 0.8,
-   "tds": 0.3
+   "rush_yds": 0.9,
+   "targets": 3.4,
+   "receptions": 2.2,
+   "rec_yds": 18.5,
+   "carries": 0.7,
+   "tds": 0.4
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "position": "QB",
+   "rush_yds": 13.1,
+   "pass_yds": 157.8,
+   "pass_att": 23.1,
+   "carries": 2.2,
+   "tds": 0.0
   },
   {
    "player": "Cooper Kupp",
    "team": "SEA",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 1.9,
-   "rec_yds": 20.1,
+   "targets": 3.2,
+   "receptions": 2.0,
+   "rec_yds": 21.7,
    "carries": 0.0,
    "tds": 0.3
   },
   {
-   "player": "Zach Charbonnet",
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 5.1,
+   "targets": 2.7,
+   "receptions": 1.5,
+   "rec_yds": 15.8,
+   "carries": 0.8,
+   "tds": 0.2
+  },
+  {
+   "player": "Emanuel Wilson",
    "team": "SEA",
    "position": "RB",
-   "rush_yds": 54.3,
-   "targets": 2.1,
-   "receptions": 1.7,
-   "rec_yds": 13.5,
-   "carries": 15.6,
-   "tds": 0.7
+   "rush_yds": 81.5,
+   "targets": 1.9,
+   "receptions": 1.4,
+   "rec_yds": 14.7,
+   "carries": 23.7,
+   "tds": 0.5
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_16_ARI_NO",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-24T15:27-05:00",
+ "updated_at": "2026-12-25T15:24-05:00",
  "kickoff": "2026-12-27T13:00",
  "weekday": "Sunday",
  "away": "ARI",
@@ -19,7 +19,7 @@
   "ARI": {
    "implied_pts": 19.0,
    "margin": -6.5,
-   "plays": 61.3,
+   "plays": 61.4,
    "pass_att": 33.9,
    "notes": [
     "West Coast team in an early East kickoff"
@@ -38,6 +38,17 @@
  "etfs": [],
  "projections": [
   {
+   "player": "Elijah Higgins",
+   "team": "ARI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.5,
+   "receptions": 1.1,
+   "rec_yds": 12.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Reggie Virgil",
    "team": "ARI",
    "position": "WR",
@@ -49,36 +60,37 @@
    "tds": 0.3
   },
   {
-   "player": "Bam Knight",
-   "team": "ARI",
-   "position": "RB",
-   "rush_yds": 29.1,
-   "targets": 1.2,
-   "receptions": 0.9,
-   "rec_yds": 7.0,
-   "carries": 5.3,
-   "tds": 0.3
-  },
-  {
-   "player": "Kedon Slovis",
-   "team": "ARI",
-   "position": "QB",
-   "rush_yds": 4.6,
-   "pass_yds": 274.1,
-   "pass_att": 33.9,
-   "carries": 1.2,
-   "tds": 0.0
-  },
-  {
    "player": "Tyler Allgeier",
    "team": "ARI",
    "position": "RB",
-   "rush_yds": 51.9,
+   "rush_yds": 54.9,
    "targets": 1.6,
    "receptions": 1.3,
    "rec_yds": 9.8,
-   "carries": 11.1,
+   "carries": 11.8,
    "tds": 0.3
+  },
+  {
+   "player": "Bam Knight",
+   "team": "ARI",
+   "position": "RB",
+   "rush_yds": 30.8,
+   "targets": 1.2,
+   "receptions": 0.9,
+   "rec_yds": 7.0,
+   "carries": 5.6,
+   "tds": 0.3
+  },
+  {
+   "player": "Simi Fehoko",
+   "team": "ARI",
+   "position": "WR",
+   "rush_yds": 1.9,
+   "targets": 3.6,
+   "receptions": 1.9,
+   "rec_yds": 24.2,
+   "carries": 0.3,
+   "tds": 0.1
   },
   {
    "player": "Trey McBride",
@@ -87,20 +99,19 @@
    "rush_yds": 0.1,
    "targets": 9.5,
    "receptions": 7.1,
-   "rec_yds": 68.0,
+   "rec_yds": 68.2,
    "carries": 0.1,
    "tds": 0.4
   },
   {
-   "player": "Simi Fehoko",
+   "player": "Josh Johnson",
    "team": "ARI",
-   "position": "WR",
-   "rush_yds": 1.8,
-   "targets": 3.6,
-   "receptions": 1.9,
-   "rec_yds": 24.1,
-   "carries": 0.3,
-   "tds": 0.1
+   "position": "QB",
+   "rush_yds": 3.2,
+   "pass_yds": 219.4,
+   "pass_att": 33.9,
+   "carries": 0.8,
+   "tds": 0.0
   },
   {
    "player": "Harrison Wallace III",
@@ -114,26 +125,14 @@
    "tds": 0.2
   },
   {
-   "player": "Elijah Higgins",
-   "team": "ARI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 1.1,
-   "rec_yds": 12.1,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Audric Estime",
+   "player": "Spencer Rattler",
    "team": "NO",
-   "position": "RB",
-   "rush_yds": 31.1,
-   "targets": 0.6,
-   "receptions": 0.4,
-   "rec_yds": 3.3,
-   "carries": 6.0,
-   "tds": 0.3
+   "position": "QB",
+   "rush_yds": 10.6,
+   "pass_yds": 226.7,
+   "pass_att": 31.6,
+   "carries": 2.8,
+   "tds": 0.1
   },
   {
    "player": "Jordyn Tyson",
@@ -147,25 +146,15 @@
    "tds": 0.2
   },
   {
-   "player": "Chris Olave",
+   "player": "Audric Estime",
    "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 8.0,
-   "receptions": 4.8,
-   "rec_yds": 71.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Spencer Rattler",
-   "team": "NO",
-   "position": "QB",
-   "rush_yds": 10.6,
-   "pass_yds": 226.4,
-   "pass_att": 31.6,
-   "carries": 2.8,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 31.1,
+   "targets": 0.6,
+   "receptions": 0.4,
+   "rec_yds": 3.3,
+   "carries": 6.0,
+   "tds": 0.3
   },
   {
    "player": "Noah Fant",
@@ -174,31 +163,20 @@
    "rush_yds": 0.0,
    "targets": 2.2,
    "receptions": 1.5,
-   "rec_yds": 13.3,
+   "rec_yds": 13.4,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Juwan Johnson",
+   "player": "Chris Olave",
    "team": "NO",
-   "position": "TE",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.7,
-   "receptions": 4.0,
-   "rec_yds": 42.1,
+   "targets": 8.0,
+   "receptions": 4.8,
+   "rec_yds": 71.6,
    "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Travis Etienne",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 52.5,
-   "targets": 2.7,
-   "receptions": 2.0,
-   "rec_yds": 13.4,
-   "carries": 11.0,
-   "tds": 0.6
+   "tds": 0.1
   },
   {
    "player": "Devaughn Vele",
@@ -210,6 +188,28 @@
    "rec_yds": 25.9,
    "carries": 0.0,
    "tds": 0.3
+  },
+  {
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.7,
+   "receptions": 4.0,
+   "rec_yds": 42.2,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Travis Etienne",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 52.5,
+   "targets": 2.7,
+   "receptions": 2.0,
+   "rec_yds": 13.5,
+   "carries": 11.0,
+   "tds": 0.6
   }
  ]
 }
