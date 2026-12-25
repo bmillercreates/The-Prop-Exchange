@@ -1,14 +1,14 @@
 [
  {
   "event_id": "2828c07018dfafbe96aba205809cc7ac",
-  "game_id": "2026_16_GB_CHI",
+  "game_id": null,
   "away": "Green Bay Packers",
   "home": "Chicago Bears",
-  "kickoff_et": "2026-12-25T13:00:00-05:00"
+  "kickoff_et": "2026-12-25T13:03:23-05:00"
  },
  {
   "event_id": "126f27c71e8130ef87de0d137e833d9b",
-  "game_id": null,
+  "game_id": "2026_16_BUF_DEN",
   "away": "Buffalo Bills",
   "home": "Denver Broncos",
   "kickoff_et": "2026-12-25T16:30:00-05:00"
@@ -196,24 +196,10 @@
   "kickoff_et": "2027-01-03T16:05:00-05:00"
  },
  {
-  "event_id": "12089441cea51add4694cdde98b4a5b7",
-  "game_id": null,
-  "away": "Detroit Lions",
-  "home": "Chicago Bears",
-  "kickoff_et": "2027-01-03T16:25:00-05:00"
- },
- {
   "event_id": "f62dba1e231083f489c391271a1f171c",
   "game_id": null,
   "away": "Denver Broncos",
   "home": "New England Patriots",
   "kickoff_et": "2027-01-03T20:20:00-05:00"
- },
- {
-  "event_id": "37bc346543da471e067b695b862ccfe9",
-  "game_id": null,
-  "away": "Houston Texans",
-  "home": "Green Bay Packers",
-  "kickoff_et": "2027-01-04T20:15:00-05:00"
  }
 ]
