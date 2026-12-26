@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-25T19:50-05:00",
+ "updated_at": "2026-12-25T20:10-05:00",
  "overall": {
-  "wins": 148,
+  "wins": 150,
   "losses": 203,
   "pushes": 0,
-  "units": -25.6,
-  "roi": -0.0729,
-  "hit_rate": 0.4217,
-  "bets": 351
+  "units": -23.54,
+  "roi": -0.0667,
+  "hit_rate": 0.4249,
+  "bets": 353
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 109,
+   "wins": 111,
    "losses": 125,
    "pushes": 0,
-   "units": -29.74,
-   "roi": -0.1271,
-   "hit_rate": 0.4658,
-   "bets": 234
+   "units": -27.68,
+   "roi": -0.1173,
+   "hit_rate": 0.4703,
+   "bets": 236
   },
   "Penny Stock": {
    "wins": 25,
@@ -145,10 +145,48 @@
   },
   {
    "date": "2026-12-25",
-   "units": -25.6
+   "units": -23.54
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_BUF_DEN",
+   "matchup": "BUF @ DEN",
+   "kickoff": "2026-12-25T16:30",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-25T20:10-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Josh Allen Under 41.5 rushing yards",
+   "player": "Josh Allen",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 41.5,
+   "price": -113,
+   "edge": 0.0493,
+   "actual": 25.0,
+   "result": "win",
+   "units": 0.885
+  },
+  {
+   "game_id": "2026_16_BUF_DEN",
+   "matchup": "BUF @ DEN",
+   "kickoff": "2026-12-25T16:30",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-25T20:10-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "RJ Harvey Over 4.5 receptions",
+   "player": "RJ Harvey",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 4.5,
+   "price": 118,
+   "edge": 0.0094,
+   "actual": 5.0,
+   "result": "win",
+   "units": 1.18
+  },
   {
    "game_id": "2026_16_GB_CHI",
    "matchup": "GB @ CHI",
@@ -694,44 +732,6 @@
    "actual": 7.0,
    "result": "win",
    "units": 0.847
-  },
-  {
-   "game_id": "2026_15_CLE_NYG",
-   "matchup": "CLE @ NYG",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Cam Skattebo Under 50.5 rushing yards",
-   "player": "Cam Skattebo",
-   "market": "player_rush_yds",
-   "side": "Under",
-   "line": 50.5,
-   "price": -109,
-   "edge": 0.1247,
-   "actual": 117.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_15_CLE_NYG",
-   "matchup": "CLE @ NYG",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Xavier Gipson Over 3.5 receiving yards",
-   "player": "Xavier Gipson",
-   "market": "player_reception_yds",
-   "side": "Over",
-   "line": 3.5,
-   "price": -113,
-   "edge": 0.0287,
-   "actual": 0,
-   "result": "loss",
-   "units": -1.0
   }
  ]
 }

@@ -7036,5 +7036,43 @@
   "actual": 2.0,
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_16_BUF_DEN",
+  "matchup": "BUF @ DEN",
+  "kickoff": "2026-12-25T16:30",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-25T20:10-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Josh Allen Under 41.5 rushing yards",
+  "player": "Josh Allen",
+  "market": "player_rush_yds",
+  "side": "Under",
+  "line": 41.5,
+  "price": -113,
+  "edge": 0.0493,
+  "actual": 25.0,
+  "result": "win",
+  "units": 0.885
+ },
+ {
+  "game_id": "2026_16_BUF_DEN",
+  "matchup": "BUF @ DEN",
+  "kickoff": "2026-12-25T16:30",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-25T20:10-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "RJ Harvey Over 4.5 receptions",
+  "player": "RJ Harvey",
+  "market": "player_receptions",
+  "side": "Over",
+  "line": 4.5,
+  "price": 118,
+  "edge": 0.0094,
+  "actual": 5.0,
+  "result": "win",
+  "units": 1.18
  }
 ]
