@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-25T20:10-05:00",
+ "updated_at": "2026-12-25T23:35-05:00",
  "overall": {
-  "wins": 150,
-  "losses": 203,
+  "wins": 151,
+  "losses": 204,
   "pushes": 0,
-  "units": -23.54,
-  "roi": -0.0667,
-  "hit_rate": 0.4249,
-  "bets": 353
+  "units": -23.65,
+  "roi": -0.0666,
+  "hit_rate": 0.4254,
+  "bets": 355
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 111,
+   "wins": 112,
    "losses": 125,
    "pushes": 0,
-   "units": -27.68,
-   "roi": -0.1173,
-   "hit_rate": 0.4703,
-   "bets": 236
+   "units": -26.79,
+   "roi": -0.113,
+   "hit_rate": 0.4726,
+   "bets": 237
   },
   "Penny Stock": {
    "wins": 25,
-   "losses": 61,
+   "losses": 62,
    "pushes": 0,
-   "units": -3.21,
-   "roi": -0.0373,
-   "hit_rate": 0.2907,
-   "bets": 86
+   "units": -4.21,
+   "roi": -0.0484,
+   "hit_rate": 0.2874,
+   "bets": 87
   },
   "ETF": {
    "wins": 14,
@@ -145,10 +145,48 @@
   },
   {
    "date": "2026-12-25",
-   "units": -23.54
+   "units": -23.65
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_LA_SEA",
+   "matchup": "LA @ SEA",
+   "kickoff": "2026-12-25T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-25T23:35-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Kyren Williams Yes anytime TD",
+   "player": "Kyren Williams",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 300,
+   "edge": 0.063,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_16_LA_SEA",
+   "matchup": "LA @ SEA",
+   "kickoff": "2026-12-25T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-25T23:35-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Matthew Stafford Under 197.5 passing yards",
+   "player": "Matthew Stafford",
+   "market": "player_pass_yds",
+   "side": "Under",
+   "line": 197.5,
+   "price": -113,
+   "edge": 0.1448,
+   "actual": 191.0,
+   "result": "win",
+   "units": 0.885
+  },
   {
    "game_id": "2026_16_BUF_DEN",
    "matchup": "BUF @ DEN",
@@ -694,44 +732,6 @@
    "actual": 3.0,
    "result": "win",
    "units": 0.877
-  },
-  {
-   "game_id": "2026_15_CIN_CAR",
-   "matchup": "CIN @ CAR",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Chuba Hubbard Over 2.5 receptions",
-   "player": "Chuba Hubbard",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 2.5,
-   "price": -133,
-   "edge": -0.0008,
-   "actual": 3.0,
-   "result": "win",
-   "units": 0.752
-  },
-  {
-   "game_id": "2026_15_CLE_NYG",
-   "matchup": "CLE @ NYG",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Harold Fannin Jr. Over 4.5 receptions",
-   "player": "Harold Fannin Jr.",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 4.5,
-   "price": -118,
-   "edge": 0.0722,
-   "actual": 7.0,
-   "result": "win",
-   "units": 0.847
   }
  ]
 }

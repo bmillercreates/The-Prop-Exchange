@@ -7074,5 +7074,43 @@
   "actual": 5.0,
   "result": "win",
   "units": 1.18
+ },
+ {
+  "game_id": "2026_16_LA_SEA",
+  "matchup": "LA @ SEA",
+  "kickoff": "2026-12-25T20:15",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-25T23:35-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Matthew Stafford Under 197.5 passing yards",
+  "player": "Matthew Stafford",
+  "market": "player_pass_yds",
+  "side": "Under",
+  "line": 197.5,
+  "price": -113,
+  "edge": 0.1448,
+  "actual": 191.0,
+  "result": "win",
+  "units": 0.885
+ },
+ {
+  "game_id": "2026_16_LA_SEA",
+  "matchup": "LA @ SEA",
+  "kickoff": "2026-12-25T20:15",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-25T23:35-05:00",
+  "source": "espn",
+  "tier": "Penny Stock",
+  "title": "Kyren Williams Yes anytime TD",
+  "player": "Kyren Williams",
+  "market": "player_anytime_td",
+  "side": "Yes",
+  "line": null,
+  "price": 300,
+  "edge": 0.063,
+  "actual": 0.0,
+  "result": "loss",
+  "units": -1.0
  }
 ]
