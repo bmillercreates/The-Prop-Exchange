@@ -1,14 +1,14 @@
 {
  "game_id": "2026_16_CIN_IND",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-25T15:24-05:00",
+ "updated_at": "2026-12-26T14:16-05:00",
  "kickoff": "2026-12-26T16:30",
  "weekday": "Saturday",
  "away": "CIN",
  "home": "IND",
  "stadium": "Lucas Oil Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-26T14:16-05:00",
  "weather": {
   "game_id": "2026_16_CIN_IND",
   "stadium": "Lucas Oil Stadium",
@@ -17,43 +17,145 @@
  },
  "teams": {
   "CIN": {
-   "implied_pts": 31.0,
-   "margin": 8.5,
+   "implied_pts": 31.5,
+   "margin": 9.5,
    "plays": 62.8,
-   "pass_att": 32.5,
+   "pass_att": 32.1,
    "notes": []
   },
   "IND": {
-   "implied_pts": 22.5,
-   "margin": -8.5,
+   "implied_pts": 22.0,
+   "margin": -9.5,
    "plays": 64.1,
-   "pass_att": 34.3,
+   "pass_att": 34.8,
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "position": "QB",
+   "market": "player_pass_yds",
+   "label": "passing yards",
+   "side": "Under",
+   "line": 298.5,
+   "title": "Joe Burrow Under 298.5 passing yards",
+   "price": -111,
+   "book": "draftkings",
+   "model_prob": 0.5938,
+   "fair_prob": 0.4979,
+   "prob_edge": 0.0959,
+   "edge": 0.1287,
+   "projection": 242.49,
+   "flags": [],
+   "why": [
+    "Model projects 242 yards vs. a line of 298.5 (77% chance to go under on its own).",
+    "Expected to throw about 32 times; completion % over expected is -0.2 lately."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Seth McGowan",
+   "team": "IND",
+   "position": "RB",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Seth McGowan Yes anytime TD",
+   "price": 350,
+   "book": "draftkings",
+   "model_prob": 0.2807,
+   "fair_prob": 0.2077,
+   "prob_edge": 0.073,
+   "edge": 0.2633,
+   "projection": 0.54,
+   "flags": [
+    "missed recent games"
+   ],
+   "why": [
+    "Model gives him a 42% chance to score; the odds imply about 21%.",
+    "Gets 25% of the Colts' red-zone touches."
+   ]
+  }
+ ],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Tyler Warren",
+     "team": "IND",
+     "position": "TE",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 4.5,
+     "title": "Tyler Warren Over 4.5 receptions",
+     "price": -133,
+     "book": "draftkings",
+     "model_prob": 0.5448,
+     "fair_prob": 0.538,
+     "prob_edge": 0.0068,
+     "edge": -0.0455,
+     "projection": 5.23,
+     "flags": [],
+     "why": [
+      "Model projects 5 catches vs. a line of 4.5 (56% chance to go over on its own).",
+      "Earns 21% of the Colts' targets and 17% of their air yards, on 83% of snaps.",
+      "The Bengals defense allows 12% more receptions to TEs than average."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Anthony Richardson",
+     "team": "IND",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 189.5,
+     "title": "Anthony Richardson Over 189.5 passing yards",
+     "price": -113,
+     "book": "fanduel",
+     "model_prob": 0.5794,
+     "fair_prob": 0.5,
+     "prob_edge": 0.0794,
+     "edge": 0.0921,
+     "projection": 244.51,
+     "flags": [
+      "playing time has swung a lot"
+     ],
+     "why": [
+      "Model projects 245 yards vs. a line of 189.5 (73% chance to go over on its own).",
+      "Expected to throw about 35 times; completion % over expected is -17.8 lately.",
+      "The Colts are 9.5-point underdogs, so they should be throwing to catch up."
+     ]
+    }
+   ],
+   "model_prob": 0.4017,
+   "price": 151,
+   "edge": 0.0068,
+   "why": [
+    "Tyler Warren and Anthony Richardson are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 40% chance to hit together. The price (about +151) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
  "projections": [
   {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "position": "RB",
-   "rush_yds": 61.3,
-   "targets": 4.2,
-   "receptions": 3.2,
-   "rec_yds": 21.9,
-   "carries": 13.6,
-   "tds": 0.5
-  },
-  {
-   "player": "Mitchell Tinsley",
+   "player": "Andrei Iosivas",
    "team": "CIN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.3,
-   "receptions": 0.7,
-   "rec_yds": 10.0,
+   "targets": 2.2,
+   "receptions": 1.3,
+   "rec_yds": 18.0,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -64,31 +166,52 @@
    "rush_yds": 0.0,
    "targets": 2.6,
    "receptions": 1.7,
-   "rec_yds": 19.7,
+   "rec_yds": 19.6,
    "carries": 0.0,
    "tds": 0.4
   },
   {
-   "player": "Andrei Iosivas",
+   "player": "Ja'Marr Chase",
    "team": "CIN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.3,
-   "rec_yds": 18.2,
+   "targets": 9.2,
+   "receptions": 5.8,
+   "rec_yds": 79.5,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.6
   },
   {
-   "player": "Jack Endries",
+   "player": "Samaje Perine",
    "team": "CIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.7,
-   "receptions": 1.2,
-   "rec_yds": 10.5,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 30.6,
+   "targets": 1.2,
+   "receptions": 0.9,
+   "rec_yds": 8.9,
+   "carries": 7.3,
+   "tds": 0.4
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "position": "QB",
+   "rush_yds": 12.4,
+   "pass_yds": 242.5,
+   "pass_att": 32.1,
+   "carries": 3.3,
    "tds": 0.2
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "position": "RB",
+   "rush_yds": 62.5,
+   "targets": 4.2,
+   "receptions": 3.1,
+   "rec_yds": 21.6,
+   "carries": 13.8,
+   "tds": 0.5
   },
   {
    "player": "Dohnte Meyers",
@@ -97,96 +220,96 @@
    "rush_yds": 2.7,
    "targets": 1.6,
    "receptions": 1.0,
-   "rec_yds": 12.9,
+   "rec_yds": 12.8,
    "carries": 0.4,
    "tds": 0.1
-  },
-  {
-   "player": "Samaje Perine",
-   "team": "CIN",
-   "position": "RB",
-   "rush_yds": 30.0,
-   "targets": 1.2,
-   "receptions": 0.9,
-   "rec_yds": 9.1,
-   "carries": 7.1,
-   "tds": 0.4
   },
   {
    "player": "Tee Higgins",
    "team": "CIN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.7,
-   "rec_yds": 58.3,
+   "targets": 5.5,
+   "receptions": 3.6,
+   "rec_yds": 57.6,
    "carries": 0.0,
    "tds": 0.5
   },
   {
-   "player": "Joe Burrow",
+   "player": "Jack Endries",
    "team": "CIN",
-   "position": "QB",
-   "rush_yds": 12.1,
-   "pass_yds": 245.1,
-   "pass_att": 32.5,
-   "carries": 3.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 9.3,
-   "receptions": 5.8,
-   "rec_yds": 80.4,
+   "targets": 1.7,
+   "receptions": 1.2,
+   "rec_yds": 10.4,
    "carries": 0.0,
-   "tds": 0.6
+   "tds": 0.2
   },
   {
    "player": "Tyler Warren",
    "team": "IND",
    "position": "TE",
    "rush_yds": 0.1,
-   "targets": 7.1,
+   "targets": 7.2,
    "receptions": 5.2,
-   "rec_yds": 50.0,
+   "rec_yds": 50.5,
    "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Anthony Richardson",
+   "team": "IND",
+   "position": "QB",
+   "rush_yds": 21.3,
+   "pass_yds": 244.5,
+   "pass_att": 34.8,
+   "carries": 3.9,
    "tds": 0.1
   },
   {
    "player": "Jonathan Taylor",
    "team": "IND",
    "position": "RB",
-   "rush_yds": 50.2,
+   "rush_yds": 49.4,
    "targets": 4.5,
    "receptions": 3.5,
-   "rec_yds": 25.1,
-   "carries": 12.7,
-   "tds": 0.8
+   "rec_yds": 25.4,
+   "carries": 12.5,
+   "tds": 0.7
   },
   {
-   "player": "Laquon Treadwell",
+   "player": "Seth McGowan",
    "team": "IND",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.3,
-   "receptions": 1.8,
-   "rec_yds": 23.5,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 20.6,
+   "targets": 0.5,
+   "receptions": 0.4,
+   "rec_yds": 2.3,
+   "carries": 4.2,
+   "tds": 0.5
   },
   {
    "player": "Anthony Gould",
    "team": "IND",
    "position": "WR",
-   "rush_yds": 1.3,
+   "rush_yds": 1.2,
    "targets": 3.4,
    "receptions": 1.9,
-   "rec_yds": 29.2,
+   "rec_yds": 29.6,
    "carries": 0.2,
    "tds": 0.1
+  },
+  {
+   "player": "Ashton Dulin",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 1.7,
+   "targets": 2.3,
+   "receptions": 1.2,
+   "rec_yds": 17.7,
+   "carries": 0.2,
+   "tds": 0.3
   },
   {
    "player": "Quez Watkins",
@@ -195,52 +318,31 @@
    "rush_yds": 0.0,
    "targets": 1.8,
    "receptions": 1.0,
-   "rec_yds": 15.5,
+   "rec_yds": 15.7,
    "carries": 0.0,
    "tds": 0.0
   },
   {
-   "player": "Ashton Dulin",
+   "player": "Laquon Treadwell",
    "team": "IND",
    "position": "WR",
-   "rush_yds": 1.7,
-   "targets": 2.2,
-   "receptions": 1.2,
-   "rec_yds": 17.4,
-   "carries": 0.2,
-   "tds": 0.3
+   "rush_yds": 0.0,
+   "targets": 3.3,
+   "receptions": 1.8,
+   "rec_yds": 23.8,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Deion Burks",
    "team": "IND",
    "position": "WR",
    "rush_yds": 0.3,
-   "targets": 1.5,
+   "targets": 1.6,
    "receptions": 0.9,
-   "rec_yds": 11.0,
+   "rec_yds": 11.1,
    "carries": 0.0,
    "tds": 0.0
-  },
-  {
-   "player": "Anthony Richardson",
-   "team": "IND",
-   "position": "QB",
-   "rush_yds": 21.7,
-   "pass_yds": 241.5,
-   "pass_att": 34.3,
-   "carries": 4.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Seth McGowan",
-   "team": "IND",
-   "position": "RB",
-   "rush_yds": 20.9,
-   "targets": 0.5,
-   "receptions": 0.4,
-   "rec_yds": 2.2,
-   "carries": 4.3,
-   "tds": 0.6
   }
  ]
 }

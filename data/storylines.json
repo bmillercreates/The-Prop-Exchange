@@ -1,76 +1,4 @@
 {
- "2026_16_GB_CHI": [
-  {
-   "type": "Milestone",
-   "player": "Matthew Golden",
-   "team": "GB",
-   "text": "Matthew Golden needs 2 more catches to reach 75 for the season (has 73)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Caleb Williams",
-   "team": "CHI",
-   "text": "Caleb Williams needs 81 more passing yards to reach 3,000 for the season (has 2,919)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Jordan Love",
-   "team": "GB",
-   "text": "Jordan Love needs 123 more passing yards to reach 4,000 for the season (has 3,877)."
-  }
- ],
- "2026_16_BUF_DEN": [
-  {
-   "type": "Milestone",
-   "player": "Josh Allen",
-   "team": "BUF",
-   "text": "Josh Allen needs 1 more rushing yard to reach 500 for the season (has 499)."
-  },
-  {
-   "type": "Milestone",
-   "player": "James Cook",
-   "team": "BUF",
-   "text": "James Cook needs 59 more rushing yards to reach 1,500 for the season (has 1,441)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Bo Nix",
-   "team": "DEN",
-   "text": "Bo Nix needs 1 more passing TD to reach 20 for the season (has 19)."
-  }
- ],
- "2026_16_LA_SEA": [
-  {
-   "type": "Revenge",
-   "player": "Cooper Kupp",
-   "team": "SEA",
-   "text": "Cooper Kupp (SEA WR) faces the Rams, the team he played for from 2017 to 2024."
-  },
-  {
-   "type": "Revenge",
-   "player": "Colby Parkinson",
-   "team": "LA",
-   "text": "Colby Parkinson (LA TE) faces the Seahawks, the team he played for from 2020 to 2023."
-  },
-  {
-   "type": "Milestone",
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "text": "Sam Darnold needs 1 more passing TD to reach 20 for the season (has 19)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Kyren Williams",
-   "team": "LA",
-   "text": "Kyren Williams needs 1 more total TD to reach 10 for the season (has 9)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Emanuel Wilson",
-   "team": "SEA",
-   "text": "Emanuel Wilson needs 1 more total TD to reach 5 for the season (has 4)."
-  }
- ],
  "2026_16_TB_ATL": [
   {
    "type": "Revenge",
@@ -80,21 +8,21 @@
   },
   {
    "type": "Milestone",
-   "player": "Bijan Robinson",
-   "team": "ATL",
-   "text": "Bijan Robinson needs 1 more catch to reach 50 for the season (has 49)."
-  },
-  {
-   "type": "Milestone",
    "player": "Emeka Egbuka",
    "team": "TB",
    "text": "Emeka Egbuka needs 13 more receiving yards to reach 500 for the season (has 487)."
   },
   {
    "type": "Milestone",
-   "player": "Drake London",
+   "player": "Kyle Pitts",
    "team": "ATL",
-   "text": "Drake London needs 3 more catches to reach 75 for the season (has 72)."
+   "text": "Kyle Pitts needs 5 more catches to reach 50 for the season (has 45)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "text": "Emeka Egbuka needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_16_CLE_BAL": [
@@ -167,6 +95,12 @@
    "player": "Ollie Gordon II",
    "team": "MIA",
    "text": "Ollie Gordon II needs 1 more total TD to reach 5 for the season (has 4)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "text": "Ladd McConkey needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_16_WAS_MIN": [
@@ -213,6 +147,12 @@
    "player": "Travis Etienne",
    "team": "NO",
    "text": "Travis Etienne needs 49 more rushing yards to reach 500 for the season (has 451)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "text": "Juwan Johnson needs 55 more receiving yards to reach 500 for the season (has 445)."
   }
  ],
  "2026_16_NE_NYJ": [
@@ -302,15 +242,15 @@
   },
   {
    "type": "Milestone",
-   "player": "Deebo Samuel Sr.",
-   "team": "SF",
-   "text": "Deebo Samuel Sr. needs 25 more receiving yards to reach 500 for the season (has 475)."
-  },
-  {
-   "type": "Milestone",
    "player": "Rashee Rice",
    "team": "KC",
    "text": "Rashee Rice needs 3 more catches to reach 50 for the season (has 47)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "text": "Kenneth Walker III needs 1 more total TD to reach 15 for the season (has 14)."
   }
  ],
  "2026_16_JAX_DAL": [
@@ -334,15 +274,15 @@
   },
   {
    "type": "Milestone",
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "text": "Ryan Flournoy needs 2 more catches to reach 50 for the season (has 48)."
-  },
-  {
-   "type": "Milestone",
    "player": "George Pickens",
    "team": "DAL",
    "text": "George Pickens needs 40 more receiving yards to reach 1,000 for the season (has 960)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Ryan Flournoy",
+   "team": "DAL",
+   "text": "Ryan Flournoy needs 2 more catches to reach 50 for the season (has 48)."
   }
  ],
  "2026_16_NYG_DET": [
