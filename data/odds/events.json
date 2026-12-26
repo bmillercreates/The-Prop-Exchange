@@ -1,14 +1,14 @@
 [
  {
   "event_id": "ca8982dccb6c3ae01525800317287f02",
-  "game_id": "2026_16_CIN_IND",
+  "game_id": null,
   "away": "Cincinnati Bengals",
   "home": "Indianapolis Colts",
-  "kickoff_et": "2026-12-26T16:30:00-05:00"
+  "kickoff_et": "2026-12-26T16:32:44-05:00"
  },
  {
   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-  "game_id": null,
+  "game_id": "2026_16_WAS_MIN",
   "away": "Washington Commanders",
   "home": "Minnesota Vikings",
   "kickoff_et": "2026-12-26T20:00:00-05:00"
@@ -84,13 +84,6 @@
   "kickoff_et": "2026-12-28T20:15:00-05:00"
  },
  {
-  "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-  "game_id": null,
-  "away": "Baltimore Ravens",
-  "home": "Cincinnati Bengals",
-  "kickoff_et": "2026-12-31T20:15:00-05:00"
- },
- {
   "event_id": "c96a3e9e40569b4ed5a546dff131c61d",
   "game_id": null,
   "away": "Washington Commanders",
@@ -123,13 +116,6 @@
   "game_id": null,
   "away": "Seattle Seahawks",
   "home": "Carolina Panthers",
-  "kickoff_et": "2027-01-03T13:00:00-05:00"
- },
- {
-  "event_id": "f2e03f9b857485bb13211ee0f5eb5935",
-  "game_id": null,
-  "away": "Indianapolis Colts",
-  "home": "Cleveland Browns",
   "kickoff_et": "2027-01-03T13:00:00-05:00"
  },
  {
