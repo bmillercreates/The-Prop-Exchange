@@ -1,14 +1,14 @@
 {
  "game_id": "2026_16_ARI_NO",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-26T14:16-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-27T11:40-05:00",
  "kickoff": "2026-12-27T13:00",
  "weekday": "Sunday",
  "away": "ARI",
  "home": "NO",
  "stadium": "Caesars Superdome",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-27T11:40-05:00",
  "weather": {
   "game_id": "2026_16_ARI_NO",
   "stadium": "Caesars Superdome",
@@ -33,20 +33,68 @@
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 3.5,
+   "title": "Juwan Johnson Over 3.5 receptions",
+   "price": 119,
+   "book": "draftkings",
+   "model_prob": 0.4675,
+   "fair_prob": 0.4315,
+   "prob_edge": 0.036,
+   "edge": 0.0239,
+   "projection": 4.04,
+   "flags": [],
+   "why": [
+    "Model projects 4 catches vs. a line of 3.5 (53% chance to go over on its own).",
+    "Earns 18% of the Saints' targets and 18% of their air yards, on 55% of snaps."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Travis Etienne Jr.",
+   "team": "NO",
+   "position": "RB",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Under",
+   "line": 2.5,
+   "title": "Travis Etienne Jr. Under 2.5 receptions",
+   "price": -128,
+   "book": "draftkings",
+   "model_prob": 0.5798,
+   "fair_prob": 0.5289,
+   "prob_edge": 0.0509,
+   "edge": 0.0328,
+   "projection": 2.03,
+   "flags": [],
+   "why": [
+    "Model projects 2 catches vs. a line of 2.5 (67% chance to go under on its own).",
+    "Earns 9% of the Saints' targets and -2% of their air yards, on 44% of snaps.",
+    "The Cardinals defense allows 13% fewer receptions to RBs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
   {
-   "player": "Harrison Wallace III",
+   "player": "Tyler Allgeier",
    "team": "ARI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.5,
-   "receptions": 4.7,
-   "rec_yds": 60.8,
-   "carries": 0.0,
-   "tds": 0.2
+   "position": "RB",
+   "rush_yds": 55.4,
+   "targets": 1.7,
+   "receptions": 1.4,
+   "rec_yds": 9.9,
+   "carries": 11.9,
+   "tds": 0.3
   },
   {
    "player": "Bam Knight",
@@ -60,6 +108,27 @@
    "tds": 0.3
   },
   {
+   "player": "Elijah Higgins",
+   "team": "ARI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.5,
+   "receptions": 1.2,
+   "rec_yds": 12.3,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Josh Johnson",
+   "team": "ARI",
+   "position": "QB",
+   "rush_yds": 3.2,
+   "pass_yds": 221.0,
+   "pass_att": 34.2,
+   "carries": 0.8,
+   "tds": 0.0
+  },
+  {
    "player": "Simi Fehoko",
    "team": "ARI",
    "position": "WR",
@@ -71,15 +140,15 @@
    "tds": 0.1
   },
   {
-   "player": "Tyler Allgeier",
+   "player": "Harrison Wallace III",
    "team": "ARI",
-   "position": "RB",
-   "rush_yds": 55.4,
-   "targets": 1.7,
-   "receptions": 1.4,
-   "rec_yds": 9.9,
-   "carries": 11.9,
-   "tds": 0.3
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.5,
+   "receptions": 4.7,
+   "rec_yds": 60.8,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Trey McBride",
@@ -93,16 +162,6 @@
    "tds": 0.4
   },
   {
-   "player": "Josh Johnson",
-   "team": "ARI",
-   "position": "QB",
-   "rush_yds": 3.2,
-   "pass_yds": 221.0,
-   "pass_att": 34.2,
-   "carries": 0.8,
-   "tds": 0.0
-  },
-  {
    "player": "Reggie Virgil",
    "team": "ARI",
    "position": "WR",
@@ -114,15 +173,69 @@
    "tds": 0.3
   },
   {
-   "player": "Elijah Higgins",
-   "team": "ARI",
-   "position": "TE",
+   "player": "Chris Olave",
+   "team": "NO",
+   "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 1.2,
-   "rec_yds": 12.3,
+   "targets": 8.1,
+   "receptions": 4.9,
+   "rec_yds": 72.1,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Travis Etienne",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 52.9,
+   "targets": 2.7,
+   "receptions": 2.0,
+   "rec_yds": 13.5,
+   "carries": 11.1,
+   "tds": 0.6
+  },
+  {
+   "player": "Noah Fant",
+   "team": "NO",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.5,
+   "rec_yds": 13.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Spencer Rattler",
+   "team": "NO",
+   "position": "QB",
+   "rush_yds": 10.7,
+   "pass_yds": 228.4,
+   "pass_att": 31.8,
+   "carries": 2.8,
+   "tds": 0.1
+  },
+  {
+   "player": "Audric Estime",
+   "team": "NO",
+   "position": "RB",
+   "rush_yds": 31.4,
+   "targets": 0.6,
+   "receptions": 0.4,
+   "rec_yds": 3.3,
+   "carries": 6.1,
+   "tds": 0.3
+  },
+  {
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "position": "WR",
+   "rush_yds": 0.2,
+   "targets": 4.3,
+   "receptions": 2.8,
+   "rec_yds": 31.3,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Juwan Johnson",
@@ -145,71 +258,6 @@
    "rec_yds": 26.1,
    "carries": 0.0,
    "tds": 0.3
-  },
-  {
-   "player": "Audric Estime",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 31.4,
-   "targets": 0.6,
-   "receptions": 0.4,
-   "rec_yds": 3.3,
-   "carries": 6.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Chris Olave",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 8.1,
-   "receptions": 4.9,
-   "rec_yds": 72.1,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jordyn Tyson",
-   "team": "NO",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 4.3,
-   "receptions": 2.8,
-   "rec_yds": 31.3,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Travis Etienne",
-   "team": "NO",
-   "position": "RB",
-   "rush_yds": 52.9,
-   "targets": 2.7,
-   "receptions": 2.0,
-   "rec_yds": 13.5,
-   "carries": 11.1,
-   "tds": 0.6
-  },
-  {
-   "player": "Spencer Rattler",
-   "team": "NO",
-   "position": "QB",
-   "rush_yds": 10.7,
-   "pass_yds": 228.4,
-   "pass_att": 31.8,
-   "carries": 2.8,
-   "tds": 0.1
-  },
-  {
-   "player": "Noah Fant",
-   "team": "NO",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.5,
-   "rec_yds": 13.5,
-   "carries": 0.0,
-   "tds": 0.1
   }
  ]
 }

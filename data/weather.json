@@ -1137,11 +1137,11 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 45,
+  "temp_f": 43,
   "wind_mph": 4,
-  "gust_mph": 8,
+  "gust_mph": 6,
   "precip_in": 0.0,
-  "precip_chance": 11
+  "precip_chance": 12
  },
  "2026_16_CIN_IND": {
   "game_id": "2026_16_CIN_IND",
@@ -1154,11 +1154,11 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 79,
-  "wind_mph": 8,
-  "gust_mph": 10,
+  "temp_f": 80,
+  "wind_mph": 6,
+  "gust_mph": 9,
   "precip_in": 0.0,
-  "precip_chance": 18
+  "precip_chance": 13
  },
  "2026_16_WAS_MIN": {
   "game_id": "2026_16_WAS_MIN",
@@ -1177,8 +1177,8 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 47,
-  "wind_mph": 5,
+  "temp_f": 46,
+  "wind_mph": 2,
   "gust_mph": 10,
   "precip_in": 0.0,
   "precip_chance": 3
@@ -1188,11 +1188,11 @@
   "stadium": "Acrisure Stadium",
   "kickoff_et": "2026-12-27T13:00:00-05:00",
   "covered": false,
-  "temp_f": 47,
-  "wind_mph": 6,
-  "gust_mph": 16,
+  "temp_f": 48,
+  "wind_mph": 4,
+  "gust_mph": 12,
   "precip_in": 0.0,
-  "precip_chance": 27
+  "precip_chance": 8
  },
  "2026_16_TEN_LV": {
   "game_id": "2026_16_TEN_LV",

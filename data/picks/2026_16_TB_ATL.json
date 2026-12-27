@@ -1,14 +1,14 @@
 {
  "game_id": "2026_16_TB_ATL",
- "status": "PRELIMINARY",
- "updated_at": "2026-12-26T14:16-05:00",
+ "status": "FINAL",
+ "updated_at": "2026-12-27T11:40-05:00",
  "kickoff": "2026-12-27T13:00",
  "weekday": "Sunday",
  "away": "TB",
  "home": "ATL",
  "stadium": "Mercedes-Benz Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-27T11:40-05:00",
  "weather": {
   "game_id": "2026_16_TB_ATL",
   "stadium": "Mercedes-Benz Stadium",
@@ -32,18 +32,72 @@
   }
  },
  "blue_chips": [],
- "penny_stocks": [],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Jahan Dotson",
+   "team": "ATL",
+   "position": "WR",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Jahan Dotson Yes anytime TD",
+   "price": 425,
+   "book": "draftkings",
+   "model_prob": 0.2082,
+   "fair_prob": 0.178,
+   "prob_edge": 0.0302,
+   "edge": 0.093,
+   "projection": 0.31,
+   "flags": [
+    "missed recent games"
+   ],
+   "why": [
+    "Model gives him a 26% chance to score; the odds imply about 18%.",
+    "Gets 14% of the Falcons' red-zone touches.",
+    "With Bijan Robinson, Michael Penix Jr. out, there's more work to go around."
+   ]
+  },
+  {
+   "tier": "Penny Stock",
+   "player": "Ted Hurst III",
+   "team": "TB",
+   "position": "WR",
+   "market": "player_anytime_td",
+   "label": "anytime TD",
+   "side": "Yes",
+   "line": null,
+   "title": "Ted Hurst III Yes anytime TD",
+   "price": 270,
+   "book": "draftkings",
+   "model_prob": 0.2915,
+   "fair_prob": 0.2526,
+   "prob_edge": 0.0389,
+   "edge": 0.0784,
+   "projection": 0.45,
+   "flags": [
+    "playing time has swung a lot"
+   ],
+   "why": [
+    "Model gives him a 36% chance to score; the odds imply about 25%.",
+    "Gets 20% of the Buccaneers' red-zone touches.",
+    "With Bucky Irving out, there's more work to go around."
+   ]
+  }
+ ],
  "etfs": [],
  "projections": [
   {
-   "player": "Baker Mayfield",
+   "player": "Emeka Egbuka",
    "team": "TB",
-   "position": "QB",
-   "rush_yds": 24.5,
-   "pass_yds": 223.1,
-   "pass_att": 32.3,
-   "carries": 6.6,
-   "tds": 0.1
+   "position": "WR",
+   "rush_yds": 0.9,
+   "targets": 6.0,
+   "receptions": 3.8,
+   "rec_yds": 39.5,
+   "carries": 0.2,
+   "tds": 0.4
   },
   {
    "player": "Chris Godwin Jr.",
@@ -54,6 +108,49 @@
    "receptions": 3.2,
    "rec_yds": 31.7,
    "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Josh Williams",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 6.6,
+   "targets": 2.5,
+   "receptions": 2.1,
+   "rec_yds": 20.1,
+   "carries": 1.5,
+   "tds": 0.1
+  },
+  {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 6.1,
+   "targets": 2.2,
+   "receptions": 1.4,
+   "rec_yds": 20.9,
+   "carries": 1.3,
+   "tds": 0.0
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.8,
+   "receptions": 3.3,
+   "rec_yds": 31.7,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 24.5,
+   "pass_yds": 223.1,
+   "pass_att": 32.3,
+   "carries": 6.6,
    "tds": 0.1
   },
   {
@@ -68,17 +165,6 @@
    "tds": 0.5
   },
   {
-   "player": "Tez Johnson",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 6.1,
-   "targets": 2.2,
-   "receptions": 1.4,
-   "rec_yds": 20.9,
-   "carries": 1.3,
-   "tds": 0.0
-  },
-  {
    "player": "Sean Tucker",
    "team": "TB",
    "position": "RB",
@@ -88,28 +174,6 @@
    "rec_yds": 5.2,
    "carries": 14.8,
    "tds": 0.6
-  },
-  {
-   "player": "Josh Williams",
-   "team": "TB",
-   "position": "RB",
-   "rush_yds": 6.6,
-   "targets": 2.5,
-   "receptions": 2.1,
-   "rec_yds": 20.1,
-   "carries": 1.5,
-   "tds": 0.1
-  },
-  {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 0.9,
-   "targets": 6.0,
-   "receptions": 3.8,
-   "rec_yds": 39.5,
-   "carries": 0.2,
-   "tds": 0.4
   },
   {
    "player": "Jalen McMillan",
@@ -123,36 +187,25 @@
    "tds": 0.3
   },
   {
-   "player": "Cade Otton",
-   "team": "TB",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.8,
-   "receptions": 3.3,
-   "rec_yds": 31.7,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Jahan Dotson",
+   "player": "Chris Blair",
    "team": "ATL",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 6.0,
-   "receptions": 3.2,
-   "rec_yds": 57.8,
+   "targets": 2.6,
+   "receptions": 1.3,
+   "rec_yds": 17.4,
    "carries": 0.0,
-   "tds": 0.3
+   "tds": 0.1
   },
   {
-   "player": "Austin Hooper",
+   "player": "Khalil Herbert",
    "team": "ATL",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.6,
-   "rec_yds": 16.1,
-   "carries": 0.0,
+   "position": "RB",
+   "rush_yds": 4.4,
+   "targets": 2.4,
+   "receptions": 1.9,
+   "rec_yds": 11.8,
+   "carries": 1.2,
    "tds": 0.0
   },
   {
@@ -167,27 +220,6 @@
    "tds": 0.3
   },
   {
-   "player": "Khalil Herbert",
-   "team": "ATL",
-   "position": "RB",
-   "rush_yds": 4.4,
-   "targets": 2.4,
-   "receptions": 1.9,
-   "rec_yds": 11.8,
-   "carries": 1.2,
-   "tds": 0.0
-  },
-  {
-   "player": "Andy Dalton",
-   "team": "ATL",
-   "position": "QB",
-   "rush_yds": 7.5,
-   "pass_yds": 227.1,
-   "pass_att": 31.6,
-   "carries": 2.5,
-   "tds": 0.0
-  },
-  {
    "player": "Kyle Pitts",
    "team": "ATL",
    "position": "TE",
@@ -197,6 +229,17 @@
    "rec_yds": 54.4,
    "carries": 0.0,
    "tds": 0.4
+  },
+  {
+   "player": "Zachariah Branch",
+   "team": "ATL",
+   "position": "WR",
+   "rush_yds": 2.1,
+   "targets": 3.5,
+   "receptions": 2.3,
+   "rec_yds": 27.1,
+   "carries": 0.5,
+   "tds": 0.2
   },
   {
    "player": "Olamide Zaccheaus",
@@ -221,26 +264,36 @@
    "tds": 0.1
   },
   {
-   "player": "Zachariah Branch",
+   "player": "Andy Dalton",
    "team": "ATL",
-   "position": "WR",
-   "rush_yds": 2.1,
-   "targets": 3.5,
-   "receptions": 2.3,
-   "rec_yds": 27.1,
-   "carries": 0.5,
-   "tds": 0.2
+   "position": "QB",
+   "rush_yds": 7.5,
+   "pass_yds": 227.1,
+   "pass_att": 31.6,
+   "carries": 2.5,
+   "tds": 0.0
   },
   {
-   "player": "Chris Blair",
+   "player": "Austin Hooper",
+   "team": "ATL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.1,
+   "receptions": 1.6,
+   "rec_yds": 16.1,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Jahan Dotson",
    "team": "ATL",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 1.3,
-   "rec_yds": 17.4,
+   "targets": 6.0,
+   "receptions": 3.2,
+   "rec_yds": 57.8,
    "carries": 0.0,
-   "tds": 0.1
+   "tds": 0.3
   }
  ]
 }
