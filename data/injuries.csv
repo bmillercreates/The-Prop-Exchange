@@ -399,15 +399,17 @@ KC,Melvin Smith Jr.,CB,Injured Reserve,Hand,espn
 KC,Jake Briningstool,TE,Active,Briningstool didn't garner a target during Sunday's 30-20 loss to Cincinnati.,espn
 KC,Tyreke Smith,DE,Active,"",espn
 KC,Kahlil Benson,OT,Active,Benson (coach's decision) is inactive for Sunday's game against the Bengals.,espn
+LV,Dont'e Thornton Jr.,WR,Out,Coach's Decision,espn
+LV,JJ Pegues,DT,Out,Coach's Decision,espn
+LV,Darrell Luter Jr.,CB,Out,Coach's Decision,espn
+LV,Michael Mayer,TE,Out,Knee,espn
+LV,Thomas Booker IV,DT,Out,Coach's Decision,espn
 LV,Jeremy Chinn,S,Out,Back,espn
-LV,Maxx Crosby,DE,Questionable,Shoulder,espn
+LV,Maxx Crosby,DE,Out,Shoulder,espn
 LV,Folorunso Fatukasi,DT,Active,"",espn
 LV,Adam Butler,DT,Active,"",espn
-LV,Michael Mayer,TE,Out,Knee,espn
 LV,Brock Bowers,TE,Active,"Bowers (ankle) was listed as a full participant in Thursday's practice, Paul Gut",espn
 LV,Bryce Cabeldue,G,Active,Cabeldue (undisclosed) was not listed on the Raiders' injury report Wednesday.,espn
-LV,Darrell Luter Jr.,CB,Active,Luter (hamstring) was a full participant in Las Vegas' practice Wednesday.,espn
-LV,JJ Pegues,DT,Active,Pegues (elbow) was a full participant in Wednesday's practice.,espn
 LV,Trey Zuhn III,C,Active,Zuhn (illness) was not listed on the Raiders' official injury report Wednesday.,espn
 LV,Jack Bech,WR,Active,Bech is listed on the Raiders' Week 16 injury report with a neck issue but was a,espn
 LV,Aidan O'Connell,QB,Active,"O'Connell and the Raiders agreed Wednesday on a three-year, $20 million extensio",espn
@@ -415,7 +417,6 @@ LV,Matt Gay,PK,Active,Gay made all three of his field-goal attempts and all thre
 LV,Jalen Nailor,WR,Active,Nailor did not draw any targets during Sunday's 31-30 loss versus the Broncos.,espn
 LV,Carter Runyon,TE,Active,"",espn
 LV,Dalton Johnson,S,Active,"",espn
-LV,Dont'e Thornton Jr.,WR,Active,"",espn
 LV,Mike Washington Jr.,RB,Active,Washington turned his 12 carries into 64 yards during Sunday's 31-30 loss to the,espn
 LV,Tre Tucker,WR,Active,Tucker caught both of his targets for 10 yards and a touchdown while adding a fi,espn
 LV,Fernando Mendoza,QB,Active,"Mendoza completed 17 of 24 passes for 224 yards, two touchdowns and one intercep",espn
@@ -423,7 +424,6 @@ LV,Ashton Jeanty,RB,Active,Jeanty tallied 14 carries for 39 yards and secured fo
 LV,Malik Benson,WR,Active,Benson is active for Sunday's Week 15 tilt against Denver.,espn
 LV,Spencer Burford,G,Active,Burford (concussion) does not have an injury designation for Sunday's game again,espn
 LV,Connor Heyward,FB,Active,"",espn
-LV,Thomas Booker IV,DT,Active,"",espn
 LAC,Greg Desrosiers Jr.,RB,Out,Coach's Decision,espn
 LAC,Jake Browning,QB,Out,Coach's Decision,espn
 LAC,RJ Mickens,S,Out,Shin,espn
@@ -474,6 +474,8 @@ LA,Byron Young,LB,Active,Young (thigh) was a full participant in Wednesday's pra
 LA,Trent McDuffie,CB,Active,McDuffie (ankle) does not carry an injury designation into Sunday's game against,espn
 LA,Warren McClendon Jr.,OT,Injured Reserve,Triceps,espn
 LA,Puka Nacua,WR,Injured Reserve,Knee - MCL,espn
+MIA,Major Burns,S,Questionable,Concussion,espn
+MIA,Jason Marshall Jr.,CB,Questionable,Shoulder,espn
 MIA,Jacob Rodriguez,LB,Questionable,Quadriceps,espn
 MIA,Carlos Washington Jr.,RB,Out,Coach's Decision,espn
 MIA,Trey Moore,LB,Active,Moore (ankle) is active for Sunday's game against the Chargers.,espn
@@ -497,8 +499,6 @@ MIA,Christian Haynes,G,Active,"",espn
 MIA,Marcellas Dial Jr.,CB,Active,"",espn
 MIA,Chris Bell,WR,Active,Bell recorded three receptions for 19 yards on four targets in Sunday's 28-7 los,espn
 MIA,Kevin Coleman Jr.,WR,Active,Coleman caught both of his targets for 43 yards and a touchdown in Sunday's 28-7,espn
-MIA,Kaytron Allen,RB,Active,Allen rushed five times for seven yards and wasn't targeted in Sunday's 28-7 los,espn
-MIA,Kyle Louis,LB,Active,"",espn
 MIN,Will Reichard,PK,Active,Reichard made his sole field-goal attempt and PAT in the Vikings' 17-10 loss to ,espn
 MIN,Jordan Addison,WR,Active,Addison brought in five of seven targets for 24 yards and rushed once for minus-,espn
 MIN,T.J. Hockenson,TE,Active,Hockenson brought in six of nine targets for 54 yards and lost a fumble in the V,espn
