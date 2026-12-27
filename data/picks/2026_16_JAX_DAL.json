@@ -1,14 +1,14 @@
 {
  "game_id": "2026_16_JAX_DAL",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-26T14:16-05:00",
+ "updated_at": "2026-12-27T14:25-05:00",
  "kickoff": "2026-12-27T20:20",
  "weekday": "Sunday",
  "away": "JAX",
  "home": "DAL",
  "stadium": "AT&T Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-27T14:25-05:00",
  "weather": {
   "game_id": "2026_16_JAX_DAL",
   "stadium": "AT&T Stadium",
@@ -17,109 +17,82 @@
  },
  "teams": {
   "JAX": {
-   "implied_pts": 29.5,
-   "margin": 3.5,
-   "plays": 64.5,
-   "pass_att": 29.1,
+   "implied_pts": 29.8,
+   "margin": 3.0,
+   "plays": 64.8,
+   "pass_att": 29.5,
    "notes": []
   },
   "DAL": {
-   "implied_pts": 26.0,
-   "margin": -3.5,
-   "plays": 64.2,
+   "implied_pts": 26.8,
+   "margin": -3.0,
+   "plays": 64.5,
    "pass_att": 34.8,
    "notes": []
   }
  },
- "blue_chips": [],
+ "blue_chips": [
+  {
+   "tier": "Blue Chip",
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "position": "TE",
+   "market": "player_reception_yds",
+   "label": "receiving yards",
+   "side": "Under",
+   "line": 29.5,
+   "title": "Brenton Strange Under 29.5 receiving yards",
+   "price": -110,
+   "book": "draftkings",
+   "model_prob": 0.5627,
+   "fair_prob": 0.4958,
+   "prob_edge": 0.067,
+   "edge": 0.0743,
+   "projection": 24.87,
+   "flags": [],
+   "why": [
+    "Model projects 25 yards vs. a line of 29.5 (69% chance to go under on its own).",
+    "Earns 11% of the Jaguars' targets and 11% of their air yards, on 74% of snaps.",
+    "The Cowboys defense allows 6% fewer receiving yards to TEs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "George Pickens",
+   "team": "DAL",
+   "position": "WR",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 5.5,
+   "title": "George Pickens Over 5.5 receptions",
+   "price": -102,
+   "book": "fanduel",
+   "model_prob": 0.5185,
+   "fair_prob": 0.4718,
+   "prob_edge": 0.0467,
+   "edge": 0.0268,
+   "projection": 6.64,
+   "flags": [],
+   "why": [
+    "Model projects 7 catches vs. a line of 5.5 (61% chance to go over on its own).",
+    "Earns 29% of the Cowboys' targets and 44% of their air yards, on 75% of snaps.",
+    "The Jaguars defense allows 12% more receptions to WRs than average."
+   ]
+  }
+ ],
  "penny_stocks": [],
  "etfs": [],
  "projections": [
-  {
-   "player": "Nate Boerkircher",
-   "team": "JAX",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.4,
-   "receptions": 1.0,
-   "rec_yds": 10.8,
-   "carries": 0.0,
-   "tds": 0.1
-  },
   {
    "player": "Josh Cameron",
    "team": "JAX",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 2.8,
+   "targets": 2.9,
    "receptions": 1.9,
-   "rec_yds": 25.7,
+   "rec_yds": 26.1,
    "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 27.0,
-   "targets": 0.5,
-   "receptions": 0.4,
-   "rec_yds": 3.4,
-   "carries": 5.7,
-   "tds": 0.3
-  },
-  {
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "position": "RB",
-   "rush_yds": 67.5,
-   "targets": 1.9,
-   "receptions": 1.5,
-   "rec_yds": 14.5,
-   "carries": 14.1,
-   "tds": 0.9
-  },
-  {
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.1,
-   "receptions": 2.4,
-   "rec_yds": 24.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Brian Thomas Jr.",
-   "team": "JAX",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 1.3,
-   "rec_yds": 17.2,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "position": "WR",
-   "rush_yds": 0.5,
-   "targets": 6.0,
-   "receptions": 3.8,
-   "rec_yds": 50.5,
-   "carries": 0.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Trevor Lawrence",
-   "team": "JAX",
-   "position": "QB",
-   "rush_yds": 15.5,
-   "pass_yds": 232.4,
-   "pass_att": 29.1,
-   "carries": 3.2,
    "tds": 0.1
   },
   {
@@ -134,14 +107,24 @@
    "tds": 0.1
   },
   {
-   "player": "Parker Washington",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "position": "QB",
+   "rush_yds": 15.5,
+   "pass_yds": 235.5,
+   "pass_att": 29.5,
+   "carries": 3.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Jakobi Meyers",
    "team": "JAX",
    "position": "WR",
-   "rush_yds": 1.0,
-   "targets": 7.0,
-   "receptions": 4.1,
-   "rec_yds": 64.7,
-   "carries": 0.2,
+   "rush_yds": 0.5,
+   "targets": 6.1,
+   "receptions": 3.8,
+   "rec_yds": 51.2,
+   "carries": 0.1,
    "tds": 0.3
   },
   {
@@ -151,9 +134,97 @@
    "rush_yds": 27.1,
    "targets": 0.4,
    "receptions": 0.3,
-   "rec_yds": 2.6,
-   "carries": 5.4,
-   "tds": 0.4
+   "rec_yds": 2.7,
+   "carries": 5.3,
+   "tds": 0.5
+  },
+  {
+   "player": "Nate Boerkircher",
+   "team": "JAX",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.4,
+   "receptions": 1.0,
+   "rec_yds": 10.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.2,
+   "receptions": 2.4,
+   "rec_yds": 24.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 27.0,
+   "targets": 0.5,
+   "receptions": 0.4,
+   "rec_yds": 3.5,
+   "carries": 5.7,
+   "tds": 0.3
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "position": "RB",
+   "rush_yds": 67.4,
+   "targets": 2.0,
+   "receptions": 1.5,
+   "rec_yds": 14.7,
+   "carries": 14.0,
+   "tds": 0.9
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.6,
+   "receptions": 1.4,
+   "rec_yds": 17.5,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Parker Washington",
+   "team": "JAX",
+   "position": "WR",
+   "rush_yds": 1.0,
+   "targets": 7.1,
+   "receptions": 4.1,
+   "rec_yds": 65.7,
+   "carries": 0.2,
+   "tds": 0.3
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 10.5,
+   "receptions": 7.2,
+   "rec_yds": 101.6,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "position": "RB",
+   "rush_yds": 45.8,
+   "targets": 3.0,
+   "receptions": 2.7,
+   "rec_yds": 15.2,
+   "carries": 14.6,
+   "tds": 1.0
   },
   {
    "player": "George Pickens",
@@ -162,41 +233,9 @@
    "rush_yds": 0.8,
    "targets": 10.2,
    "receptions": 6.6,
-   "rec_yds": 94.9,
+   "rec_yds": 95.1,
    "carries": 0.1,
    "tds": 0.3
-  },
-  {
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "position": "RB",
-   "rush_yds": 45.2,
-   "targets": 3.0,
-   "receptions": 2.7,
-   "rec_yds": 15.2,
-   "carries": 14.4,
-   "tds": 1.0
-  },
-  {
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "position": "WR",
-   "rush_yds": 0.2,
-   "targets": 5.5,
-   "receptions": 4.1,
-   "rec_yds": 50.7,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Dak Prescott",
-   "team": "DAL",
-   "position": "QB",
-   "rush_yds": 16.7,
-   "pass_yds": 257.3,
-   "pass_att": 34.8,
-   "carries": 3.6,
-   "tds": 0.2
   },
   {
    "player": "Brevyn Spann-Ford",
@@ -210,15 +249,25 @@
    "tds": 0.1
   },
   {
-   "player": "CeeDee Lamb",
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "position": "QB",
+   "rush_yds": 16.9,
+   "pass_yds": 257.5,
+   "pass_att": 34.8,
+   "carries": 3.7,
+   "tds": 0.2
+  },
+  {
+   "player": "Ryan Flournoy",
    "team": "DAL",
    "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 10.5,
-   "receptions": 7.2,
-   "rec_yds": 101.4,
+   "rush_yds": 0.2,
+   "targets": 5.5,
+   "receptions": 4.1,
+   "rec_yds": 50.8,
    "carries": 0.0,
-   "tds": 0.5
+   "tds": 0.2
   }
  ]
 }

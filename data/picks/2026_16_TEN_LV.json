@@ -1,14 +1,14 @@
 {
  "game_id": "2026_16_TEN_LV",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-26T14:16-05:00",
+ "updated_at": "2026-12-27T14:25-05:00",
  "kickoff": "2026-12-27T16:05",
  "weekday": "Sunday",
  "away": "TEN",
  "home": "LV",
  "stadium": "Allegiant Stadium",
- "has_props": false,
- "props_pulled_at": null,
+ "has_props": true,
+ "props_pulled_at": "2026-12-27T14:25-05:00",
  "weather": {
   "game_id": "2026_16_TEN_LV",
   "stadium": "Allegiant Stadium",
@@ -17,35 +17,249 @@
  },
  "teams": {
   "TEN": {
-   "implied_pts": 24.2,
+   "implied_pts": 24.8,
    "margin": -3.0,
-   "plays": 64.5,
-   "pass_att": 35.6,
+   "plays": 64.9,
+   "pass_att": 35.8,
    "notes": []
   },
   "LV": {
-   "implied_pts": 27.2,
+   "implied_pts": 27.8,
    "margin": 3.0,
-   "plays": 63.5,
-   "pass_att": 33.3,
+   "plays": 63.9,
+   "pass_att": 33.5,
    "notes": []
   }
  },
- "blue_chips": [],
- "penny_stocks": [],
- "etfs": [],
- "projections": [
+ "blue_chips": [
   {
-   "player": "Calvin Ridley",
+   "tier": "Blue Chip",
+   "player": "Daniel Bellinger",
    "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.3,
-   "receptions": 2.0,
-   "rec_yds": 29.6,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 1.5,
+   "title": "Daniel Bellinger Over 1.5 receptions",
+   "price": -121,
+   "book": "draftkings",
+   "model_prob": 0.5623,
+   "fair_prob": 0.5167,
+   "prob_edge": 0.0456,
+   "edge": 0.027,
+   "projection": 2.49,
+   "flags": [],
+   "why": [
+    "Model projects 2 catches vs. a line of 1.5 (65% chance to go over on its own).",
+    "Earns 10% of the Titans' targets and 4% of their air yards, on 46% of snaps.",
+    "The Raiders defense allows 14% more receptions to TEs than average."
+   ]
   },
+  {
+   "tier": "Blue Chip",
+   "player": "Gunnar Helm",
+   "team": "TEN",
+   "position": "TE",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 4.5,
+   "title": "Gunnar Helm Over 4.5 receptions",
+   "price": 115,
+   "book": "draftkings",
+   "model_prob": 0.482,
+   "fair_prob": 0.4387,
+   "prob_edge": 0.0433,
+   "edge": 0.0362,
+   "projection": 5.26,
+   "flags": [],
+   "why": [
+    "Model projects 5 catches vs. a line of 4.5 (56% chance to go over on its own).",
+    "Earns 20% of the Titans' targets and 16% of their air yards, on 80% of snaps.",
+    "The Raiders defense allows 14% more receptions to TEs than average."
+   ]
+  },
+  {
+   "tier": "Blue Chip",
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "position": "RB",
+   "market": "player_rush_yds",
+   "label": "rushing yards",
+   "side": "Under",
+   "line": 48.5,
+   "title": "Ashton Jeanty Under 48.5 rushing yards",
+   "price": -109,
+   "book": "draftkings",
+   "model_prob": 0.5558,
+   "fair_prob": 0.4937,
+   "prob_edge": 0.0621,
+   "edge": 0.0657,
+   "projection": 42.0,
+   "flags": [],
+   "why": [
+    "Model projects 42 yards vs. a line of 48.5 (67% chance to go under on its own).",
+    "Handles 47% of the Raiders' carries (about 12 expected).",
+    "With Michael Mayer out, there's more work to go around."
+   ]
+  }
+ ],
+ "penny_stocks": [
+  {
+   "tier": "Penny Stock",
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "position": "RB",
+   "market": "player_receptions",
+   "label": "receptions",
+   "side": "Over",
+   "line": 3.5,
+   "title": "Tony Pollard Over 3.5 receptions",
+   "price": 144,
+   "book": "fanduel",
+   "model_prob": 0.4314,
+   "fair_prob": 0.3831,
+   "prob_edge": 0.0483,
+   "edge": 0.0526,
+   "projection": 3.96,
+   "flags": [
+    "playing time has swung a lot"
+   ],
+   "why": [
+    "Model projects 4 catches vs. a line of 3.5 (52% chance to go over on its own).",
+    "Earns 15% of the Titans' targets and -1% of their air yards, on 84% of snaps.",
+    "The Raiders defense allows 9% fewer receptions to RBs than average."
+   ]
+  }
+ ],
+ "etfs": [
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Tony Pollard",
+     "team": "TEN",
+     "position": "RB",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 3.5,
+     "title": "Tony Pollard Over 3.5 receptions",
+     "price": 144,
+     "book": "fanduel",
+     "model_prob": 0.4314,
+     "fair_prob": 0.3831,
+     "prob_edge": 0.0483,
+     "edge": 0.0526,
+     "projection": 3.96,
+     "flags": [
+      "playing time has swung a lot"
+     ],
+     "why": [
+      "Model projects 4 catches vs. a line of 3.5 (52% chance to go over on its own).",
+      "Earns 15% of the Titans' targets and -1% of their air yards, on 84% of snaps.",
+      "The Raiders defense allows 9% fewer receptions to RBs than average."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Cam Ward",
+     "team": "TEN",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 229.5,
+     "title": "Cam Ward Over 229.5 passing yards",
+     "price": -113,
+     "book": "fanduel",
+     "model_prob": 0.5314,
+     "fair_prob": 0.5,
+     "prob_edge": 0.0314,
+     "edge": 0.0017,
+     "projection": 258.37,
+     "flags": [],
+     "why": [
+      "Model projects 258 yards vs. a line of 229.5 (59% chance to go over on its own).",
+      "Expected to throw about 36 times; completion % over expected is +5.9 lately.",
+      "The Raiders defense allows 7% more passing yards to QBs than average."
+     ]
+    }
+   ],
+   "model_prob": 0.3158,
+   "price": 223,
+   "edge": 0.0191,
+   "why": [
+    "Tony Pollard and Cam Ward are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 32% chance to hit together. The price (about +223) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  },
+  {
+   "tier": "ETF",
+   "legs": [
+    {
+     "tier": "ETF leg",
+     "player": "Fernando Mendoza",
+     "team": "LV",
+     "position": "QB",
+     "market": "player_pass_yds",
+     "label": "passing yards",
+     "side": "Over",
+     "line": 228.5,
+     "title": "Fernando Mendoza Over 228.5 passing yards",
+     "price": -113,
+     "book": "fanduel",
+     "model_prob": 0.5538,
+     "fair_prob": 0.5,
+     "prob_edge": 0.0538,
+     "edge": 0.0439,
+     "projection": 273.23,
+     "flags": [
+      "playing time has swung a lot"
+     ],
+     "why": [
+      "Model projects 273 yards vs. a line of 228.5 (65% chance to go over on its own).",
+      "Expected to throw about 34 times; completion % over expected is -5.3 lately.",
+      "The Titans defense allows 13% more passing yards to QBs than average."
+     ]
+    },
+    {
+     "tier": "ETF leg",
+     "player": "Ashton Jeanty",
+     "team": "LV",
+     "position": "RB",
+     "market": "player_receptions",
+     "label": "receptions",
+     "side": "Over",
+     "line": 3.5,
+     "title": "Ashton Jeanty Over 3.5 receptions",
+     "price": -157,
+     "book": "draftkings",
+     "model_prob": 0.6057,
+     "fair_prob": 0.5767,
+     "prob_edge": 0.029,
+     "edge": -0.0086,
+     "projection": 4.87,
+     "flags": [],
+     "why": [
+      "Model projects 5 catches vs. a line of 3.5 (66% chance to go over on its own).",
+      "Earns 20% of the Raiders' targets and 1% of their air yards, on 67% of snaps.",
+      "The Titans defense allows 5% fewer receptions to RBs than average."
+     ]
+    }
+   ],
+   "model_prob": 0.4204,
+   "price": 138,
+   "edge": 0.0016,
+   "why": [
+    "Fernando Mendoza and Ashton Jeanty are on the same offense: when the QB has a big passing day, his top receivers usually do too.",
+    "Model gives both legs a 42% chance to hit together. The price (about +138) is our estimate of a same-game parlay; check your book's exact number."
+   ]
+  }
+ ],
+ "projections": [
   {
    "player": "Daniel Bellinger",
    "team": "TEN",
@@ -53,7 +267,7 @@
    "rush_yds": 0.0,
    "targets": 3.5,
    "receptions": 2.5,
-   "rec_yds": 20.6,
+   "rec_yds": 20.7,
    "carries": 0.0,
    "tds": 0.2
   },
@@ -61,98 +275,66 @@
    "player": "Tony Pollard",
    "team": "TEN",
    "position": "RB",
-   "rush_yds": 93.1,
+   "rush_yds": 93.4,
    "targets": 5.5,
-   "receptions": 3.9,
-   "rec_yds": 25.0,
-   "carries": 18.6,
+   "receptions": 4.0,
+   "rec_yds": 25.2,
+   "carries": 18.7,
    "tds": 0.9
-  },
-  {
-   "player": "Xavier Restrepo",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 6.7,
-   "receptions": 4.9,
-   "rec_yds": 54.1,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Elic Ayomanor",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.7,
-   "targets": 6.3,
-   "receptions": 3.9,
-   "rec_yds": 59.4,
-   "carries": 0.2,
-   "tds": 0.3
-  },
-  {
-   "player": "Cam Ward",
-   "team": "TEN",
-   "position": "QB",
-   "rush_yds": 19.2,
-   "pass_yds": 256.6,
-   "pass_att": 35.6,
-   "carries": 4.0,
-   "tds": 0.2
   },
   {
    "player": "Gunnar Helm",
    "team": "TEN",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 7.0,
-   "receptions": 5.2,
-   "rec_yds": 48.5,
+   "targets": 7.1,
+   "receptions": 5.3,
+   "rec_yds": 48.7,
    "carries": 0.0,
    "tds": 0.3
   },
   {
-   "player": "Jack Bech",
-   "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.2,
-   "receptions": 3.0,
-   "rec_yds": 40.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Mike Washington Jr.",
-   "team": "LV",
-   "position": "RB",
-   "rush_yds": 34.9,
-   "targets": 0.5,
-   "receptions": 0.4,
-   "rec_yds": 2.5,
-   "carries": 8.6,
-   "tds": 0.4
-  },
-  {
-   "player": "Jalen Nailor",
-   "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.0,
-   "receptions": 2.2,
-   "rec_yds": 26.4,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Fernando Mendoza",
-   "team": "LV",
+   "player": "Cam Ward",
+   "team": "TEN",
    "position": "QB",
-   "rush_yds": 20.2,
-   "pass_yds": 271.4,
-   "pass_att": 33.3,
-   "carries": 3.5,
+   "rush_yds": 19.3,
+   "pass_yds": 258.4,
+   "pass_att": 35.8,
+   "carries": 4.0,
    "tds": 0.2
+  },
+  {
+   "player": "Elic Ayomanor",
+   "team": "TEN",
+   "position": "WR",
+   "rush_yds": 0.7,
+   "targets": 6.4,
+   "receptions": 3.9,
+   "rec_yds": 59.8,
+   "carries": 0.2,
+   "tds": 0.3
+  },
+  {
+   "player": "Xavier Restrepo",
+   "team": "TEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 6.8,
+   "receptions": 4.9,
+   "rec_yds": 54.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Calvin Ridley",
+   "team": "TEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.4,
+   "receptions": 2.0,
+   "rec_yds": 29.8,
+   "carries": 0.0,
+   "tds": 0.1
   },
   {
    "player": "Ian Thomas",
@@ -166,25 +348,46 @@
    "tds": 0.1
   },
   {
-   "player": "Brock Bowers",
+   "player": "Fernando Mendoza",
    "team": "LV",
-   "position": "TE",
-   "rush_yds": 0.3,
-   "targets": 7.0,
-   "receptions": 4.8,
-   "rec_yds": 54.5,
-   "carries": 0.2,
+   "position": "QB",
+   "rush_yds": 20.4,
+   "pass_yds": 273.2,
+   "pass_att": 33.5,
+   "carries": 3.5,
+   "tds": 0.2
+  },
+  {
+   "player": "Jalen Nailor",
+   "team": "LV",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.0,
+   "receptions": 2.2,
+   "rec_yds": 26.5,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Jack Bech",
+   "team": "LV",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 3.1,
+   "rec_yds": 40.8,
+   "carries": 0.0,
    "tds": 0.2
   },
   {
    "player": "Ashton Jeanty",
    "team": "LV",
    "position": "RB",
-   "rush_yds": 41.8,
-   "targets": 6.6,
-   "receptions": 4.8,
-   "rec_yds": 51.2,
-   "carries": 12.2,
+   "rush_yds": 42.0,
+   "targets": 6.7,
+   "receptions": 4.9,
+   "rec_yds": 51.5,
+   "carries": 12.3,
    "tds": 0.8
   },
   {
@@ -194,9 +397,31 @@
    "rush_yds": 0.9,
    "targets": 5.4,
    "receptions": 3.4,
-   "rec_yds": 56.4,
+   "rec_yds": 56.8,
    "carries": 0.1,
-   "tds": 0.3
+   "tds": 0.4
+  },
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "position": "TE",
+   "rush_yds": 0.3,
+   "targets": 7.0,
+   "receptions": 4.8,
+   "rec_yds": 54.7,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "position": "RB",
+   "rush_yds": 35.1,
+   "targets": 0.5,
+   "receptions": 0.4,
+   "rec_yds": 2.6,
+   "carries": 8.6,
+   "tds": 0.4
   }
  ]
 }
