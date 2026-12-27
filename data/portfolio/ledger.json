@@ -7112,5 +7112,69 @@
   "actual": 0.0,
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_16_CIN_IND",
+  "matchup": "CIN @ IND",
+  "kickoff": "2026-12-26T16:30",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-26T19:50-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Joe Burrow Under 298.5 passing yards",
+  "player": "Joe Burrow",
+  "market": "player_pass_yds",
+  "side": "Under",
+  "line": 298.5,
+  "price": -111,
+  "edge": 0.1287,
+  "actual": 117.0,
+  "result": "win",
+  "units": 0.901
+ },
+ {
+  "game_id": "2026_16_CIN_IND",
+  "matchup": "CIN @ IND",
+  "kickoff": "2026-12-26T16:30",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-26T19:50-05:00",
+  "source": "espn",
+  "tier": "Penny Stock",
+  "title": "Seth McGowan Yes anytime TD",
+  "player": "Seth McGowan",
+  "market": "player_anytime_td",
+  "side": "Yes",
+  "line": null,
+  "price": 350,
+  "edge": 0.2633,
+  "actual": 0.0,
+  "result": "loss",
+  "units": -1.0
+ },
+ {
+  "game_id": "2026_16_CIN_IND",
+  "matchup": "CIN @ IND",
+  "kickoff": "2026-12-26T16:30",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-26T19:50-05:00",
+  "source": "espn",
+  "tier": "ETF",
+  "title": "Tyler Warren Over 4.5 receptions + Anthony Richardson Over 189.5 passing yards",
+  "player": "Tyler Warren / Anthony Richardson",
+  "market": "parlay",
+  "side": "Over",
+  "line": null,
+  "price": 151,
+  "edge": 0.0068,
+  "actual": [
+   7.0,
+   203.0
+  ],
+  "leg_results": [
+   "win",
+   "win"
+  ],
+  "result": "win",
+  "units": 1.51
  }
 ]

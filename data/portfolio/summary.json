@@ -1,41 +1,41 @@
 {
- "updated_at": "2026-12-25T23:35-05:00",
+ "updated_at": "2026-12-26T19:50-05:00",
  "overall": {
-  "wins": 151,
-  "losses": 204,
+  "wins": 153,
+  "losses": 205,
   "pushes": 0,
-  "units": -23.65,
-  "roi": -0.0666,
-  "hit_rate": 0.4254,
-  "bets": 355
+  "units": -22.24,
+  "roi": -0.0621,
+  "hit_rate": 0.4274,
+  "bets": 358
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 112,
+   "wins": 113,
    "losses": 125,
    "pushes": 0,
-   "units": -26.79,
-   "roi": -0.113,
-   "hit_rate": 0.4726,
-   "bets": 237
+   "units": -25.89,
+   "roi": -0.1088,
+   "hit_rate": 0.4748,
+   "bets": 238
   },
   "Penny Stock": {
    "wins": 25,
-   "losses": 62,
+   "losses": 63,
    "pushes": 0,
-   "units": -4.21,
-   "roi": -0.0484,
-   "hit_rate": 0.2874,
-   "bets": 87
+   "units": -5.21,
+   "roi": -0.0592,
+   "hit_rate": 0.2841,
+   "bets": 88
   },
   "ETF": {
-   "wins": 14,
+   "wins": 15,
    "losses": 17,
    "pushes": 0,
-   "units": 7.35,
-   "roi": 0.2371,
-   "hit_rate": 0.4516,
-   "bets": 31
+   "units": 8.86,
+   "roi": 0.2769,
+   "hit_rate": 0.4688,
+   "bets": 32
   }
  },
  "curve": [
@@ -146,9 +146,77 @@
   {
    "date": "2026-12-25",
    "units": -23.65
+  },
+  {
+   "date": "2026-12-26",
+   "units": -22.24
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_CIN_IND",
+   "matchup": "CIN @ IND",
+   "kickoff": "2026-12-26T16:30",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-26T19:50-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Seth McGowan Yes anytime TD",
+   "player": "Seth McGowan",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 350,
+   "edge": 0.2633,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_16_CIN_IND",
+   "matchup": "CIN @ IND",
+   "kickoff": "2026-12-26T16:30",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-26T19:50-05:00",
+   "source": "espn",
+   "tier": "ETF",
+   "title": "Tyler Warren Over 4.5 receptions + Anthony Richardson Over 189.5 passing yards",
+   "player": "Tyler Warren / Anthony Richardson",
+   "market": "parlay",
+   "side": "Over",
+   "line": null,
+   "price": 151,
+   "edge": 0.0068,
+   "actual": [
+    7.0,
+    203.0
+   ],
+   "leg_results": [
+    "win",
+    "win"
+   ],
+   "result": "win",
+   "units": 1.51
+  },
+  {
+   "game_id": "2026_16_CIN_IND",
+   "matchup": "CIN @ IND",
+   "kickoff": "2026-12-26T16:30",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-26T19:50-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Joe Burrow Under 298.5 passing yards",
+   "player": "Joe Burrow",
+   "market": "player_pass_yds",
+   "side": "Under",
+   "line": 298.5,
+   "price": -111,
+   "edge": 0.1287,
+   "actual": 117.0,
+   "result": "win",
+   "units": 0.901
+  },
   {
    "game_id": "2026_16_LA_SEA",
    "matchup": "LA @ SEA",
@@ -668,70 +736,6 @@
    ],
    "result": "loss",
    "units": -1.0
-  },
-  {
-   "game_id": "2026_15_NO_TB",
-   "matchup": "NO @ TB",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:40-05:00",
-   "source": "espn",
-   "tier": "ETF",
-   "title": "Chris Olave Over 5.5 receptions + Spencer Rattler Over 207.5 passing yards",
-   "player": "Chris Olave / Spencer Rattler",
-   "market": "parlay",
-   "side": "Over",
-   "line": null,
-   "price": 186,
-   "edge": 0.0643,
-   "actual": [
-    3.0,
-    241.0
-   ],
-   "leg_results": [
-    "loss",
-    "win"
-   ],
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_15_ATL_WAS",
-   "matchup": "ATL @ WAS",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Jacory Croskey-Merritt Under 63.5 rushing yards",
-   "player": "Jacory Croskey-Merritt",
-   "market": "player_rush_yds",
-   "side": "Under",
-   "line": 63.5,
-   "price": -113,
-   "edge": 0.1064,
-   "actual": 34.0,
-   "result": "win",
-   "units": 0.885
-  },
-  {
-   "game_id": "2026_15_CIN_CAR",
-   "matchup": "CIN @ CAR",
-   "kickoff": "2026-12-20T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-20T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Chase Brown Under 29.5 receiving yards",
-   "player": "Chase Brown",
-   "market": "player_reception_yds",
-   "side": "Under",
-   "line": 29.5,
-   "price": -114,
-   "edge": 0.0615,
-   "actual": 3.0,
-   "result": "win",
-   "units": 0.877
   }
  ]
 }
