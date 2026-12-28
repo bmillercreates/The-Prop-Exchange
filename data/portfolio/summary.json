@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-27T19:25-05:00",
+ "updated_at": "2026-12-27T23:40-05:00",
  "overall": {
-  "wins": 161,
-  "losses": 224,
+  "wins": 162,
+  "losses": 225,
   "pushes": 0,
-  "units": -33.0,
-  "roi": -0.0857,
-  "hit_rate": 0.4182,
-  "bets": 385
+  "units": -33.02,
+  "roi": -0.0853,
+  "hit_rate": 0.4186,
+  "bets": 387
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 119,
-   "losses": 135,
+   "wins": 120,
+   "losses": 136,
    "pushes": 0,
-   "units": -30.47,
-   "roi": -0.12,
-   "hit_rate": 0.4685,
-   "bets": 254
+   "units": -30.49,
+   "roi": -0.1191,
+   "hit_rate": 0.4688,
+   "bets": 256
   },
   "Penny Stock": {
    "wins": 26,
@@ -153,10 +153,48 @@
   },
   {
    "date": "2026-12-27",
-   "units": -33.0
+   "units": -33.02
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_JAX_DAL",
+   "matchup": "JAX @ DAL",
+   "kickoff": "2026-12-27T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-27T23:40-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Brenton Strange Under 29.5 receiving yards",
+   "player": "Brenton Strange",
+   "market": "player_reception_yds",
+   "side": "Under",
+   "line": 29.5,
+   "price": -110,
+   "edge": 0.0743,
+   "actual": 40.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_16_JAX_DAL",
+   "matchup": "JAX @ DAL",
+   "kickoff": "2026-12-27T20:20",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-27T23:40-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "George Pickens Over 5.5 receptions",
+   "player": "George Pickens",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 5.5,
+   "price": -102,
+   "edge": 0.0268,
+   "actual": 10.0,
+   "result": "win",
+   "units": 0.98
+  },
   {
    "game_id": "2026_16_SF_KC",
    "matchup": "SF @ KC",
@@ -709,51 +747,6 @@
    "actual": 0.0,
    "result": "loss",
    "units": -1.0
-  },
-  {
-   "game_id": "2026_16_CIN_IND",
-   "matchup": "CIN @ IND",
-   "kickoff": "2026-12-26T16:30",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-26T19:50-05:00",
-   "source": "espn",
-   "tier": "ETF",
-   "title": "Tyler Warren Over 4.5 receptions + Anthony Richardson Over 189.5 passing yards",
-   "player": "Tyler Warren / Anthony Richardson",
-   "market": "parlay",
-   "side": "Over",
-   "line": null,
-   "price": 151,
-   "edge": 0.0068,
-   "actual": [
-    7.0,
-    203.0
-   ],
-   "leg_results": [
-    "win",
-    "win"
-   ],
-   "result": "win",
-   "units": 1.51
-  },
-  {
-   "game_id": "2026_16_CIN_IND",
-   "matchup": "CIN @ IND",
-   "kickoff": "2026-12-26T16:30",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-26T19:50-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Joe Burrow Under 298.5 passing yards",
-   "player": "Joe Burrow",
-   "market": "player_pass_yds",
-   "side": "Under",
-   "line": 298.5,
-   "price": -111,
-   "edge": 0.1287,
-   "actual": 117.0,
-   "result": "win",
-   "units": 0.901
   }
  ]
 }

@@ -7710,5 +7710,43 @@
   ],
   "result": "win",
   "units": 1.38
+ },
+ {
+  "game_id": "2026_16_JAX_DAL",
+  "matchup": "JAX @ DAL",
+  "kickoff": "2026-12-27T20:20",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-27T23:40-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Brenton Strange Under 29.5 receiving yards",
+  "player": "Brenton Strange",
+  "market": "player_reception_yds",
+  "side": "Under",
+  "line": 29.5,
+  "price": -110,
+  "edge": 0.0743,
+  "actual": 40.0,
+  "result": "loss",
+  "units": -1.0
+ },
+ {
+  "game_id": "2026_16_JAX_DAL",
+  "matchup": "JAX @ DAL",
+  "kickoff": "2026-12-27T20:20",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-27T23:40-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "George Pickens Over 5.5 receptions",
+  "player": "George Pickens",
+  "market": "player_receptions",
+  "side": "Over",
+  "line": 5.5,
+  "price": -102,
+  "edge": 0.0268,
+  "actual": 10.0,
+  "result": "win",
+  "units": 0.98
  }
 ]
