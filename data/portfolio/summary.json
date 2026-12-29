@@ -1,41 +1,41 @@
 {
- "updated_at": "2026-12-27T23:40-05:00",
+ "updated_at": "2026-12-28T23:35-05:00",
  "overall": {
-  "wins": 162,
-  "losses": 225,
+  "wins": 164,
+  "losses": 227,
   "pushes": 0,
-  "units": -33.02,
-  "roi": -0.0853,
-  "hit_rate": 0.4186,
-  "bets": 387
+  "units": -33.47,
+  "roi": -0.0856,
+  "hit_rate": 0.4194,
+  "bets": 391
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 120,
+   "wins": 122,
    "losses": 136,
    "pushes": 0,
-   "units": -30.49,
-   "roi": -0.1191,
-   "hit_rate": 0.4688,
-   "bets": 256
+   "units": -28.94,
+   "roi": -0.1122,
+   "hit_rate": 0.4729,
+   "bets": 258
   },
   "Penny Stock": {
    "wins": 26,
-   "losses": 70,
+   "losses": 71,
    "pushes": 0,
-   "units": -10.77,
-   "roi": -0.1122,
-   "hit_rate": 0.2708,
-   "bets": 96
+   "units": -11.77,
+   "roi": -0.1213,
+   "hit_rate": 0.268,
+   "bets": 97
   },
   "ETF": {
    "wins": 16,
-   "losses": 19,
+   "losses": 20,
    "pushes": 0,
-   "units": 8.24,
-   "roi": 0.2354,
-   "hit_rate": 0.4571,
-   "bets": 35
+   "units": 7.24,
+   "roi": 0.2011,
+   "hit_rate": 0.4444,
+   "bets": 36
   }
  },
  "curve": [
@@ -154,9 +154,96 @@
   {
    "date": "2026-12-27",
    "units": -33.02
+  },
+  {
+   "date": "2026-12-28",
+   "units": -33.47
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_16_NYG_DET",
+   "matchup": "NYG @ DET",
+   "kickoff": "2026-12-28T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-28T23:35-05:00",
+   "source": "espn",
+   "tier": "Penny Stock",
+   "title": "Tyrone Tracy Jr. Yes anytime TD",
+   "player": "Tyrone Tracy Jr.",
+   "market": "player_anytime_td",
+   "side": "Yes",
+   "line": null,
+   "price": 360,
+   "edge": 0.088,
+   "actual": 0.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_16_NYG_DET",
+   "matchup": "NYG @ DET",
+   "kickoff": "2026-12-28T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-28T23:35-05:00",
+   "source": "espn",
+   "tier": "ETF",
+   "title": "J.J. McCarthy Over 222.5 passing yards + Malik Nabers Over 6.5 receptions",
+   "player": "J.J. McCarthy / Malik Nabers",
+   "market": "parlay",
+   "side": "Over",
+   "line": null,
+   "price": 190,
+   "edge": 0.0891,
+   "actual": [
+    182.0,
+    3.0
+   ],
+   "leg_results": [
+    "loss",
+    "loss"
+   ],
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_16_NYG_DET",
+   "matchup": "NYG @ DET",
+   "kickoff": "2026-12-28T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-28T23:35-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Cam Skattebo Under 45.5 rushing yards",
+   "player": "Cam Skattebo",
+   "market": "player_rush_yds",
+   "side": "Under",
+   "line": 45.5,
+   "price": -114,
+   "edge": 0.1243,
+   "actual": 16.0,
+   "result": "win",
+   "units": 0.877
+  },
+  {
+   "game_id": "2026_16_NYG_DET",
+   "matchup": "NYG @ DET",
+   "kickoff": "2026-12-28T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-28T23:35-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Isaiah Likely Over 4.5 receptions",
+   "player": "Isaiah Likely",
+   "market": "player_receptions",
+   "side": "Over",
+   "line": 4.5,
+   "price": -148,
+   "edge": 0.044,
+   "actual": 7.0,
+   "result": "win",
+   "units": 0.676
+  },
   {
    "game_id": "2026_16_JAX_DAL",
    "matchup": "JAX @ DAL",
@@ -669,82 +756,6 @@
    "price": -113,
    "edge": 0.082,
    "actual": 30.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_16_CLE_BAL",
-   "matchup": "CLE @ BAL",
-   "kickoff": "2026-12-27T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-27T16:40-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Derrick Henry Yes anytime TD",
-   "player": "Derrick Henry",
-   "market": "player_anytime_td",
-   "side": "Yes",
-   "line": null,
-   "price": -145,
-   "edge": 0.0427,
-   "actual": 0.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_16_CLE_BAL",
-   "matchup": "CLE @ BAL",
-   "kickoff": "2026-12-27T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-27T16:40-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Harold Fannin Jr. Over 5.5 receptions",
-   "player": "Harold Fannin Jr.",
-   "market": "player_receptions",
-   "side": "Over",
-   "line": 5.5,
-   "price": 112,
-   "edge": 0.0531,
-   "actual": 5.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_16_CLE_BAL",
-   "matchup": "CLE @ BAL",
-   "kickoff": "2026-12-27T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-27T16:40-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Jacoby Brissett Under 230.5 passing yards",
-   "player": "Jacoby Brissett",
-   "market": "player_pass_yds",
-   "side": "Under",
-   "line": 230.5,
-   "price": -111,
-   "edge": 0.0736,
-   "actual": 217.0,
-   "result": "win",
-   "units": 0.901
-  },
-  {
-   "game_id": "2026_16_CIN_IND",
-   "matchup": "CIN @ IND",
-   "kickoff": "2026-12-26T16:30",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-26T19:50-05:00",
-   "source": "espn",
-   "tier": "Penny Stock",
-   "title": "Seth McGowan Yes anytime TD",
-   "player": "Seth McGowan",
-   "market": "player_anytime_td",
-   "side": "Yes",
-   "line": null,
-   "price": 350,
-   "edge": 0.2633,
-   "actual": 0.0,
    "result": "loss",
    "units": -1.0
   }
