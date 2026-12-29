@@ -1,0 +1,255 @@
+{
+ "game_id": "2026_17_BAL_CIN",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-29T16:43-05:00",
+ "kickoff": "2026-12-31T20:15",
+ "weekday": "Thursday",
+ "away": "BAL",
+ "home": "CIN",
+ "stadium": "Paycor Stadium",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_17_BAL_CIN",
+  "stadium": "Paycor Stadium",
+  "kickoff_et": "2026-12-31T20:15:00-05:00",
+  "covered": false,
+  "temp_f": 34,
+  "wind_mph": 4,
+  "gust_mph": 13,
+  "precip_in": 0.0,
+  "precip_chance": 0
+ },
+ "teams": {
+  "BAL": {
+   "implied_pts": 20.5,
+   "margin": -10.5,
+   "plays": 63.4,
+   "pass_att": 36.3,
+   "notes": [
+    "short week"
+   ]
+  },
+  "CIN": {
+   "implied_pts": 31.0,
+   "margin": 10.5,
+   "plays": 66.6,
+   "pass_att": 33.1,
+   "notes": [
+    "short week"
+   ]
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 5.5,
+   "receptions": 3.1,
+   "rec_yds": 44.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 46.7,
+   "targets": 2.6,
+   "receptions": 2.0,
+   "rec_yds": 10.6,
+   "carries": 13.1,
+   "tds": 1.0
+  },
+  {
+   "player": "Matthew Hibner",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 2.2,
+   "rec_yds": 26.2,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Justice Hill",
+   "team": "BAL",
+   "position": "RB",
+   "rush_yds": 34.5,
+   "targets": 4.8,
+   "receptions": 3.7,
+   "rec_yds": 21.8,
+   "carries": 5.8,
+   "tds": 0.2
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 4.6,
+   "receptions": 3.7,
+   "rec_yds": 35.8,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.1,
+   "receptions": 1.7,
+   "rec_yds": 25.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "BAL",
+   "position": "QB",
+   "rush_yds": 11.5,
+   "pass_yds": 272.7,
+   "pass_att": 36.3,
+   "carries": 3.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Josh Cuevas",
+   "team": "BAL",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 1.3,
+   "rec_yds": 14.9,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "position": "WR",
+   "rush_yds": 3.0,
+   "targets": 9.6,
+   "receptions": 6.0,
+   "rec_yds": 84.2,
+   "carries": 0.5,
+   "tds": 0.1
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 8.7,
+   "receptions": 6.0,
+   "rec_yds": 79.1,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Jack Endries",
+   "team": "CIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.8,
+   "receptions": 1.4,
+   "rec_yds": 13.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "position": "QB",
+   "rush_yds": 10.8,
+   "pass_yds": 256.8,
+   "pass_att": 33.1,
+   "carries": 2.7,
+   "tds": 0.1
+  },
+  {
+   "player": "Mike Gesicki",
+   "team": "CIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 1.9,
+   "rec_yds": 24.6,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Drew Sample",
+   "team": "CIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.4,
+   "rec_yds": 13.2,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "position": "RB",
+   "rush_yds": 47.7,
+   "targets": 4.2,
+   "receptions": 3.4,
+   "rec_yds": 15.9,
+   "carries": 13.3,
+   "tds": 0.5
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.9,
+   "receptions": 3.5,
+   "rec_yds": 53.9,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Dohnte Meyers",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 2.1,
+   "targets": 1.5,
+   "receptions": 1.0,
+   "rec_yds": 13.0,
+   "carries": 0.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Samaje Perine",
+   "team": "CIN",
+   "position": "RB",
+   "rush_yds": 31.6,
+   "targets": 1.9,
+   "receptions": 1.6,
+   "rec_yds": 10.4,
+   "carries": 8.5,
+   "tds": 0.6
+  },
+  {
+   "player": "Andrei Iosivas",
+   "team": "CIN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.2,
+   "receptions": 1.4,
+   "rec_yds": 18.9,
+   "carries": 0.0,
+   "tds": 0.1
+  }
+ ]
+}

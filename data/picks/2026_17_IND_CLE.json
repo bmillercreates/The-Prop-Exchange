@@ -1,0 +1,218 @@
+{
+ "game_id": "2026_17_IND_CLE",
+ "status": "PRELIMINARY",
+ "updated_at": "2026-12-29T16:43-05:00",
+ "kickoff": "2027-01-03T13:00",
+ "weekday": "Sunday",
+ "away": "IND",
+ "home": "CLE",
+ "stadium": "Huntington Bank Field",
+ "has_props": false,
+ "props_pulled_at": null,
+ "weather": {
+  "game_id": "2026_17_IND_CLE",
+  "stadium": "Huntington Bank Field",
+  "kickoff_et": "2027-01-03T13:00:00-05:00",
+  "covered": false,
+  "temp_f": 41,
+  "wind_mph": 7,
+  "gust_mph": 9,
+  "precip_in": 0.0,
+  "precip_chance": 2
+ },
+ "teams": {
+  "IND": {
+   "implied_pts": 18.0,
+   "margin": -4.5,
+   "plays": 60.2,
+   "pass_att": 30.5,
+   "notes": []
+  },
+  "CLE": {
+   "implied_pts": 22.5,
+   "margin": 4.5,
+   "plays": 57.7,
+   "pass_att": 29.3,
+   "notes": []
+  }
+ },
+ "blue_chips": [],
+ "penny_stocks": [],
+ "etfs": [],
+ "projections": [
+  {
+   "player": "Anthony Richardson",
+   "team": "IND",
+   "position": "QB",
+   "rush_yds": 19.0,
+   "pass_yds": 193.4,
+   "pass_att": 30.5,
+   "carries": 4.7,
+   "tds": 0.1
+  },
+  {
+   "player": "Quez Watkins",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.6,
+   "receptions": 0.9,
+   "rec_yds": 12.9,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Seth McGowan",
+   "team": "IND",
+   "position": "RB",
+   "rush_yds": 23.0,
+   "targets": 0.5,
+   "receptions": 0.4,
+   "rec_yds": 2.0,
+   "carries": 4.3,
+   "tds": 0.4
+  },
+  {
+   "player": "Ashton Dulin",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 1.6,
+   "targets": 2.3,
+   "receptions": 1.2,
+   "rec_yds": 17.3,
+   "carries": 0.3,
+   "tds": 0.3
+  },
+  {
+   "player": "Laquon Treadwell",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 1.6,
+   "rec_yds": 20.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 6.6,
+   "receptions": 4.4,
+   "rec_yds": 38.4,
+   "carries": 0.1,
+   "tds": 0.1
+  },
+  {
+   "player": "Anthony Gould",
+   "team": "IND",
+   "position": "WR",
+   "rush_yds": 0.7,
+   "targets": 3.4,
+   "receptions": 2.0,
+   "rec_yds": 29.3,
+   "carries": 0.2,
+   "tds": 0.1
+  },
+  {
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "position": "RB",
+   "rush_yds": 55.3,
+   "targets": 3.6,
+   "receptions": 2.5,
+   "rec_yds": 16.8,
+   "carries": 12.5,
+   "tds": 0.6
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.3,
+   "rec_yds": 34.6,
+   "carries": 0.0,
+   "tds": 0.5
+  },
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.5,
+   "rec_yds": 19.3,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "position": "WR",
+   "rush_yds": 1.8,
+   "targets": 5.4,
+   "receptions": 3.4,
+   "rec_yds": 41.5,
+   "carries": 0.3,
+   "tds": 0.1
+  },
+  {
+   "player": "Shedeur Sanders",
+   "team": "CLE",
+   "position": "QB",
+   "rush_yds": 18.3,
+   "pass_yds": 212.0,
+   "pass_att": 29.3,
+   "carries": 4.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Raheim Sanders",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 18.3,
+   "targets": 0.9,
+   "receptions": 0.7,
+   "rec_yds": 5.4,
+   "carries": 3.9,
+   "tds": 0.3
+  },
+  {
+   "player": "Dylan Sampson",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 25.8,
+   "targets": 3.8,
+   "receptions": 2.7,
+   "rec_yds": 24.3,
+   "carries": 5.2,
+   "tds": 0.3
+  },
+  {
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "position": "RB",
+   "rush_yds": 42.9,
+   "targets": 2.0,
+   "receptions": 1.6,
+   "rec_yds": 13.4,
+   "carries": 10.3,
+   "tds": 0.3
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "position": "TE",
+   "rush_yds": 0.1,
+   "targets": 7.3,
+   "receptions": 5.1,
+   "rec_yds": 55.5,
+   "carries": 0.1,
+   "tds": 0.1
+  }
+ ]
+}
