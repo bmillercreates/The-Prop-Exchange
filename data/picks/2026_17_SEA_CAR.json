@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_SEA_CAR",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-29T16:43-05:00",
+ "updated_at": "2026-12-30T18:20-05:00",
  "kickoff": "2027-01-03T13:00",
  "weekday": "Sunday",
  "away": "SEA",
@@ -14,11 +14,7 @@
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 50,
-  "wind_mph": 4,
-  "gust_mph": 4,
-  "precip_in": 0.0,
-  "precip_chance": 0
+  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=35.2258&longitude=-80.8528&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
  },
  "teams": {
   "SEA": {
@@ -43,36 +39,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Rashid Shaheed",
+   "player": "Jaxon Smith-Njigba",
    "team": "SEA",
    "position": "WR",
-   "rush_yds": 4.1,
-   "targets": 2.2,
-   "receptions": 1.4,
-   "rec_yds": 15.6,
-   "carries": 0.7,
-   "tds": 0.1
-  },
-  {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "position": "RB",
-   "rush_yds": 67.2,
-   "targets": 2.0,
-   "receptions": 1.6,
-   "rec_yds": 10.3,
-   "carries": 15.4,
-   "tds": 0.7
-  },
-  {
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "rush_yds": 5.1,
-   "pass_yds": 178.3,
-   "pass_att": 23.2,
-   "carries": 1.2,
-   "tds": 0.0
+   "rush_yds": 1.5,
+   "targets": 8.2,
+   "receptions": 6.4,
+   "rec_yds": 98.8,
+   "carries": 0.2,
+   "tds": 0.4
   },
   {
    "player": "AJ Barner",
@@ -86,15 +61,25 @@
    "tds": 0.4
   },
   {
-   "player": "Cooper Kupp",
+   "player": "Rashid Shaheed",
    "team": "SEA",
    "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.8,
-   "receptions": 2.0,
-   "rec_yds": 23.4,
-   "carries": 0.0,
-   "tds": 0.2
+   "rush_yds": 4.1,
+   "targets": 2.2,
+   "receptions": 1.4,
+   "rec_yds": 15.6,
+   "carries": 0.7,
+   "tds": 0.1
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "position": "QB",
+   "rush_yds": 5.1,
+   "pass_yds": 178.3,
+   "pass_att": 23.2,
+   "carries": 1.2,
+   "tds": 0.0
   },
   {
    "player": "Joe Mixon",
@@ -108,17 +93,6 @@
    "tds": 0.0
   },
   {
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 1.5,
-   "targets": 8.2,
-   "receptions": 6.4,
-   "rec_yds": 98.8,
-   "carries": 0.2,
-   "tds": 0.4
-  },
-  {
    "player": "Emanuel Wilson",
    "team": "SEA",
    "position": "RB",
@@ -130,26 +104,26 @@
    "tds": 0.6
   },
   {
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 7.0,
-   "receptions": 4.0,
-   "rec_yds": 45.4,
-   "carries": 0.1,
-   "tds": 0.2
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "position": "RB",
+   "rush_yds": 67.2,
+   "targets": 2.0,
+   "receptions": 1.6,
+   "rec_yds": 10.3,
+   "carries": 15.4,
+   "tds": 0.7
   },
   {
-   "player": "Chuba Hubbard",
-   "team": "CAR",
-   "position": "RB",
-   "rush_yds": 61.7,
-   "targets": 4.2,
-   "receptions": 3.4,
-   "rec_yds": 22.2,
-   "carries": 16.0,
-   "tds": 1.0
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 2.0,
+   "rec_yds": 23.4,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Tetairoa McMillan",
@@ -163,13 +137,14 @@
    "tds": 0.4
   },
   {
-   "player": "Bryce Young",
+   "player": "Mitchell Evans",
    "team": "CAR",
-   "position": "QB",
-   "rush_yds": 5.6,
-   "pass_yds": 206.1,
-   "pass_att": 33.2,
-   "carries": 1.3,
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.4,
+   "receptions": 1.9,
+   "rec_yds": 17.3,
+   "carries": 0.0,
    "tds": 0.0
   },
   {
@@ -184,26 +159,15 @@
    "tds": 0.2
   },
   {
-   "player": "Jonathon Brooks",
+   "player": "Jalen Coker",
    "team": "CAR",
-   "position": "RB",
-   "rush_yds": 13.6,
-   "targets": 1.1,
-   "receptions": 0.9,
-   "rec_yds": 6.6,
-   "carries": 4.2,
-   "tds": 0.1
-  },
-  {
-   "player": "Mitchell Evans",
-   "team": "CAR",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.4,
-   "receptions": 1.9,
-   "rec_yds": 17.3,
-   "carries": 0.0,
-   "tds": 0.0
+   "position": "WR",
+   "rush_yds": 0.4,
+   "targets": 7.0,
+   "receptions": 4.0,
+   "rec_yds": 45.4,
+   "carries": 0.1,
+   "tds": 0.2
   },
   {
    "player": "John Metchie III",
@@ -214,6 +178,38 @@
    "receptions": 1.4,
    "rec_yds": 15.1,
    "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "position": "RB",
+   "rush_yds": 61.7,
+   "targets": 4.2,
+   "receptions": 3.4,
+   "rec_yds": 22.2,
+   "carries": 16.0,
+   "tds": 1.0
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "position": "QB",
+   "rush_yds": 5.6,
+   "pass_yds": 206.1,
+   "pass_att": 33.2,
+   "carries": 1.3,
+   "tds": 0.0
+  },
+  {
+   "player": "Jonathon Brooks",
+   "team": "CAR",
+   "position": "RB",
+   "rush_yds": 13.6,
+   "targets": 1.1,
+   "receptions": 0.9,
+   "rec_yds": 6.6,
+   "carries": 4.2,
    "tds": 0.1
   }
  ]
