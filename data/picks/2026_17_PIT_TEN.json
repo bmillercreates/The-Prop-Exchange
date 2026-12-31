@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_PIT_TEN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-30T18:20-05:00",
+ "updated_at": "2026-12-31T16:11-05:00",
  "kickoff": "2027-01-03T13:00",
  "weekday": "Sunday",
  "away": "PIT",
@@ -14,7 +14,11 @@
   "stadium": "Nissan Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=36.1665&longitude=-86.7713&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 53,
+  "wind_mph": 8,
+  "gust_mph": 22,
+  "precip_in": 0.02,
+  "precip_chance": 12
  },
  "teams": {
   "PIT": {
@@ -37,39 +41,6 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Germie Bernard",
-   "team": "PIT",
-   "position": "WR",
-   "rush_yds": 1.3,
-   "targets": 4.9,
-   "receptions": 3.5,
-   "rec_yds": 40.8,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 26.3,
-   "targets": 2.6,
-   "receptions": 2.0,
-   "rec_yds": 13.4,
-   "carries": 6.8,
-   "tds": 0.5
-  },
-  {
-   "player": "Darnell Washington",
-   "team": "PIT",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.7,
-   "rec_yds": 18.7,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Roman Wilson",
    "team": "PIT",
    "position": "WR",
@@ -81,13 +52,13 @@
    "tds": 0.0
   },
   {
-   "player": "Michael Pittman",
+   "player": "Darnell Washington",
    "team": "PIT",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.4,
-   "rec_yds": 18.1,
+   "targets": 2.3,
+   "receptions": 1.7,
+   "rec_yds": 18.7,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -103,6 +74,17 @@
    "tds": 0.1
   },
   {
+   "player": "Michael Pittman",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.1,
+   "receptions": 1.4,
+   "rec_yds": 18.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Pat Freiermuth",
    "team": "PIT",
    "position": "TE",
@@ -114,25 +96,36 @@
    "tds": 0.4
   },
   {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 26.3,
+   "targets": 2.6,
+   "receptions": 2.0,
+   "rec_yds": 13.4,
+   "carries": 6.8,
+   "tds": 0.5
+  },
+  {
    "player": "Will Howard",
    "team": "PIT",
    "position": "QB",
    "rush_yds": 5.2,
-   "pass_yds": 227.6,
+   "pass_yds": 227.7,
    "pass_att": 30.4,
    "carries": 1.1,
    "tds": 0.0
   },
   {
-   "player": "Jaylen Warren",
+   "player": "Germie Bernard",
    "team": "PIT",
-   "position": "RB",
-   "rush_yds": 59.5,
-   "targets": 3.2,
-   "receptions": 2.4,
-   "rec_yds": 21.9,
-   "carries": 13.5,
-   "tds": 0.3
+   "position": "WR",
+   "rush_yds": 1.3,
+   "targets": 4.9,
+   "receptions": 3.5,
+   "rec_yds": 40.8,
+   "carries": 0.2,
+   "tds": 0.2
   },
   {
    "player": "Max Hurleman",
@@ -144,6 +137,39 @@
    "rec_yds": 15.6,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 59.4,
+   "targets": 3.2,
+   "receptions": 2.4,
+   "rec_yds": 21.9,
+   "carries": 13.5,
+   "tds": 0.3
+  },
+  {
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.6,
+   "receptions": 5.3,
+   "rec_yds": 76.0,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Elic Ayomanor",
+   "team": "TEN",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 4.4,
+   "receptions": 2.9,
+   "rec_yds": 37.0,
+   "carries": 0.1,
+   "tds": 0.2
   },
   {
    "player": "Gunnar Helm",
@@ -189,13 +215,13 @@
    "tds": 0.1
   },
   {
-   "player": "Carnell Tate",
+   "player": "Daniel Bellinger",
    "team": "TEN",
-   "position": "WR",
+   "position": "TE",
    "rush_yds": 0.0,
-   "targets": 7.6,
-   "receptions": 5.3,
-   "rec_yds": 76.1,
+   "targets": 2.2,
+   "receptions": 1.3,
+   "rec_yds": 10.1,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -209,28 +235,6 @@
    "rec_yds": 37.1,
    "carries": 0.0,
    "tds": 0.2
-  },
-  {
-   "player": "Elic Ayomanor",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 4.4,
-   "receptions": 2.9,
-   "rec_yds": 37.1,
-   "carries": 0.1,
-   "tds": 0.2
-  },
-  {
-   "player": "Daniel Bellinger",
-   "team": "TEN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.3,
-   "rec_yds": 10.1,
-   "carries": 0.0,
-   "tds": 0.1
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_HOU_GB",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-30T18:20-05:00",
+ "updated_at": "2026-12-31T16:11-05:00",
  "kickoff": "2027-01-04T20:15",
  "weekday": "Monday",
  "away": "HOU",
@@ -14,22 +14,30 @@
   "stadium": "Lambeau Field",
   "kickoff_et": "2027-01-04T20:15:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=44.5013&longitude=-88.0622&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-04&end_date=2027-01-05"
+  "temp_f": 44,
+  "wind_mph": 19,
+  "gust_mph": 38,
+  "precip_in": 0.0,
+  "precip_chance": 36
  },
  "teams": {
   "HOU": {
-   "implied_pts": 19.0,
+   "implied_pts": 18.5,
    "margin": -3.5,
-   "plays": 60.6,
-   "pass_att": 36.8,
-   "notes": []
+   "plays": 60.2,
+   "pass_att": 35.5,
+   "notes": [
+    "wind 19 mph"
+   ]
   },
   "GB": {
-   "implied_pts": 22.5,
+   "implied_pts": 22.0,
    "margin": 3.5,
-   "plays": 58.8,
-   "pass_att": 30.3,
-   "notes": []
+   "plays": 58.3,
+   "pass_att": 29.1,
+   "notes": [
+    "wind 19 mph"
+   ]
   }
  },
  "blue_chips": [],
@@ -37,79 +45,68 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Dalton Schultz",
-   "team": "HOU",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.3,
-   "receptions": 2.8,
-   "rec_yds": 23.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Tank Dell",
    "team": "HOU",
    "position": "WR",
    "rush_yds": 0.8,
-   "targets": 4.5,
-   "receptions": 3.1,
-   "rec_yds": 38.3,
+   "targets": 4.3,
+   "receptions": 2.9,
+   "rec_yds": 33.6,
    "carries": 0.2,
    "tds": 0.1
-  },
-  {
-   "player": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.1,
-   "receptions": 3.5,
-   "rec_yds": 38.5,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Emari Demercado",
-   "team": "HOU",
-   "position": "RB",
-   "rush_yds": 13.9,
-   "targets": 1.4,
-   "receptions": 1.0,
-   "rec_yds": 6.3,
-   "carries": 3.1,
-   "tds": 0.0
-  },
-  {
-   "player": "C.J. Stroud",
-   "team": "HOU",
-   "position": "QB",
-   "rush_yds": 11.0,
-   "pass_yds": 232.1,
-   "pass_att": 36.8,
-   "carries": 2.5,
-   "tds": 0.0
   },
   {
    "player": "Nico Collins",
    "team": "HOU",
    "position": "WR",
    "rush_yds": 0.4,
-   "targets": 6.6,
-   "receptions": 4.5,
-   "rec_yds": 50.8,
+   "targets": 6.4,
+   "receptions": 4.3,
+   "rec_yds": 44.5,
    "carries": 0.1,
    "tds": 0.1
+  },
+  {
+   "player": "Jawhar Jordan",
+   "team": "HOU",
+   "position": "RB",
+   "rush_yds": 26.4,
+   "targets": 1.1,
+   "receptions": 0.8,
+   "rec_yds": 4.8,
+   "carries": 5.9,
+   "tds": 0.0
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.9,
+   "receptions": 3.4,
+   "rec_yds": 33.7,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "position": "QB",
+   "rush_yds": 11.7,
+   "pass_yds": 203.5,
+   "pass_att": 35.5,
+   "carries": 2.6,
+   "tds": 0.0
   },
   {
    "player": "Woody Marks",
    "team": "HOU",
    "position": "RB",
-   "rush_yds": 32.3,
-   "targets": 3.6,
-   "receptions": 2.5,
-   "rec_yds": 16.4,
-   "carries": 7.7,
+   "rush_yds": 34.1,
+   "targets": 3.5,
+   "receptions": 2.4,
+   "rec_yds": 14.4,
+   "carries": 8.1,
    "tds": 0.3
   },
   {
@@ -117,21 +114,42 @@
    "team": "HOU",
    "position": "WR",
    "rush_yds": 0.3,
-   "targets": 5.8,
-   "receptions": 3.3,
-   "rec_yds": 35.3,
+   "targets": 5.6,
+   "receptions": 3.2,
+   "rec_yds": 30.9,
    "carries": 0.1,
    "tds": 0.2
   },
   {
-   "player": "Jawhar Jordan",
+   "player": "Emari Demercado",
    "team": "HOU",
    "position": "RB",
-   "rush_yds": 25.0,
-   "targets": 1.1,
-   "receptions": 0.9,
+   "rush_yds": 14.7,
+   "targets": 1.4,
+   "receptions": 1.0,
    "rec_yds": 5.5,
-   "carries": 5.6,
+   "carries": 3.2,
+   "tds": 0.0
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.2,
+   "receptions": 2.7,
+   "rec_yds": 20.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "position": "QB",
+   "rush_yds": 5.8,
+   "pass_yds": 196.4,
+   "pass_att": 29.1,
+   "carries": 1.7,
    "tds": 0.1
   },
   {
@@ -139,22 +157,11 @@
    "team": "GB",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 7.6,
-   "receptions": 4.6,
-   "rec_yds": 76.7,
+   "targets": 7.3,
+   "receptions": 4.4,
+   "rec_yds": 66.9,
    "carries": 0.0,
    "tds": 0.3
-  },
-  {
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "position": "RB",
-   "rush_yds": 44.4,
-   "targets": 2.6,
-   "receptions": 2.0,
-   "rec_yds": 10.9,
-   "carries": 13.0,
-   "tds": 0.7
   },
   {
    "player": "Jonnu Smith",
@@ -162,19 +169,41 @@
    "position": "TE",
    "rush_yds": 0.0,
    "targets": 2.2,
-   "receptions": 1.5,
-   "rec_yds": 15.5,
+   "receptions": 1.4,
+   "rec_yds": 13.5,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 46.2,
+   "targets": 2.5,
+   "receptions": 1.9,
+   "rec_yds": 9.5,
+   "carries": 13.5,
+   "tds": 0.7
+  },
+  {
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "position": "RB",
+   "rush_yds": 20.3,
+   "targets": 0.8,
+   "receptions": 0.6,
+   "rec_yds": 3.3,
+   "carries": 5.2,
+   "tds": 0.3
   },
   {
    "player": "Savion Williams",
    "team": "GB",
    "position": "WR",
-   "rush_yds": 4.1,
-   "targets": 3.8,
-   "receptions": 2.6,
-   "rec_yds": 34.2,
+   "rush_yds": 4.3,
+   "targets": 3.6,
+   "receptions": 2.5,
+   "rec_yds": 29.8,
    "carries": 0.9,
    "tds": 0.1
   },
@@ -183,31 +212,10 @@
    "team": "GB",
    "position": "WR",
    "rush_yds": 0.7,
-   "targets": 6.7,
-   "receptions": 3.8,
-   "rec_yds": 61.3,
+   "targets": 6.4,
+   "receptions": 3.6,
+   "rec_yds": 53.5,
    "carries": 0.2,
-   "tds": 0.3
-  },
-  {
-   "player": "Jordan Love",
-   "team": "GB",
-   "position": "QB",
-   "rush_yds": 5.6,
-   "pass_yds": 225.2,
-   "pass_att": 30.3,
-   "carries": 1.6,
-   "tds": 0.1
-  },
-  {
-   "player": "Kaleb Johnson",
-   "team": "GB",
-   "position": "RB",
-   "rush_yds": 19.5,
-   "targets": 0.9,
-   "receptions": 0.6,
-   "rec_yds": 3.8,
-   "carries": 5.0,
    "tds": 0.3
   }
  ]

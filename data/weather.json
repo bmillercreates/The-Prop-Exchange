@@ -1228,7 +1228,11 @@
   "stadium": "Paycor Stadium",
   "kickoff_et": "2026-12-31T20:15:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=39.0955&longitude=-84.5161&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-31&end_date=2027-01-01"
+  "temp_f": 32,
+  "wind_mph": 3,
+  "gust_mph": 6,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_NO_ATL": {
   "game_id": "2026_17_NO_ATL",
@@ -1241,14 +1245,22 @@
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=35.2258&longitude=-80.8528&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 48,
+  "wind_mph": 5,
+  "gust_mph": 7,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_IND_CLE": {
   "game_id": "2026_17_IND_CLE",
   "stadium": "Huntington Bank Field",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=41.5061&longitude=-81.6995&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 43,
+  "wind_mph": 6,
+  "gust_mph": 9,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_NYG_DAL": {
   "game_id": "2026_17_NYG_DAL",
@@ -1261,7 +1273,11 @@
   "stadium": "EverBank Stadium",
   "kickoff_et": "2027-01-02T16:30:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=30.3239&longitude=-81.6373&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-02&end_date=2027-01-02"
+  "temp_f": 64,
+  "wind_mph": 6,
+  "gust_mph": 8,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_KC_LAC": {
   "game_id": "2026_17_KC_LAC",
@@ -1274,35 +1290,55 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.958&longitude=-80.2389&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 73,
+  "wind_mph": 12,
+  "gust_mph": 11,
+  "precip_in": 0.0,
+  "precip_chance": 1
  },
  "2026_17_DEN_NE": {
   "game_id": "2026_17_DEN_NE",
   "stadium": "Gillette Stadium",
   "kickoff_et": "2027-01-03T20:20:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=42.0909&longitude=-71.2643&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-04"
+  "temp_f": 29,
+  "wind_mph": 8,
+  "gust_mph": 26,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_MIN_NYJ": {
   "game_id": "2026_17_MIN_NYJ",
   "stadium": "MetLife Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=40.8135&longitude=-74.0745&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 42,
+  "wind_mph": 13,
+  "gust_mph": 19,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_LA_TB": {
   "game_id": "2026_17_LA_TB",
   "stadium": "Raymond James Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=27.9759&longitude=-82.5033&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 69,
+  "wind_mph": 8,
+  "gust_mph": 10,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_PIT_TEN": {
   "game_id": "2026_17_PIT_TEN",
   "stadium": "Nissan Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=36.1665&longitude=-86.7713&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 53,
+  "wind_mph": 8,
+  "gust_mph": 22,
+  "precip_in": 0.02,
+  "precip_chance": 12
  },
  "2026_17_LV_ARI": {
   "game_id": "2026_17_LV_ARI",
@@ -1315,21 +1351,33 @@
   "stadium": "Soldier Field",
   "kickoff_et": "2027-01-03T16:25:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=41.8623&longitude=-87.6167&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 42,
+  "wind_mph": 12,
+  "gust_mph": 32,
+  "precip_in": 0.0,
+  "precip_chance": 1
  },
  "2026_17_PHI_SF": {
   "game_id": "2026_17_PHI_SF",
   "stadium": "Levi's Stadium",
   "kickoff_et": "2027-01-03T16:25:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=37.403&longitude=-121.97&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 51,
+  "wind_mph": 12,
+  "gust_mph": 21,
+  "precip_in": 0.07,
+  "precip_chance": 64
  },
  "2026_17_HOU_GB": {
   "game_id": "2026_17_HOU_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2027-01-04T20:15:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=44.5013&longitude=-88.0622&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-04&end_date=2027-01-05"
+  "temp_f": 44,
+  "wind_mph": 19,
+  "gust_mph": 38,
+  "precip_in": 0.0,
+  "precip_chance": 36
  },
  "2026_18_SF_ARI": {
   "game_id": "2026_18_SF_ARI",
@@ -1342,42 +1390,66 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=39.278&longitude=-76.6227&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 47,
+  "wind_mph": 8,
+  "gust_mph": 17,
+  "precip_in": 0.0,
+  "precip_chance": 18
  },
  "2026_18_NYJ_BUF": {
   "game_id": "2026_18_NYJ_BUF",
   "stadium": "Highmark Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=42.7738&longitude=-78.787&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 33,
+  "wind_mph": 13,
+  "gust_mph": 27,
+  "precip_in": 0.08,
+  "precip_chance": 18
  },
  "2026_18_ATL_CAR": {
   "game_id": "2026_18_ATL_CAR",
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=35.2258&longitude=-80.8528&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 63,
+  "wind_mph": 11,
+  "gust_mph": 21,
+  "precip_in": 0.02,
+  "precip_chance": 38
  },
  "2026_18_CLE_CIN": {
   "game_id": "2026_18_CLE_CIN",
   "stadium": "Paycor Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=39.0955&longitude=-84.5161&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 47,
+  "wind_mph": 6,
+  "gust_mph": 14,
+  "precip_in": 0.0,
+  "precip_chance": 23
  },
  "2026_18_LAC_DEN": {
   "game_id": "2026_18_LAC_DEN",
   "stadium": "Empower Field at Mile High",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=39.7439&longitude=-105.0201&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 38,
+  "wind_mph": 3,
+  "gust_mph": 4,
+  "precip_in": 0.01,
+  "precip_chance": 3
  },
  "2026_18_DET_GB": {
   "game_id": "2026_18_DET_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=44.5013&longitude=-88.0622&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 34,
+  "wind_mph": 13,
+  "gust_mph": 17,
+  "precip_in": 0.0,
+  "precip_chance": 10
  },
  "2026_18_TEN_HOU": {
   "game_id": "2026_18_TEN_HOU",
@@ -1396,7 +1468,11 @@
   "stadium": "GEHA Field at Arrowhead Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=39.0489&longitude=-94.4839&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 35,
+  "wind_mph": 10,
+  "gust_mph": 20,
+  "precip_in": 0.02,
+  "precip_chance": 10
  },
  "2026_18_SEA_LA": {
   "game_id": "2026_18_SEA_LA",
@@ -1415,7 +1491,11 @@
   "stadium": "Gillette Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=42.0909&longitude=-71.2643&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 38,
+  "wind_mph": 14,
+  "gust_mph": 30,
+  "precip_in": 0.0,
+  "precip_chance": 10
  },
  "2026_18_TB_NO": {
   "game_id": "2026_18_TB_NO",
@@ -1428,13 +1508,21 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=40.8135&longitude=-74.0745&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 42,
+  "wind_mph": 11,
+  "gust_mph": 23,
+  "precip_in": 0.0,
+  "precip_chance": 14
  },
  "2026_18_DAL_WAS": {
   "game_id": "2026_18_DAL_WAS",
   "stadium": "Northwest Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=38.9076&longitude=-76.8645&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-10&end_date=2027-01-10"
+  "temp_f": 47,
+  "wind_mph": 8,
+  "gust_mph": 17,
+  "precip_in": 0.0,
+  "precip_chance": 21
  }
 }

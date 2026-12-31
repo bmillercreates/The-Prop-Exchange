@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_KC_LAC",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-30T18:20-05:00",
+ "updated_at": "2026-12-31T16:11-05:00",
  "kickoff": "2027-01-02T20:00",
  "weekday": "Saturday",
  "away": "KC",
@@ -17,17 +17,17 @@
  },
  "teams": {
   "KC": {
-   "implied_pts": 25.5,
+   "implied_pts": 26.0,
    "margin": 7.5,
-   "plays": 62.3,
-   "pass_att": 30.3,
+   "plays": 62.7,
+   "pass_att": 30.5,
    "notes": []
   },
   "LAC": {
-   "implied_pts": 18.0,
+   "implied_pts": 18.5,
    "margin": -7.5,
-   "plays": 59.6,
-   "pass_att": 36.3,
+   "plays": 60.0,
+   "pass_att": 36.6,
    "notes": []
   }
  },
@@ -36,24 +36,24 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Cyrus Allen",
+   "player": "Rashee Rice",
    "team": "KC",
    "position": "WR",
-   "rush_yds": 2.4,
-   "targets": 2.3,
-   "receptions": 1.3,
-   "rec_yds": 18.8,
-   "carries": 0.3,
-   "tds": 0.2
+   "rush_yds": 0.0,
+   "targets": 6.2,
+   "receptions": 4.4,
+   "rec_yds": 51.3,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Josh Downs",
    "team": "KC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 3.7,
-   "receptions": 2.3,
-   "rec_yds": 31.2,
+   "targets": 4.2,
+   "receptions": 2.6,
+   "rec_yds": 34.7,
    "carries": 0.0,
    "tds": 0.2
   },
@@ -61,11 +61,11 @@
    "player": "Kenneth Walker III",
    "team": "KC",
    "position": "RB",
-   "rush_yds": 96.5,
-   "targets": 3.5,
-   "receptions": 2.5,
-   "rec_yds": 17.6,
-   "carries": 19.0,
+   "rush_yds": 98.3,
+   "targets": 3.8,
+   "receptions": 2.8,
+   "rec_yds": 19.6,
+   "carries": 19.3,
    "tds": 1.1
   },
   {
@@ -73,31 +73,42 @@
    "team": "KC",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.7,
-   "rec_yds": 19.3,
+   "targets": 2.5,
+   "receptions": 1.8,
+   "rec_yds": 21.5,
    "carries": 0.0,
    "tds": 0.0
   },
   {
-   "player": "Xavier Worthy",
+   "player": "Cyrus Allen",
    "team": "KC",
    "position": "WR",
-   "rush_yds": 2.2,
-   "targets": 2.9,
-   "receptions": 1.7,
-   "rec_yds": 19.0,
+   "rush_yds": 2.4,
+   "targets": 2.5,
+   "receptions": 1.4,
+   "rec_yds": 20.9,
    "carries": 0.3,
-   "tds": 0.1
+   "tds": 0.2
+  },
+  {
+   "player": "Emmett Johnson",
+   "team": "KC",
+   "position": "RB",
+   "rush_yds": 25.3,
+   "targets": 2.1,
+   "receptions": 1.7,
+   "rec_yds": 17.4,
+   "carries": 5.4,
+   "tds": 0.2
   },
   {
    "player": "Patrick Mahomes",
    "team": "KC",
    "position": "QB",
-   "rush_yds": 10.9,
-   "pass_yds": 231.4,
-   "pass_att": 30.3,
-   "carries": 3.4,
+   "rush_yds": 11.1,
+   "pass_yds": 232.9,
+   "pass_att": 30.5,
+   "carries": 3.5,
    "tds": 0.0
   },
   {
@@ -105,65 +116,11 @@
    "team": "KC",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 7.5,
-   "receptions": 5.0,
-   "rec_yds": 71.3,
+   "targets": 8.3,
+   "receptions": 5.5,
+   "rec_yds": 79.2,
    "carries": 0.0,
    "tds": 0.4
-  },
-  {
-   "player": "Emmett Johnson",
-   "team": "KC",
-   "position": "RB",
-   "rush_yds": 24.8,
-   "targets": 1.9,
-   "receptions": 1.5,
-   "rec_yds": 15.6,
-   "carries": 5.3,
-   "tds": 0.2
-  },
-  {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.6,
-   "receptions": 3.9,
-   "rec_yds": 46.2,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Omarion Hampton",
-   "team": "LAC",
-   "position": "RB",
-   "rush_yds": 42.6,
-   "targets": 2.2,
-   "receptions": 1.8,
-   "rec_yds": 12.1,
-   "carries": 12.4,
-   "tds": 0.6
-  },
-  {
-   "player": "David Njoku",
-   "team": "LAC",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.3,
-   "receptions": 3.8,
-   "rec_yds": 41.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "position": "QB",
-   "rush_yds": 18.3,
-   "pass_yds": 232.2,
-   "pass_att": 36.3,
-   "carries": 3.6,
-   "tds": 0.1
   },
   {
    "player": "Charlie Kolar",
@@ -172,9 +129,20 @@
    "rush_yds": 0.0,
    "targets": 3.6,
    "receptions": 2.7,
-   "rec_yds": 28.8,
+   "rec_yds": 29.0,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Omarion Hampton",
+   "team": "LAC",
+   "position": "RB",
+   "rush_yds": 42.9,
+   "targets": 2.3,
+   "receptions": 1.8,
+   "rec_yds": 12.2,
+   "carries": 12.4,
+   "tds": 0.6
   },
   {
    "player": "Oronde Gadsden II",
@@ -183,7 +151,7 @@
    "rush_yds": 0.0,
    "targets": 2.4,
    "receptions": 1.7,
-   "rec_yds": 18.6,
+   "rec_yds": 18.7,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -194,7 +162,7 @@
    "rush_yds": 0.6,
    "targets": 7.1,
    "receptions": 3.8,
-   "rec_yds": 48.3,
+   "rec_yds": 48.6,
    "carries": 0.1,
    "tds": 0.2
   },
@@ -205,18 +173,39 @@
    "rush_yds": 0.3,
    "targets": 1.9,
    "receptions": 1.1,
-   "rec_yds": 11.6,
+   "rec_yds": 11.7,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "position": "QB",
+   "rush_yds": 18.4,
+   "pass_yds": 233.7,
+   "pass_att": 36.6,
+   "carries": 3.7,
+   "tds": 0.1
+  },
+  {
+   "player": "David Njoku",
+   "team": "LAC",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.3,
+   "receptions": 3.8,
+   "rec_yds": 41.8,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Ladd McConkey",
    "team": "LAC",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 7.9,
+   "targets": 8.0,
    "receptions": 4.9,
-   "rec_yds": 58.6,
+   "rec_yds": 58.9,
    "carries": 0.0,
    "tds": 0.2
   }

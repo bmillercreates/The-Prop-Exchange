@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_PHI_SF",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-30T18:20-05:00",
+ "updated_at": "2026-12-31T16:11-05:00",
  "kickoff": "2027-01-03T16:25",
  "weekday": "Sunday",
  "away": "PHI",
@@ -14,22 +14,30 @@
   "stadium": "Levi's Stadium",
   "kickoff_et": "2027-01-03T16:25:00-05:00",
   "covered": false,
-  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=37.403&longitude=-121.97&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cprecipitation%2Cprecipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2027-01-03&end_date=2027-01-03"
+  "temp_f": 51,
+  "wind_mph": 12,
+  "gust_mph": 21,
+  "precip_in": 0.07,
+  "precip_chance": 64
  },
  "teams": {
   "PHI": {
    "implied_pts": 12.5,
    "margin": -16.5,
    "plays": 57.2,
-   "pass_att": 36.7,
-   "notes": []
+   "pass_att": 36.8,
+   "notes": [
+    "rain/snow expected"
+   ]
   },
   "SF": {
    "implied_pts": 29.0,
    "margin": 16.5,
    "plays": 60.8,
    "pass_att": 25.5,
-   "notes": []
+   "notes": [
+    "rain/snow expected"
+   ]
   }
  },
  "blue_chips": [],
@@ -37,123 +45,13 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Tank Bigsby",
-   "team": "PHI",
-   "position": "RB",
-   "rush_yds": 13.2,
-   "targets": 0.9,
-   "receptions": 0.8,
-   "rec_yds": 4.3,
-   "carries": 3.9,
-   "tds": 0.3
-  },
-  {
-   "player": "Makai Lemon",
-   "team": "PHI",
-   "position": "WR",
-   "rush_yds": 0.1,
-   "targets": 5.4,
-   "receptions": 3.8,
-   "rec_yds": 36.9,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Zach Ertz",
-   "team": "PHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 2.1,
-   "rec_yds": 19.2,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "DeVonta Smith",
-   "team": "PHI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 8.4,
-   "receptions": 5.1,
-   "rec_yds": 68.0,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Eli Stowers",
-   "team": "PHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.6,
-   "receptions": 1.9,
-   "rec_yds": 19.7,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.0,
-   "receptions": 2.5,
-   "rec_yds": 26.3,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
    "player": "Tanner McKee",
    "team": "PHI",
    "position": "QB",
    "rush_yds": 2.2,
-   "pass_yds": 229.5,
-   "pass_att": 36.7,
+   "pass_yds": 222.7,
+   "pass_att": 36.8,
    "carries": 0.6,
-   "tds": 0.0
-  },
-  {
-   "player": "AJ Dillon",
-   "team": "PHI",
-   "position": "RB",
-   "rush_yds": 13.2,
-   "targets": 2.6,
-   "receptions": 2.1,
-   "rec_yds": 15.0,
-   "carries": 4.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Elijah Moore",
-   "team": "PHI",
-   "position": "WR",
-   "rush_yds": 3.0,
-   "targets": 1.4,
-   "receptions": 0.9,
-   "rec_yds": 11.3,
-   "carries": 0.5,
-   "tds": 0.0
-  },
-  {
-   "player": "Will Shipley",
-   "team": "PHI",
-   "position": "RB",
-   "rush_yds": 12.3,
-   "targets": 0.9,
-   "receptions": 0.7,
-   "rec_yds": 4.6,
-   "carries": 3.8,
-   "tds": 0.1
-  },
-  {
-   "player": "Johnny Mundt",
-   "team": "PHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 1.2,
-   "rec_yds": 10.7,
-   "carries": 0.0,
    "tds": 0.0
   },
   {
@@ -163,9 +61,151 @@
    "rush_yds": 0.0,
    "targets": 3.3,
    "receptions": 1.8,
-   "rec_yds": 23.2,
+   "rec_yds": 22.5,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Tank Bigsby",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 13.1,
+   "targets": 0.9,
+   "receptions": 0.8,
+   "rec_yds": 4.2,
+   "carries": 3.9,
+   "tds": 0.3
+  },
+  {
+   "player": "Elijah Moore",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 3.0,
+   "targets": 1.4,
+   "receptions": 0.9,
+   "rec_yds": 10.9,
+   "carries": 0.5,
+   "tds": 0.0
+  },
+  {
+   "player": "Johnny Mundt",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.5,
+   "receptions": 1.2,
+   "rec_yds": 10.4,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Will Shipley",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 12.3,
+   "targets": 0.9,
+   "receptions": 0.7,
+   "rec_yds": 4.5,
+   "carries": 3.8,
+   "tds": 0.1
+  },
+  {
+   "player": "AJ Dillon",
+   "team": "PHI",
+   "position": "RB",
+   "rush_yds": 13.2,
+   "targets": 2.6,
+   "receptions": 2.1,
+   "rec_yds": 14.5,
+   "carries": 4.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.1,
+   "receptions": 2.5,
+   "rec_yds": 25.6,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Zach Ertz",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 2.1,
+   "rec_yds": 18.6,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Eli Stowers",
+   "team": "PHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.6,
+   "receptions": 1.9,
+   "rec_yds": 19.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.1,
+   "targets": 5.4,
+   "receptions": 3.8,
+   "rec_yds": 35.8,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 8.4,
+   "receptions": 5.0,
+   "rec_yds": 65.9,
+   "carries": 0.0,
+   "tds": 0.3
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "position": "QB",
+   "rush_yds": 18.2,
+   "pass_yds": 211.1,
+   "pass_att": 25.5,
+   "carries": 3.5,
+   "tds": 0.1
+  },
+  {
+   "player": "Demarcus Robinson",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.4,
+   "receptions": 1.0,
+   "rec_yds": 13.7,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 12.4,
+   "targets": 4.2,
+   "receptions": 3.2,
+   "rec_yds": 42.4,
+   "carries": 1.7,
+   "tds": 0.2
   },
   {
    "player": "Kaelon Black",
@@ -179,6 +219,50 @@
    "tds": 0.6
   },
   {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "position": "RB",
+   "rush_yds": 72.8,
+   "targets": 4.3,
+   "receptions": 3.1,
+   "rec_yds": 25.3,
+   "carries": 14.9,
+   "tds": 0.8
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.7,
+   "receptions": 2.1,
+   "rec_yds": 26.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 4.1,
+   "receptions": 2.5,
+   "rec_yds": 28.0,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Mike Evans",
+   "team": "SF",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 4.6,
+   "receptions": 3.1,
+   "rec_yds": 49.6,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Jordan James",
    "team": "SF",
    "position": "RB",
@@ -188,93 +272,6 @@
    "rec_yds": 0.0,
    "carries": 2.4,
    "tds": 0.0
-  },
-  {
-   "player": "Mike Evans",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 4.6,
-   "receptions": 3.1,
-   "rec_yds": 51.2,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Jordan Watkins",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 2.9,
-   "targets": 0.8,
-   "receptions": 0.6,
-   "rec_yds": 10.2,
-   "carries": 0.5,
-   "tds": 0.1
-  },
-  {
-   "player": "Demarcus Robinson",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.4,
-   "receptions": 1.0,
-   "rec_yds": 14.1,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "position": "RB",
-   "rush_yds": 72.8,
-   "targets": 4.3,
-   "receptions": 3.1,
-   "rec_yds": 26.1,
-   "carries": 14.9,
-   "tds": 0.8
-  },
-  {
-   "player": "Deebo Samuel Sr.",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 12.4,
-   "targets": 4.2,
-   "receptions": 3.2,
-   "rec_yds": 43.7,
-   "carries": 1.7,
-   "tds": 0.2
-  },
-  {
-   "player": "George Kittle",
-   "team": "SF",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.1,
-   "receptions": 2.5,
-   "rec_yds": 28.9,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Keenan Allen",
-   "team": "SF",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 2.1,
-   "rec_yds": 27.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Brock Purdy",
-   "team": "SF",
-   "position": "QB",
-   "rush_yds": 18.2,
-   "pass_yds": 217.7,
-   "pass_att": 25.5,
-   "carries": 3.5,
-   "tds": 0.1
   }
  ]
 }

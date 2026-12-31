@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_LV_ARI",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-30T18:20-05:00",
+ "updated_at": "2026-12-31T16:11-05:00",
  "kickoff": "2027-01-03T16:05",
  "weekday": "Sunday",
  "away": "LV",
@@ -20,7 +20,7 @@
    "implied_pts": 26.0,
    "margin": 5.5,
    "plays": 62.0,
-   "pass_att": 30.9,
+   "pass_att": 31.0,
    "notes": []
   },
   "ARI": {
@@ -36,15 +36,15 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Ashton Jeanty",
+   "player": "Jack Bech",
    "team": "LV",
-   "position": "RB",
-   "rush_yds": 55.3,
-   "targets": 6.0,
-   "receptions": 4.2,
-   "rec_yds": 44.2,
-   "carries": 13.3,
-   "tds": 0.9
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 3.7,
+   "receptions": 2.3,
+   "rec_yds": 30.0,
+   "carries": 0.0,
+   "tds": 0.2
   },
   {
    "player": "Jalen Nailor",
@@ -53,7 +53,7 @@
    "rush_yds": 0.0,
    "targets": 3.2,
    "receptions": 1.5,
-   "rec_yds": 17.4,
+   "rec_yds": 17.5,
    "carries": 0.0,
    "tds": 0.3
   },
@@ -61,44 +61,23 @@
    "player": "Mike Washington Jr.",
    "team": "LV",
    "position": "RB",
-   "rush_yds": 39.8,
+   "rush_yds": 39.5,
    "targets": 0.5,
    "receptions": 0.4,
    "rec_yds": 2.5,
-   "carries": 8.4,
+   "carries": 8.3,
    "tds": 0.4
   },
   {
-   "player": "Fernando Mendoza",
+   "player": "Ashton Jeanty",
    "team": "LV",
-   "position": "QB",
-   "rush_yds": 15.8,
-   "pass_yds": 226.4,
-   "pass_att": 30.9,
-   "carries": 3.9,
-   "tds": 0.1
-  },
-  {
-   "player": "Tre Tucker",
-   "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.5,
-   "targets": 4.2,
-   "receptions": 2.3,
-   "rec_yds": 37.1,
-   "carries": 0.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Ian Thomas",
-   "team": "LV",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.7,
-   "receptions": 2.2,
-   "rec_yds": 23.3,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 54.9,
+   "targets": 6.0,
+   "receptions": 4.3,
+   "rec_yds": 44.4,
+   "carries": 13.2,
+   "tds": 0.9
   },
   {
    "player": "Brock Bowers",
@@ -107,52 +86,41 @@
    "rush_yds": 0.6,
    "targets": 6.6,
    "receptions": 4.8,
-   "rec_yds": 64.2,
+   "rec_yds": 64.1,
    "carries": 0.3,
    "tds": 0.2
   },
   {
-   "player": "Jack Bech",
+   "player": "Fernando Mendoza",
    "team": "LV",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.7,
-   "receptions": 2.3,
-   "rec_yds": 29.8,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Reggie Virgil",
-   "team": "ARI",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 5.7,
-   "receptions": 2.8,
-   "rec_yds": 53.1,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Carson Beck",
-   "team": "ARI",
    "position": "QB",
-   "rush_yds": 7.3,
-   "pass_yds": 237.1,
-   "pass_att": 33.6,
-   "carries": 1.6,
+   "rush_yds": 15.7,
+   "pass_yds": 227.5,
+   "pass_att": 31.0,
+   "carries": 3.9,
    "tds": 0.1
   },
   {
-   "player": "Tyler Allgeier",
-   "team": "ARI",
-   "position": "RB",
-   "rush_yds": 39.3,
-   "targets": 1.8,
-   "receptions": 1.4,
-   "rec_yds": 9.7,
-   "carries": 8.1,
-   "tds": 0.5
+   "player": "Ian Thomas",
+   "team": "LV",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.7,
+   "receptions": 2.2,
+   "rec_yds": 23.4,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Tre Tucker",
+   "team": "LV",
+   "position": "WR",
+   "rush_yds": 0.5,
+   "targets": 4.3,
+   "receptions": 2.3,
+   "rec_yds": 37.2,
+   "carries": 0.1,
+   "tds": 0.3
   },
   {
    "player": "Trey McBride",
@@ -161,20 +129,9 @@
    "rush_yds": 0.1,
    "targets": 8.9,
    "receptions": 6.6,
-   "rec_yds": 57.2,
+   "rec_yds": 57.1,
    "carries": 0.0,
    "tds": 0.4
-  },
-  {
-   "player": "Bam Knight",
-   "team": "ARI",
-   "position": "RB",
-   "rush_yds": 13.3,
-   "targets": 0.6,
-   "receptions": 0.4,
-   "rec_yds": 3.3,
-   "carries": 2.4,
-   "tds": 0.1
   },
   {
    "player": "Harrison Wallace III",
@@ -188,15 +145,15 @@
    "tds": 0.1
   },
   {
-   "player": "Simi Fehoko",
+   "player": "Reggie Virgil",
    "team": "ARI",
    "position": "WR",
-   "rush_yds": 0.6,
-   "targets": 3.0,
-   "receptions": 1.7,
-   "rec_yds": 22.8,
-   "carries": 0.1,
-   "tds": 0.0
+   "rush_yds": 0.0,
+   "targets": 5.7,
+   "receptions": 2.8,
+   "rec_yds": 53.0,
+   "carries": 0.0,
+   "tds": 0.3
   },
   {
    "player": "Elijah Higgins",
@@ -210,6 +167,16 @@
    "tds": 0.1
   },
   {
+   "player": "Carson Beck",
+   "team": "ARI",
+   "position": "QB",
+   "rush_yds": 7.3,
+   "pass_yds": 237.0,
+   "pass_att": 33.6,
+   "carries": 1.6,
+   "tds": 0.1
+  },
+  {
    "player": "Jeremiyah Love",
    "team": "ARI",
    "position": "RB",
@@ -219,6 +186,39 @@
    "rec_yds": 12.4,
    "carries": 7.9,
    "tds": 0.3
+  },
+  {
+   "player": "Tyler Allgeier",
+   "team": "ARI",
+   "position": "RB",
+   "rush_yds": 39.3,
+   "targets": 1.8,
+   "receptions": 1.4,
+   "rec_yds": 9.7,
+   "carries": 8.1,
+   "tds": 0.5
+  },
+  {
+   "player": "Simi Fehoko",
+   "team": "ARI",
+   "position": "WR",
+   "rush_yds": 0.6,
+   "targets": 3.0,
+   "receptions": 1.7,
+   "rec_yds": 22.8,
+   "carries": 0.1,
+   "tds": 0.0
+  },
+  {
+   "player": "Bam Knight",
+   "team": "ARI",
+   "position": "RB",
+   "rush_yds": 13.3,
+   "targets": 0.6,
+   "receptions": 0.4,
+   "rec_yds": 3.3,
+   "carries": 2.4,
+   "tds": 0.1
   }
  ]
 }
