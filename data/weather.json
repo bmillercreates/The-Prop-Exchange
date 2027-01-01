@@ -1247,7 +1247,7 @@
   "covered": false,
   "temp_f": 48,
   "wind_mph": 5,
-  "gust_mph": 7,
+  "gust_mph": 9,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1256,9 +1256,9 @@
   "stadium": "Huntington Bank Field",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 43,
+  "temp_f": 42,
   "wind_mph": 6,
-  "gust_mph": 9,
+  "gust_mph": 10,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1273,7 +1273,7 @@
   "stadium": "EverBank Stadium",
   "kickoff_et": "2027-01-02T16:30:00-05:00",
   "covered": false,
-  "temp_f": 64,
+  "temp_f": 58,
   "wind_mph": 6,
   "gust_mph": 8,
   "precip_in": 0.0,
@@ -1290,20 +1290,20 @@
   "stadium": "Hard Rock Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 73,
-  "wind_mph": 12,
-  "gust_mph": 11,
+  "temp_f": 74,
+  "wind_mph": 11,
+  "gust_mph": 10,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "2026_17_DEN_NE": {
   "game_id": "2026_17_DEN_NE",
   "stadium": "Gillette Stadium",
   "kickoff_et": "2027-01-03T20:20:00-05:00",
   "covered": false,
-  "temp_f": 29,
+  "temp_f": 30,
   "wind_mph": 8,
-  "gust_mph": 26,
+  "gust_mph": 25,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1312,9 +1312,9 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 13,
-  "gust_mph": 19,
+  "temp_f": 40,
+  "wind_mph": 12,
+  "gust_mph": 20,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -1334,11 +1334,11 @@
   "stadium": "Nissan Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 53,
+  "temp_f": 57,
   "wind_mph": 8,
-  "gust_mph": 22,
-  "precip_in": 0.02,
-  "precip_chance": 12
+  "gust_mph": 15,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "2026_17_LV_ARI": {
   "game_id": "2026_17_LV_ARI",
@@ -1352,32 +1352,32 @@
   "kickoff_et": "2027-01-03T16:25:00-05:00",
   "covered": false,
   "temp_f": 42,
-  "wind_mph": 12,
-  "gust_mph": 32,
+  "wind_mph": 13,
+  "gust_mph": 33,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "2026_17_PHI_SF": {
   "game_id": "2026_17_PHI_SF",
   "stadium": "Levi's Stadium",
   "kickoff_et": "2027-01-03T16:25:00-05:00",
   "covered": false,
-  "temp_f": 51,
-  "wind_mph": 12,
-  "gust_mph": 21,
-  "precip_in": 0.07,
-  "precip_chance": 64
+  "temp_f": 52,
+  "wind_mph": 8,
+  "gust_mph": 14,
+  "precip_in": 0.04,
+  "precip_chance": 63
  },
  "2026_17_HOU_GB": {
   "game_id": "2026_17_HOU_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2027-01-04T20:15:00-05:00",
   "covered": false,
-  "temp_f": 44,
-  "wind_mph": 19,
-  "gust_mph": 38,
+  "temp_f": 43,
+  "wind_mph": 16,
+  "gust_mph": 33,
   "precip_in": 0.0,
-  "precip_chance": 36
+  "precip_chance": 7
  },
  "2026_18_SF_ARI": {
   "game_id": "2026_18_SF_ARI",
@@ -1390,21 +1390,21 @@
   "stadium": "M&T Bank Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 47,
-  "wind_mph": 8,
-  "gust_mph": 17,
-  "precip_in": 0.0,
-  "precip_chance": 18
+  "temp_f": 55,
+  "wind_mph": 10,
+  "gust_mph": 24,
+  "precip_in": 0.04,
+  "precip_chance": 27
  },
  "2026_18_NYJ_BUF": {
   "game_id": "2026_18_NYJ_BUF",
   "stadium": "Highmark Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 33,
-  "wind_mph": 13,
-  "gust_mph": 27,
-  "precip_in": 0.08,
+  "temp_f": 36,
+  "wind_mph": 17,
+  "gust_mph": 31,
+  "precip_in": 0.0,
   "precip_chance": 18
  },
  "2026_18_ATL_CAR": {
@@ -1412,44 +1412,44 @@
   "stadium": "Bank of America Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 63,
+  "temp_f": 60,
   "wind_mph": 11,
-  "gust_mph": 21,
+  "gust_mph": 26,
   "precip_in": 0.02,
-  "precip_chance": 38
+  "precip_chance": 56
  },
  "2026_18_CLE_CIN": {
   "game_id": "2026_18_CLE_CIN",
   "stadium": "Paycor Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 47,
-  "wind_mph": 6,
-  "gust_mph": 14,
+  "temp_f": 63,
+  "wind_mph": 9,
+  "gust_mph": 20,
   "precip_in": 0.0,
-  "precip_chance": 23
+  "precip_chance": 37
  },
  "2026_18_LAC_DEN": {
   "game_id": "2026_18_LAC_DEN",
   "stadium": "Empower Field at Mile High",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 38,
-  "wind_mph": 3,
-  "gust_mph": 4,
-  "precip_in": 0.01,
-  "precip_chance": 3
+  "temp_f": 46,
+  "wind_mph": 7,
+  "gust_mph": 9,
+  "precip_in": 0.0,
+  "precip_chance": 5
  },
  "2026_18_DET_GB": {
   "game_id": "2026_18_DET_GB",
   "stadium": "Lambeau Field",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 34,
-  "wind_mph": 13,
-  "gust_mph": 17,
-  "precip_in": 0.0,
-  "precip_chance": 10
+  "temp_f": 31,
+  "wind_mph": 22,
+  "gust_mph": 35,
+  "precip_in": 0.14,
+  "precip_chance": 27
  },
  "2026_18_TEN_HOU": {
   "game_id": "2026_18_TEN_HOU",
@@ -1468,11 +1468,11 @@
   "stadium": "GEHA Field at Arrowhead Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 35,
-  "wind_mph": 10,
-  "gust_mph": 20,
-  "precip_in": 0.02,
-  "precip_chance": 10
+  "temp_f": 41,
+  "wind_mph": 15,
+  "gust_mph": 21,
+  "precip_in": 0.0,
+  "precip_chance": 9
  },
  "2026_18_SEA_LA": {
   "game_id": "2026_18_SEA_LA",
@@ -1491,11 +1491,11 @@
   "stadium": "Gillette Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 38,
-  "wind_mph": 14,
-  "gust_mph": 30,
-  "precip_in": 0.0,
-  "precip_chance": 10
+  "temp_f": 42,
+  "wind_mph": 10,
+  "gust_mph": 20,
+  "precip_in": 0.02,
+  "precip_chance": 17
  },
  "2026_18_TB_NO": {
   "game_id": "2026_18_TB_NO",
@@ -1508,21 +1508,21 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 11,
-  "gust_mph": 23,
-  "precip_in": 0.0,
-  "precip_chance": 14
+  "temp_f": 47,
+  "wind_mph": 15,
+  "gust_mph": 29,
+  "precip_in": 0.09,
+  "precip_chance": 17
  },
  "2026_18_DAL_WAS": {
   "game_id": "2026_18_DAL_WAS",
   "stadium": "Northwest Stadium",
   "kickoff_et": "2027-01-10T13:00:00-05:00",
   "covered": false,
-  "temp_f": 47,
+  "temp_f": 57,
   "wind_mph": 8,
-  "gust_mph": 17,
-  "precip_in": 0.0,
-  "precip_chance": 21
+  "gust_mph": 26,
+  "precip_in": 0.01,
+  "precip_chance": 29
  }
 }

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_MIN_NYJ",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-31T16:11-05:00",
+ "updated_at": "2027-01-01T16:34-05:00",
  "kickoff": "2027-01-03T13:00",
  "weekday": "Sunday",
  "away": "MIN",
@@ -14,9 +14,9 @@
   "stadium": "MetLife Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 42,
-  "wind_mph": 13,
-  "gust_mph": 19,
+  "temp_f": 40,
+  "wind_mph": 12,
+  "gust_mph": 20,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -41,22 +41,11 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Aaron Jones",
-   "team": "MIN",
-   "position": "RB",
-   "rush_yds": 45.5,
-   "targets": 2.6,
-   "receptions": 2.0,
-   "rec_yds": 14.1,
-   "carries": 10.0,
-   "tds": 0.4
-  },
-  {
    "player": "Kirk Cousins",
    "team": "MIN",
    "position": "QB",
    "rush_yds": 5.4,
-   "pass_yds": 196.8,
+   "pass_yds": 196.4,
    "pass_att": 31.1,
    "carries": 2.0,
    "tds": 0.1
@@ -73,37 +62,15 @@
    "tds": 0.0
   },
   {
-   "player": "Justin Jefferson",
+   "player": "Aaron Jones",
    "team": "MIN",
-   "position": "WR",
-   "rush_yds": 0.3,
-   "targets": 9.6,
-   "receptions": 5.8,
-   "rec_yds": 61.7,
-   "carries": 0.1,
+   "position": "RB",
+   "rush_yds": 45.5,
+   "targets": 2.6,
+   "receptions": 2.0,
+   "rec_yds": 14.1,
+   "carries": 10.0,
    "tds": 0.4
-  },
-  {
-   "player": "T.J. Hockenson",
-   "team": "MIN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 5.8,
-   "receptions": 4.4,
-   "rec_yds": 47.8,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "position": "WR",
-   "rush_yds": 3.8,
-   "targets": 5.0,
-   "receptions": 2.9,
-   "rec_yds": 32.8,
-   "carries": 0.7,
-   "tds": 0.1
   },
   {
    "player": "Jordan Mason",
@@ -117,6 +84,50 @@
    "tds": 0.5
   },
   {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 0.3,
+   "targets": 9.6,
+   "receptions": 5.8,
+   "rec_yds": 61.6,
+   "carries": 0.1,
+   "tds": 0.4
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "position": "WR",
+   "rush_yds": 3.8,
+   "targets": 5.0,
+   "receptions": 2.9,
+   "rec_yds": 32.7,
+   "carries": 0.7,
+   "tds": 0.1
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.8,
+   "receptions": 4.4,
+   "rec_yds": 47.8,
+   "carries": 0.0,
+   "tds": 0.4
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 7.1,
+   "receptions": 4.4,
+   "rec_yds": 56.5,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
    "player": "Omar Cooper Jr.",
    "team": "NYJ",
    "position": "WR",
@@ -126,38 +137,6 @@
    "rec_yds": 28.3,
    "carries": 0.0,
    "tds": 0.1
-  },
-  {
-   "player": "Geno Smith",
-   "team": "NYJ",
-   "position": "QB",
-   "rush_yds": 3.7,
-   "pass_yds": 181.7,
-   "pass_att": 27.0,
-   "carries": 1.4,
-   "tds": 0.0
-  },
-  {
-   "player": "Mason Taylor",
-   "team": "NYJ",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.1,
-   "receptions": 2.2,
-   "rec_yds": 21.5,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Adonai Mitchell",
-   "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.9,
-   "receptions": 1.4,
-   "rec_yds": 20.8,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Braelon Allen",
@@ -171,26 +150,47 @@
    "tds": 0.5
   },
   {
+   "player": "Adonai Mitchell",
+   "team": "NYJ",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.9,
+   "receptions": 1.4,
+   "rec_yds": 20.7,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Mason Taylor",
+   "team": "NYJ",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 3.1,
+   "receptions": 2.2,
+   "rec_yds": 21.5,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
    "player": "Breece Hall",
    "team": "NYJ",
    "position": "RB",
    "rush_yds": 41.5,
    "targets": 3.0,
    "receptions": 2.1,
-   "rec_yds": 15.9,
+   "rec_yds": 15.8,
    "carries": 11.1,
    "tds": 0.4
   },
   {
-   "player": "Garrett Wilson",
+   "player": "Geno Smith",
    "team": "NYJ",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 7.1,
-   "receptions": 4.4,
-   "rec_yds": 56.6,
-   "carries": 0.0,
-   "tds": 0.2
+   "position": "QB",
+   "rush_yds": 3.7,
+   "pass_yds": 181.4,
+   "pass_att": 27.0,
+   "carries": 1.4,
+   "tds": 0.0
   },
   {
    "player": "Kenyon Sadiq",

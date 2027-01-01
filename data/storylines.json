@@ -1,24 +1,4 @@
 {
- "2026_17_BAL_CIN": [
-  {
-   "type": "Milestone",
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "text": "Derrick Henry needs 34 more rushing yards to reach 1,000 for the season (has 966)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "text": "Derrick Henry needs 1 more total TD to reach 15 for the season (has 14)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "text": "Tee Higgins needs 1 more total TD to reach 10 for the season (has 9)."
-  }
- ],
  "2026_17_NO_ATL": [
   {
    "type": "Revenge",
@@ -100,9 +80,9 @@
   },
   {
    "type": "Milestone",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "text": "CeeDee Lamb needs 66 more receiving yards to reach 1,500 for the season (has 1,434)."
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "text": "Malik Nabers needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_17_WAS_JAX": [
@@ -129,6 +109,12 @@
    "player": "J.K. Dobbins",
    "team": "JAX",
    "text": "J.K. Dobbins needs 1 more total TD to reach 5 for the season (has 4)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Jakobi Meyers",
+   "team": "JAX",
+   "text": "Jakobi Meyers needs 1 more total TD to reach 5 for the season (has 4)."
   }
  ],
  "2026_17_KC_LAC": [
@@ -232,15 +218,15 @@
   },
   {
    "type": "Milestone",
-   "player": "Kyren Williams",
-   "team": "LA",
-   "text": "Kyren Williams needs 1 more total TD to reach 10 for the season (has 9)."
-  },
-  {
-   "type": "Milestone",
    "player": "Blake Corum",
    "team": "LA",
    "text": "Blake Corum needs 1 more total TD to reach 10 for the season (has 9)."
+  },
+  {
+   "type": "Milestone",
+   "player": "Kyren Williams",
+   "team": "LA",
+   "text": "Kyren Williams needs 1 more total TD to reach 10 for the season (has 9)."
   }
  ],
  "2026_17_PIT_TEN": [
@@ -255,12 +241,6 @@
    "player": "Jaylen Warren",
    "team": "PIT",
    "text": "Jaylen Warren needs 60 more rushing yards to reach 1,000 for the season (has 940)."
-  },
-  {
-   "type": "Milestone",
-   "player": "Carnell Tate",
-   "team": "TEN",
-   "text": "Carnell Tate needs 68 more receiving yards to reach 1,000 for the season (has 932)."
   },
   {
    "type": "Milestone",

@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_DET_CHI",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-31T16:11-05:00",
+ "updated_at": "2027-01-01T16:34-05:00",
  "kickoff": "2027-01-03T16:25",
  "weekday": "Sunday",
  "away": "DET",
@@ -15,24 +15,24 @@
   "kickoff_et": "2027-01-03T16:25:00-05:00",
   "covered": false,
   "temp_f": 42,
-  "wind_mph": 12,
-  "gust_mph": 32,
+  "wind_mph": 13,
+  "gust_mph": 33,
   "precip_in": 0.0,
-  "precip_chance": 1
+  "precip_chance": 0
  },
  "teams": {
   "DET": {
-   "implied_pts": 21.8,
-   "margin": -6.0,
+   "implied_pts": 22.0,
+   "margin": -5.5,
    "plays": 63.1,
-   "pass_att": 32.7,
+   "pass_att": 32.5,
    "notes": []
   },
   "CHI": {
-   "implied_pts": 27.8,
-   "margin": 6.0,
-   "plays": 64.3,
-   "pass_att": 30.1,
+   "implied_pts": 27.5,
+   "margin": 5.5,
+   "plays": 64.2,
+   "pass_att": 30.3,
    "notes": []
   }
  },
@@ -41,15 +41,25 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Sione Vaki",
+   "player": "Jared Goff",
+   "team": "DET",
+   "position": "QB",
+   "rush_yds": 6.3,
+   "pass_yds": 272.3,
+   "pass_att": 32.5,
+   "carries": 2.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Isiah Pacheco",
    "team": "DET",
    "position": "RB",
-   "rush_yds": 13.0,
-   "targets": 1.8,
-   "receptions": 1.4,
-   "rec_yds": 10.6,
-   "carries": 3.2,
-   "tds": 0.1
+   "rush_yds": 21.7,
+   "targets": 0.5,
+   "receptions": 0.4,
+   "rec_yds": 3.1,
+   "carries": 5.8,
+   "tds": 0.2
   },
   {
    "player": "Sam LaPorta",
@@ -58,52 +68,31 @@
    "rush_yds": 0.0,
    "targets": 5.2,
    "receptions": 3.2,
-   "rec_yds": 31.1,
+   "rec_yds": 30.9,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Isiah Pacheco",
+   "player": "Sione Vaki",
    "team": "DET",
    "position": "RB",
-   "rush_yds": 21.5,
-   "targets": 0.5,
-   "receptions": 0.4,
-   "rec_yds": 3.2,
-   "carries": 5.7,
-   "tds": 0.2
-  },
-  {
-   "player": "Jared Goff",
-   "team": "DET",
-   "position": "QB",
-   "rush_yds": 6.2,
-   "pass_yds": 274.4,
-   "pass_att": 32.7,
-   "carries": 2.0,
-   "tds": 0.0
+   "rush_yds": 13.1,
+   "targets": 1.7,
+   "receptions": 1.4,
+   "rec_yds": 10.6,
+   "carries": 3.2,
+   "tds": 0.1
   },
   {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "position": "RB",
-   "rush_yds": 70.1,
+   "rush_yds": 70.7,
    "targets": 5.1,
    "receptions": 4.0,
-   "rec_yds": 37.3,
-   "carries": 15.3,
+   "rec_yds": 37.0,
+   "carries": 15.4,
    "tds": 1.2
-  },
-  {
-   "player": "Isaac TeSlaa",
-   "team": "DET",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.1,
-   "receptions": 1.1,
-   "rec_yds": 18.5,
-   "carries": 0.0,
-   "tds": 0.2
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -112,8 +101,19 @@
    "rush_yds": 0.3,
    "targets": 8.6,
    "receptions": 6.0,
-   "rec_yds": 83.1,
+   "rec_yds": 82.4,
    "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "Isaac TeSlaa",
+   "team": "DET",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.1,
+   "receptions": 1.1,
+   "rec_yds": 18.3,
+   "carries": 0.0,
    "tds": 0.2
   },
   {
@@ -121,76 +121,10 @@
    "team": "DET",
    "position": "WR",
    "rush_yds": 1.8,
-   "targets": 5.9,
+   "targets": 5.8,
    "receptions": 3.8,
-   "rec_yds": 67.8,
+   "rec_yds": 67.2,
    "carries": 0.4,
-   "tds": 0.3
-  },
-  {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 54.3,
-   "targets": 3.1,
-   "receptions": 2.7,
-   "rec_yds": 24.3,
-   "carries": 17.8,
-   "tds": 1.2
-  },
-  {
-   "player": "Sam Roush",
-   "team": "CHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.9,
-   "rec_yds": 20.9,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Zavion Thomas",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 1.2,
-   "targets": 1.4,
-   "receptions": 1.0,
-   "rec_yds": 12.1,
-   "carries": 0.2,
-   "tds": 0.1
-  },
-  {
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.9,
-   "receptions": 3.6,
-   "rec_yds": 38.6,
-   "carries": 0.0,
-   "tds": 0.3
-  },
-  {
-   "player": "Salvon Ahmed",
-   "team": "CHI",
-   "position": "RB",
-   "rush_yds": 21.4,
-   "targets": 0.5,
-   "receptions": 0.5,
-   "rec_yds": 3.8,
-   "carries": 5.4,
-   "tds": 0.1
-  },
-  {
-   "player": "Luther Burden III",
-   "team": "CHI",
-   "position": "WR",
-   "rush_yds": 3.0,
-   "targets": 6.0,
-   "receptions": 4.4,
-   "rec_yds": 54.3,
-   "carries": 0.6,
    "tds": 0.3
   },
   {
@@ -198,32 +132,87 @@
    "team": "CHI",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.4,
-   "receptions": 3.8,
-   "rec_yds": 57.0,
+   "targets": 5.9,
+   "receptions": 4.1,
+   "rec_yds": 62.1,
    "carries": 0.0,
    "tds": 0.5
   },
   {
-   "player": "Caleb Williams",
+   "player": "Zavion Thomas",
    "team": "CHI",
-   "position": "QB",
-   "rush_yds": 26.7,
-   "pass_yds": 251.5,
-   "pass_att": 30.1,
-   "carries": 5.5,
+   "position": "WR",
+   "rush_yds": 1.2,
+   "targets": 1.5,
+   "receptions": 1.1,
+   "rec_yds": 13.2,
+   "carries": 0.2,
    "tds": 0.1
+  },
+  {
+   "player": "Salvon Ahmed",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 21.2,
+   "targets": 0.6,
+   "receptions": 0.5,
+   "rec_yds": 4.1,
+   "carries": 5.3,
+   "tds": 0.1
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "position": "RB",
+   "rush_yds": 53.9,
+   "targets": 3.4,
+   "receptions": 2.9,
+   "rec_yds": 26.6,
+   "carries": 17.6,
+   "tds": 1.2
   },
   {
    "player": "Kalif Raymond",
    "team": "CHI",
    "position": "WR",
    "rush_yds": 0.9,
-   "targets": 4.7,
-   "receptions": 3.3,
-   "rec_yds": 32.5,
+   "targets": 5.1,
+   "receptions": 3.6,
+   "rec_yds": 35.4,
    "carries": 0.2,
    "tds": 0.1
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "position": "WR",
+   "rush_yds": 3.0,
+   "targets": 6.6,
+   "receptions": 4.8,
+   "rec_yds": 59.2,
+   "carries": 0.6,
+   "tds": 0.3
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "position": "QB",
+   "rush_yds": 26.5,
+   "pass_yds": 252.7,
+   "pass_att": 30.3,
+   "carries": 5.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 5.3,
+   "receptions": 3.9,
+   "rec_yds": 42.2,
+   "carries": 0.0,
+   "tds": 0.3
   }
  ]
 }

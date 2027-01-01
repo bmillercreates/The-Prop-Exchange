@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_LA_TB",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-31T16:11-05:00",
+ "updated_at": "2027-01-01T16:34-05:00",
  "kickoff": "2027-01-03T13:00",
  "weekday": "Sunday",
  "away": "LA",
@@ -43,15 +43,26 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Konata Mumpfield",
+   "player": "Max Klare",
+   "team": "LA",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 1.2,
+   "receptions": 0.9,
+   "rec_yds": 10.1,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Tutu Atwell",
    "team": "LA",
    "position": "WR",
-   "rush_yds": 0.5,
-   "targets": 5.2,
-   "receptions": 3.2,
-   "rec_yds": 42.2,
-   "carries": 0.1,
-   "tds": 0.3
+   "rush_yds": 0.0,
+   "targets": 1.9,
+   "receptions": 1.1,
+   "rec_yds": 15.5,
+   "carries": 0.0,
+   "tds": 0.0
   },
   {
    "player": "Kyren Williams",
@@ -65,24 +76,13 @@
    "tds": 0.4
   },
   {
-   "player": "Tutu Atwell",
+   "player": "CJ Daniels",
    "team": "LA",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 1.9,
-   "receptions": 1.1,
-   "rec_yds": 15.6,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Tyler Higbee",
-   "team": "LA",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 3.6,
-   "receptions": 2.5,
-   "rec_yds": 26.9,
+   "targets": 1.5,
+   "receptions": 0.8,
+   "rec_yds": 11.1,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -98,69 +98,47 @@
    "tds": 0.2
   },
   {
-   "player": "Blake Corum",
+   "player": "Konata Mumpfield",
    "team": "LA",
-   "position": "RB",
-   "rush_yds": 67.2,
-   "targets": 2.2,
-   "receptions": 1.6,
-   "rec_yds": 9.9,
-   "carries": 14.8,
-   "tds": 0.8
+   "position": "WR",
+   "rush_yds": 0.5,
+   "targets": 5.2,
+   "receptions": 3.2,
+   "rec_yds": 42.1,
+   "carries": 0.1,
+   "tds": 0.3
   },
   {
    "player": "Matthew Stafford",
    "team": "LA",
    "position": "QB",
    "rush_yds": 3.2,
-   "pass_yds": 185.7,
+   "pass_yds": 185.3,
    "pass_att": 27.7,
    "carries": 1.4,
    "tds": 0.0
   },
   {
-   "player": "Max Klare",
+   "player": "Tyler Higbee",
    "team": "LA",
    "position": "TE",
    "rush_yds": 0.0,
-   "targets": 1.2,
-   "receptions": 0.9,
-   "rec_yds": 10.1,
+   "targets": 3.6,
+   "receptions": 2.5,
+   "rec_yds": 26.8,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.1
   },
   {
-   "player": "CJ Daniels",
+   "player": "Blake Corum",
    "team": "LA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 0.8,
-   "rec_yds": 11.1,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 0.8,
-   "targets": 6.3,
-   "receptions": 3.8,
-   "rec_yds": 37.1,
-   "carries": 0.1,
-   "tds": 0.3
-  },
-  {
-   "player": "Josh Williams",
-   "team": "TB",
    "position": "RB",
-   "rush_yds": 6.2,
-   "targets": 2.0,
+   "rush_yds": 67.2,
+   "targets": 2.2,
    "receptions": 1.6,
-   "rec_yds": 15.6,
-   "carries": 1.9,
-   "tds": 0.1
+   "rec_yds": 9.8,
+   "carries": 14.8,
+   "tds": 0.8
   },
   {
    "player": "Jalen McMillan",
@@ -174,6 +152,16 @@
    "tds": 0.2
   },
   {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "position": "QB",
+   "rush_yds": 28.9,
+   "pass_yds": 191.5,
+   "pass_att": 31.6,
+   "carries": 5.1,
+   "tds": 0.1
+  },
+  {
    "player": "Ted Hurst III",
    "team": "TB",
    "position": "WR",
@@ -185,20 +173,32 @@
    "tds": 0.3
   },
   {
-   "player": "Baker Mayfield",
+   "player": "Tez Johnson",
    "team": "TB",
-   "position": "QB",
-   "rush_yds": 28.9,
-   "pass_yds": 191.8,
-   "pass_att": 31.6,
-   "carries": 5.1,
-   "tds": 0.1
+   "position": "WR",
+   "rush_yds": 5.5,
+   "targets": 2.0,
+   "receptions": 1.1,
+   "rec_yds": 15.4,
+   "carries": 0.9,
+   "tds": 0.0
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "position": "WR",
+   "rush_yds": 0.8,
+   "targets": 6.3,
+   "receptions": 3.8,
+   "rec_yds": 37.0,
+   "carries": 0.1,
+   "tds": 0.3
   },
   {
    "player": "Sean Tucker",
    "team": "TB",
    "position": "RB",
-   "rush_yds": 59.8,
+   "rush_yds": 59.7,
    "targets": 1.3,
    "receptions": 1.0,
    "rec_yds": 7.8,
@@ -206,15 +206,26 @@
    "tds": 0.6
   },
   {
-   "player": "Tez Johnson",
+   "player": "Chris Godwin Jr.",
    "team": "TB",
    "position": "WR",
-   "rush_yds": 5.5,
+   "rush_yds": 2.5,
+   "targets": 4.4,
+   "receptions": 2.9,
+   "rec_yds": 27.5,
+   "carries": 0.4,
+   "tds": 0.1
+  },
+  {
+   "player": "Josh Williams",
+   "team": "TB",
+   "position": "RB",
+   "rush_yds": 6.2,
    "targets": 2.0,
-   "receptions": 1.1,
-   "rec_yds": 15.5,
-   "carries": 0.9,
-   "tds": 0.0
+   "receptions": 1.6,
+   "rec_yds": 15.6,
+   "carries": 1.9,
+   "tds": 0.1
   },
   {
    "player": "Cade Otton",
@@ -225,17 +236,6 @@
    "receptions": 2.8,
    "rec_yds": 23.6,
    "carries": 0.0,
-   "tds": 0.1
-  },
-  {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "position": "WR",
-   "rush_yds": 2.5,
-   "targets": 4.4,
-   "receptions": 2.9,
-   "rec_yds": 27.6,
-   "carries": 0.4,
    "tds": 0.1
   }
  ]

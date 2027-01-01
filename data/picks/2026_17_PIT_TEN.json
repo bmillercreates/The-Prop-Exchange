@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_PIT_TEN",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-31T16:11-05:00",
+ "updated_at": "2027-01-01T16:34-05:00",
  "kickoff": "2027-01-03T13:00",
  "weekday": "Sunday",
  "away": "PIT",
@@ -14,11 +14,11 @@
   "stadium": "Nissan Stadium",
   "kickoff_et": "2027-01-03T13:00:00-05:00",
   "covered": false,
-  "temp_f": 53,
+  "temp_f": 57,
   "wind_mph": 8,
-  "gust_mph": 22,
-  "precip_in": 0.02,
-  "precip_chance": 12
+  "gust_mph": 15,
+  "precip_in": 0.0,
+  "precip_chance": 0
  },
  "teams": {
   "PIT": {
@@ -31,7 +31,7 @@
   "TEN": {
    "implied_pts": 18.0,
    "margin": -2.5,
-   "plays": 59.7,
+   "plays": 59.6,
    "pass_att": 33.0,
    "notes": []
   }
@@ -41,26 +41,25 @@
  "etfs": [],
  "projections": [
   {
-   "player": "Roman Wilson",
+   "player": "Michael Pittman",
    "team": "PIT",
    "position": "WR",
    "rush_yds": 0.0,
    "targets": 2.1,
-   "receptions": 1.3,
-   "rec_yds": 20.8,
-   "carries": 0.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Darnell Washington",
-   "team": "PIT",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.7,
-   "rec_yds": 18.7,
+   "receptions": 1.4,
+   "rec_yds": 18.1,
    "carries": 0.0,
    "tds": 0.1
+  },
+  {
+   "player": "Will Howard",
+   "team": "PIT",
+   "position": "QB",
+   "rush_yds": 5.2,
+   "pass_yds": 227.4,
+   "pass_att": 30.4,
+   "carries": 1.1,
+   "tds": 0.0
   },
   {
    "player": "DK Metcalf",
@@ -69,18 +68,40 @@
    "rush_yds": 0.2,
    "targets": 6.6,
    "receptions": 3.8,
-   "rec_yds": 54.5,
+   "rec_yds": 54.4,
    "carries": 0.0,
    "tds": 0.1
   },
   {
-   "player": "Michael Pittman",
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "position": "RB",
+   "rush_yds": 26.3,
+   "targets": 2.6,
+   "receptions": 2.0,
+   "rec_yds": 13.3,
+   "carries": 6.8,
+   "tds": 0.5
+  },
+  {
+   "player": "Roman Wilson",
    "team": "PIT",
    "position": "WR",
    "rush_yds": 0.0,
    "targets": 2.1,
-   "receptions": 1.4,
-   "rec_yds": 18.1,
+   "receptions": 1.3,
+   "rec_yds": 20.7,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Max Hurleman",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 1.5,
+   "receptions": 1.1,
+   "rec_yds": 15.5,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -96,49 +117,6 @@
    "tds": 0.4
   },
   {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "position": "RB",
-   "rush_yds": 26.3,
-   "targets": 2.6,
-   "receptions": 2.0,
-   "rec_yds": 13.4,
-   "carries": 6.8,
-   "tds": 0.5
-  },
-  {
-   "player": "Will Howard",
-   "team": "PIT",
-   "position": "QB",
-   "rush_yds": 5.2,
-   "pass_yds": 227.7,
-   "pass_att": 30.4,
-   "carries": 1.1,
-   "tds": 0.0
-  },
-  {
-   "player": "Germie Bernard",
-   "team": "PIT",
-   "position": "WR",
-   "rush_yds": 1.3,
-   "targets": 4.9,
-   "receptions": 3.5,
-   "rec_yds": 40.8,
-   "carries": 0.2,
-   "tds": 0.2
-  },
-  {
-   "player": "Max Hurleman",
-   "team": "PIT",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 1.5,
-   "receptions": 1.1,
-   "rec_yds": 15.6,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Jaylen Warren",
    "team": "PIT",
    "position": "RB",
@@ -150,13 +128,57 @@
    "tds": 0.3
   },
   {
-   "player": "Carnell Tate",
+   "player": "Darnell Washington",
+   "team": "PIT",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.3,
+   "receptions": 1.7,
+   "rec_yds": 18.7,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Germie Bernard",
+   "team": "PIT",
+   "position": "WR",
+   "rush_yds": 1.3,
+   "targets": 4.9,
+   "receptions": 3.5,
+   "rec_yds": 40.7,
+   "carries": 0.2,
+   "tds": 0.2
+  },
+  {
+   "player": "Calvin Ridley",
    "team": "TEN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 7.6,
-   "receptions": 5.3,
-   "rec_yds": 76.0,
+   "targets": 4.9,
+   "receptions": 3.1,
+   "rec_yds": 41.5,
+   "carries": 0.0,
+   "tds": 0.0
+  },
+  {
+   "player": "Gunnar Helm",
+   "team": "TEN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 6.1,
+   "receptions": 3.7,
+   "rec_yds": 31.7,
+   "carries": 0.0,
+   "tds": 0.2
+  },
+  {
+   "player": "Daniel Bellinger",
+   "team": "TEN",
+   "position": "TE",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 1.7,
+   "rec_yds": 12.8,
    "carries": 0.0,
    "tds": 0.1
   },
@@ -165,76 +187,43 @@
    "team": "TEN",
    "position": "WR",
    "rush_yds": 0.6,
-   "targets": 4.4,
-   "receptions": 2.9,
-   "rec_yds": 37.0,
+   "targets": 6.1,
+   "receptions": 4.0,
+   "rec_yds": 51.0,
    "carries": 0.1,
    "tds": 0.2
-  },
-  {
-   "player": "Gunnar Helm",
-   "team": "TEN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 4.8,
-   "receptions": 2.9,
-   "rec_yds": 24.6,
-   "carries": 0.0,
-   "tds": 0.2
-  },
-  {
-   "player": "Tony Pollard",
-   "team": "TEN",
-   "position": "RB",
-   "rush_yds": 63.7,
-   "targets": 3.7,
-   "receptions": 3.2,
-   "rec_yds": 22.0,
-   "carries": 17.5,
-   "tds": 0.6
-  },
-  {
-   "player": "Calvin Ridley",
-   "team": "TEN",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 3.2,
-   "receptions": 2.0,
-   "rec_yds": 27.1,
-   "carries": 0.0,
-   "tds": 0.0
   },
   {
    "player": "Cam Ward",
    "team": "TEN",
    "position": "QB",
-   "rush_yds": 12.5,
-   "pass_yds": 218.5,
+   "rush_yds": 12.6,
+   "pass_yds": 218.1,
    "pass_att": 33.0,
    "carries": 3.5,
    "tds": 0.1
   },
   {
-   "player": "Daniel Bellinger",
+   "player": "Tony Pollard",
    "team": "TEN",
-   "position": "TE",
-   "rush_yds": 0.0,
-   "targets": 2.2,
-   "receptions": 1.3,
-   "rec_yds": 10.1,
-   "carries": 0.0,
-   "tds": 0.1
+   "position": "RB",
+   "rush_yds": 63.4,
+   "targets": 5.2,
+   "receptions": 4.4,
+   "rec_yds": 30.5,
+   "carries": 17.5,
+   "tds": 0.7
   },
   {
    "player": "Xavier Restrepo",
    "team": "TEN",
    "position": "WR",
    "rush_yds": 0.0,
-   "targets": 5.5,
-   "receptions": 4.0,
-   "rec_yds": 37.1,
+   "targets": 7.1,
+   "receptions": 5.2,
+   "rec_yds": 48.1,
    "carries": 0.0,
-   "tds": 0.2
+   "tds": 0.3
   }
  ]
 }

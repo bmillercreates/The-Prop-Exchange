@@ -1,7 +1,7 @@
 {
  "game_id": "2026_17_SEA_CAR",
  "status": "PRELIMINARY",
- "updated_at": "2026-12-31T16:11-05:00",
+ "updated_at": "2027-01-01T16:34-05:00",
  "kickoff": "2027-01-03T13:00",
  "weekday": "Sunday",
  "away": "SEA",
@@ -16,7 +16,7 @@
   "covered": false,
   "temp_f": 48,
   "wind_mph": 5,
-  "gust_mph": 7,
+  "gust_mph": 9,
   "precip_in": 0.0,
   "precip_chance": 0
  },
@@ -24,7 +24,7 @@
   "SEA": {
    "implied_pts": 24.5,
    "margin": 3.5,
-   "plays": 60.4,
+   "plays": 60.3,
    "pass_att": 23.2,
    "notes": [
     "West Coast team in an early East kickoff"
@@ -42,6 +42,17 @@
  "penny_stocks": [],
  "etfs": [],
  "projections": [
+  {
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.8,
+   "receptions": 2.0,
+   "rec_yds": 23.3,
+   "carries": 0.0,
+   "tds": 0.2
+  },
   {
    "player": "AJ Barner",
    "team": "SEA",
@@ -65,15 +76,14 @@
    "tds": 0.6
   },
   {
-   "player": "Cooper Kupp",
+   "player": "Sam Darnold",
    "team": "SEA",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.8,
-   "receptions": 2.0,
-   "rec_yds": 23.4,
-   "carries": 0.0,
-   "tds": 0.2
+   "position": "QB",
+   "rush_yds": 5.2,
+   "pass_yds": 178.0,
+   "pass_att": 23.2,
+   "carries": 1.2,
+   "tds": 0.0
   },
   {
    "player": "Rashid Shaheed",
@@ -87,6 +97,17 @@
    "tds": 0.1
   },
   {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "position": "WR",
+   "rush_yds": 1.5,
+   "targets": 8.2,
+   "receptions": 6.4,
+   "rec_yds": 98.6,
+   "carries": 0.2,
+   "tds": 0.4
+  },
+  {
    "player": "Joe Mixon",
    "team": "SEA",
    "position": "RB",
@@ -95,16 +116,6 @@
    "receptions": 0.4,
    "rec_yds": 2.7,
    "carries": 3.0,
-   "tds": 0.0
-  },
-  {
-   "player": "Sam Darnold",
-   "team": "SEA",
-   "position": "QB",
-   "rush_yds": 5.1,
-   "pass_yds": 178.3,
-   "pass_att": 23.2,
-   "carries": 1.2,
    "tds": 0.0
   },
   {
@@ -119,69 +130,15 @@
    "tds": 0.7
   },
   {
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "position": "WR",
-   "rush_yds": 1.5,
-   "targets": 8.2,
-   "receptions": 6.4,
-   "rec_yds": 98.8,
-   "carries": 0.2,
-   "tds": 0.4
-  },
-  {
-   "player": "John Metchie III",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 2.3,
-   "receptions": 1.4,
-   "rec_yds": 15.1,
-   "carries": 0.0,
-   "tds": 0.1
-  },
-  {
    "player": "Jonathon Brooks",
    "team": "CAR",
    "position": "RB",
    "rush_yds": 13.6,
    "targets": 1.1,
    "receptions": 0.9,
-   "rec_yds": 6.6,
+   "rec_yds": 6.5,
    "carries": 4.2,
    "tds": 0.1
-  },
-  {
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.0,
-   "targets": 9.2,
-   "receptions": 5.6,
-   "rec_yds": 69.0,
-   "carries": 0.0,
-   "tds": 0.4
-  },
-  {
-   "player": "Bryce Young",
-   "team": "CAR",
-   "position": "QB",
-   "rush_yds": 5.6,
-   "pass_yds": 206.1,
-   "pass_att": 33.2,
-   "carries": 1.3,
-   "tds": 0.0
-  },
-  {
-   "player": "Chuba Hubbard",
-   "team": "CAR",
-   "position": "RB",
-   "rush_yds": 61.7,
-   "targets": 4.2,
-   "receptions": 3.4,
-   "rec_yds": 22.2,
-   "carries": 16.0,
-   "tds": 1.0
   },
   {
    "player": "Tommy Tremble",
@@ -195,17 +152,6 @@
    "tds": 0.2
   },
   {
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "position": "WR",
-   "rush_yds": 0.4,
-   "targets": 7.0,
-   "receptions": 4.0,
-   "rec_yds": 45.4,
-   "carries": 0.1,
-   "tds": 0.2
-  },
-  {
    "player": "Mitchell Evans",
    "team": "CAR",
    "position": "TE",
@@ -215,6 +161,60 @@
    "rec_yds": 17.2,
    "carries": 0.0,
    "tds": 0.0
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "position": "QB",
+   "rush_yds": 5.6,
+   "pass_yds": 205.7,
+   "pass_att": 33.2,
+   "carries": 1.3,
+   "tds": 0.0
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "position": "RB",
+   "rush_yds": 61.7,
+   "targets": 4.2,
+   "receptions": 3.4,
+   "rec_yds": 22.1,
+   "carries": 16.0,
+   "tds": 1.0
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.5,
+   "targets": 7.0,
+   "receptions": 4.0,
+   "rec_yds": 45.4,
+   "carries": 0.1,
+   "tds": 0.2
+  },
+  {
+   "player": "John Metchie III",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 2.3,
+   "receptions": 1.4,
+   "rec_yds": 15.1,
+   "carries": 0.0,
+   "tds": 0.1
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "position": "WR",
+   "rush_yds": 0.0,
+   "targets": 9.2,
+   "receptions": 5.6,
+   "rec_yds": 69.0,
+   "carries": 0.0,
+   "tds": 0.4
   }
  ]
 }
