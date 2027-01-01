@@ -7831,5 +7831,43 @@
   ],
   "result": "loss",
   "units": -1.0
+ },
+ {
+  "game_id": "2026_17_BAL_CIN",
+  "matchup": "BAL @ CIN",
+  "kickoff": "2026-12-31T20:15",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-31T23:55-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Chase Brown Under 21.5 receiving yards",
+  "player": "Chase Brown",
+  "market": "player_reception_yds",
+  "side": "Under",
+  "line": 21.5,
+  "price": -111,
+  "edge": 0.0984,
+  "actual": 30.0,
+  "result": "loss",
+  "units": -1.0
+ },
+ {
+  "game_id": "2026_17_BAL_CIN",
+  "matchup": "BAL @ CIN",
+  "kickoff": "2026-12-31T20:15",
+  "card_status": "FINAL",
+  "graded_at": "2026-12-31T23:55-05:00",
+  "source": "espn",
+  "tier": "Blue Chip",
+  "title": "Jacoby Brissett Over 237.5 passing yards",
+  "player": "Jacoby Brissett",
+  "market": "player_pass_yds",
+  "side": "Over",
+  "line": 237.5,
+  "price": -112,
+  "edge": 0.0199,
+  "actual": 328.0,
+  "result": "win",
+  "units": 0.893
  }
 ]

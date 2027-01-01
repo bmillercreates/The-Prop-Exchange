@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-31T23:35-05:00",
+ "updated_at": "2026-12-31T23:55-05:00",
  "overall": {
-  "wins": 164,
-  "losses": 227,
+  "wins": 165,
+  "losses": 228,
   "pushes": 0,
-  "units": -33.47,
-  "roi": -0.0856,
-  "hit_rate": 0.4194,
-  "bets": 391
+  "units": -33.58,
+  "roi": -0.0854,
+  "hit_rate": 0.4198,
+  "bets": 393
  },
  "tiers": {
   "Blue Chip": {
-   "wins": 122,
-   "losses": 136,
+   "wins": 123,
+   "losses": 137,
    "pushes": 0,
-   "units": -28.94,
-   "roi": -0.1122,
-   "hit_rate": 0.4729,
-   "bets": 258
+   "units": -29.04,
+   "roi": -0.1117,
+   "hit_rate": 0.4731,
+   "bets": 260
   },
   "Penny Stock": {
    "wins": 26,
@@ -158,9 +158,51 @@
   {
    "date": "2026-12-28",
    "units": -33.47
+  },
+  {
+   "date": "2026-12-31",
+   "units": -33.57
   }
  ],
  "recent": [
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "matchup": "BAL @ CIN",
+   "kickoff": "2026-12-31T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-31T23:55-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Chase Brown Under 21.5 receiving yards",
+   "player": "Chase Brown",
+   "market": "player_reception_yds",
+   "side": "Under",
+   "line": 21.5,
+   "price": -111,
+   "edge": 0.0984,
+   "actual": 30.0,
+   "result": "loss",
+   "units": -1.0
+  },
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "matchup": "BAL @ CIN",
+   "kickoff": "2026-12-31T20:15",
+   "card_status": "FINAL",
+   "graded_at": "2026-12-31T23:55-05:00",
+   "source": "espn",
+   "tier": "Blue Chip",
+   "title": "Jacoby Brissett Over 237.5 passing yards",
+   "player": "Jacoby Brissett",
+   "market": "player_pass_yds",
+   "side": "Over",
+   "line": 237.5,
+   "price": -112,
+   "edge": 0.0199,
+   "actual": 328.0,
+   "result": "win",
+   "units": 0.893
+  },
   {
    "game_id": "2026_16_NYG_DET",
    "matchup": "NYG @ DET",
@@ -718,44 +760,6 @@
    "price": -142,
    "edge": 0.0614,
    "actual": 1.0,
-   "result": "loss",
-   "units": -1.0
-  },
-  {
-   "game_id": "2026_16_LAC_MIA",
-   "matchup": "LAC @ MIA",
-   "kickoff": "2026-12-27T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-27T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Justin Herbert Under 20.5 rushing yards",
-   "player": "Justin Herbert",
-   "market": "player_rush_yds",
-   "side": "Under",
-   "line": 20.5,
-   "price": -108,
-   "edge": 0.0543,
-   "actual": 14.0,
-   "result": "win",
-   "units": 0.926
-  },
-  {
-   "game_id": "2026_16_NE_NYJ",
-   "matchup": "NE @ NYJ",
-   "kickoff": "2026-12-27T13:00",
-   "card_status": "FINAL",
-   "graded_at": "2026-12-27T16:20-05:00",
-   "source": "espn",
-   "tier": "Blue Chip",
-   "title": "Kenyon Sadiq Under 22.5 receiving yards",
-   "player": "Kenyon Sadiq",
-   "market": "player_reception_yds",
-   "side": "Under",
-   "line": 22.5,
-   "price": -113,
-   "edge": 0.082,
-   "actual": 30.0,
    "result": "loss",
    "units": -1.0
   }
